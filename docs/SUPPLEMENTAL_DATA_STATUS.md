@@ -1,5 +1,10 @@
 # Supplemental Question Data — Status
 
+> **v2.0（2026-12-24）で解消済み。** 下記の見本ファイルはすべて削除し、問題は `Content/jun1/` の原稿から
+> 生成するステージファイルに統合しました。詳しくは `Content/jun1/README.md` と `docs/V2_UPDATE.md`。
+> 以下は v1 時点の記録です。
+
+
 ## ⚠️ Sample / Development Data Only
 
 The following files in `OniTan/Resources/` contain **sample data for format and UI

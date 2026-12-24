@@ -1,0 +1,341 @@
+{
+  "stage": 903,
+  "questions": [
+    {
+      "kanji": "逢着",
+      "choices": [
+        "あう",
+        "すすむ",
+        "ゆく",
+        "つく"
+      ],
+      "answer": "あう",
+      "explain": "「逢着」（ほうちゃく）の「逢」は「あう」と訓読みする。\n意味: 出あうこと。行き当たること。\n正解の読み: あう",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "逢着",
+        "targetKanjiInCompound": "逢"
+      }
+    },
+    {
+      "kanji": "遁走",
+      "choices": [
+        "のがれる",
+        "いとう",
+        "はぶく",
+        "はしる"
+      ],
+      "answer": "のがれる",
+      "explain": "「遁走」（とんそう）の「遁」は「のがれる」と訓読みする。\n意味: 逃げ走ること。\n正解の読み: のがれる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "遁走",
+        "targetKanjiInCompound": "遁"
+      }
+    },
+    {
+      "kanji": "遼遠",
+      "choices": [
+        "はるか",
+        "あまねし",
+        "ひろい",
+        "ながい"
+      ],
+      "answer": "はるか",
+      "explain": "「遼遠」（りょうえん）の「遼」は「はるか」と訓読みする。\n意味: はるかに遠いこと。\n正解の読み: はるか",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "遼遠",
+        "targetKanjiInCompound": "遼"
+      }
+    },
+    {
+      "kanji": "閃光",
+      "choices": [
+        "ひらめく",
+        "かがやく",
+        "はしる",
+        "ひかる"
+      ],
+      "answer": "ひらめく",
+      "explain": "「閃光」（せんこう）の「閃」は「ひらめく」と訓読みする。\n意味: 瞬間的にきらめく光。\n正解の読み: ひらめく",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "閃光",
+        "targetKanjiInCompound": "閃"
+      }
+    },
+    {
+      "kanji": "頌歌",
+      "choices": [
+        "たたえる",
+        "うたう",
+        "ことほぐ",
+        "いわう"
+      ],
+      "answer": "たたえる",
+      "explain": "「頌歌」（しょうか）の「頌」は「たたえる」と訓読みする。\n意味: 神や英雄をほめたたえる歌。\n正解の読み: たたえる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "頌歌",
+        "targetKanjiInCompound": "頌"
+      }
+    },
+    {
+      "kanji": "馴致",
+      "choices": [
+        "なれる",
+        "したがう",
+        "ならう",
+        "しつける"
+      ],
+      "answer": "なれる",
+      "explain": "「馴致」（じゅんち）の「馴」は「なれる」と訓読みする。\n意味: なれさせること。\n正解の読み: なれる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "馴致",
+        "targetKanjiInCompound": "馴"
+      }
+    },
+    {
+      "kanji": "馳走",
+      "choices": [
+        "はせる",
+        "かける",
+        "はしる",
+        "おう"
+      ],
+      "answer": "はせる",
+      "explain": "「馳走」（ちそう）の「馳」は「はせる」と訓読みする。\n意味: もてなすこと。また、そのための料理。\n正解の読み: はせる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "馳走",
+        "targetKanjiInCompound": "馳"
+      }
+    },
+    {
+      "kanji": "捷径",
+      "choices": [
+        "はやい",
+        "ちかい",
+        "とおい",
+        "ぬける"
+      ],
+      "answer": "はやい",
+      "explain": "「捷径」（しょうけい）の「捷」は「はやい」と訓読みする。\n意味: 近道。早道。\n正解の読み: はやい",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "捷径",
+        "targetKanjiInCompound": "捷"
+      }
+    },
+    {
+      "kanji": "撰集",
+      "choices": [
+        "えらぶ",
+        "あむ",
+        "しるす",
+        "まとめる"
+      ],
+      "answer": "えらぶ",
+      "explain": "「撰集」（せんしゅう）の「撰」は「えらぶ」と訓読みする。\n意味: 詩歌や文章を選んで書物を編むこと。また、その書物。\n正解の読み: えらぶ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "撰集",
+        "targetKanjiInCompound": "撰"
+      }
+    },
+    {
+      "kanji": "一掬",
+      "choices": [
+        "すくう",
+        "くむ",
+        "たたむ",
+        "うける"
+      ],
+      "answer": "すくう",
+      "explain": "「一掬」（いっきく）の「掬」は「すくう」と訓読みする。\n意味: 両手でひとすくいすること。わずかな量のたとえ。\n正解の読み: すくう",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "一掬",
+        "targetKanjiInCompound": "掬"
+      }
+    },
+    {
+      "kanji": "曝書",
+      "choices": [
+        "さらす",
+        "ほす",
+        "ひらく",
+        "はらう"
+      ],
+      "answer": "さらす",
+      "explain": "「曝書」（ばくしょ）の「曝」は「さらす」と訓読みする。\n意味: 書物を虫干しすること。\n正解の読み: さらす",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "曝書",
+        "targetKanjiInCompound": "曝"
+      }
+    },
+    {
+      "kanji": "曳航",
+      "choices": [
+        "ひく",
+        "はこぶ",
+        "つなぐ",
+        "ながす"
+      ],
+      "answer": "ひく",
+      "explain": "「曳航」（えいこう）の「曳」は「ひく」と訓読みする。\n意味: 船が他の船を引いて航行すること。\n正解の読み: ひく",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "曳航",
+        "targetKanjiInCompound": "曳"
+      }
+    },
+    {
+      "kanji": "棲息",
+      "choices": [
+        "すむ",
+        "やどる",
+        "ねる",
+        "いこう"
+      ],
+      "answer": "すむ",
+      "explain": "「棲息」（せいそく）の「棲」は「すむ」と訓読みする。\n意味: 動物が住んでいること。\n正解の読み: すむ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "棲息",
+        "targetKanjiInCompound": "棲"
+      }
+    },
+    {
+      "kanji": "欣快",
+      "choices": [
+        "よろこぶ",
+        "たのしむ",
+        "わらう",
+        "ほこる"
+      ],
+      "answer": "よろこぶ",
+      "explain": "「欣快」（きんかい）の「欣」は「よろこぶ」と訓読みする。\n意味: 非常に喜ばしいこと。\n正解の読み: よろこぶ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "欣快",
+        "targetKanjiInCompound": "欣"
+      }
+    },
+    {
+      "kanji": "漕艇",
+      "choices": [
+        "こぐ",
+        "うかぶ",
+        "はこぶ",
+        "わたる"
+      ],
+      "answer": "こぐ",
+      "explain": "「漕艇」（そうてい）の「漕」は「こぐ」と訓読みする。\n意味: ボートをこぐこと。\n正解の読み: こぐ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "漕艇",
+        "targetKanjiInCompound": "漕"
+      }
+    },
+    {
+      "kanji": "琢磨",
+      "choices": [
+        "みがく",
+        "けずる",
+        "うつ",
+        "とぐ"
+      ],
+      "answer": "みがく",
+      "explain": "「琢磨」（たくま）の「琢」は「みがく」と訓読みする。\n意味: 学問や技芸を磨き上げること。\n正解の読み: みがく",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "琢磨",
+        "targetKanjiInCompound": "琢"
+      }
+    }
+  ]
+}

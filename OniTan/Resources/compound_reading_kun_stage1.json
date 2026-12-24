@@ -2,333 +2,339 @@
   "stage": 901,
   "questions": [
     {
-      "kanji": "海月",
-      "prompt": "「海月」の読みは？",
+      "kanji": "凌駕",
       "choices": [
-        "くらげ",
-        "かいげつ",
-        "うみつき",
-        "くらべ"
+        "しのぐ",
+        "こえる",
+        "まさる",
+        "わたる"
       ],
-      "answer": "くらげ",
-      "explain": "「海月」は熟字訓で「くらげ」と読む。海に生息する透明なゼリー状の生物",
+      "answer": "しのぐ",
+      "explain": "「凌駕」（りょうが）の「凌」は「しのぐ」と訓読みする。\n意味: 他をしのいでその上に出ること。\n正解の読み: しのぐ",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "海月",
-        "targetKanjiInCompound": "海"
+        "targetCompound": "凌駕",
+        "targetKanjiInCompound": "凌"
       }
     },
     {
-      "kanji": "百足",
-      "prompt": "「百足」の読みは？",
+      "kanji": "稟議",
       "choices": [
-        "むかで",
-        "ひゃくそく",
-        "ももあし",
-        "おおあし"
+        "うける",
+        "つげる",
+        "はかる",
+        "まわす"
       ],
-      "answer": "むかで",
-      "explain": "「百足」は熟字訓で「むかで」と読む。多くの脚を持つ節足動物",
+      "answer": "うける",
+      "explain": "「稟議」（りんぎ）の「稟」は「うける」と訓読みする。\n意味: 案を関係者に回して承認を得ること。\n正解の読み: うける",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "百足",
-        "targetKanjiInCompound": "百"
+        "targetCompound": "稟議",
+        "targetKanjiInCompound": "稟"
       }
     },
     {
-      "kanji": "土竜",
-      "prompt": "「土竜」の読みは？",
+      "kanji": "惹起",
       "choices": [
-        "もぐら",
-        "どりゅう",
-        "つちたつ",
-        "じりゅう"
+        "ひく",
+        "おこす",
+        "とる",
+        "そそる"
       ],
-      "answer": "もぐら",
-      "explain": "「土竜」は熟字訓で「もぐら」と読む。地中に穴を掘って暮らす哺乳類",
+      "answer": "ひく",
+      "explain": "「惹起」（じゃっき）の「惹」は「ひく」と訓読みする。\n意味: 事件や問題を引き起こすこと。\n正解の読み: ひく",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "土竜",
-        "targetKanjiInCompound": "土"
+        "targetCompound": "惹起",
+        "targetKanjiInCompound": "惹"
       }
     },
     {
-      "kanji": "案山子",
-      "prompt": "「案山子」の読みは？",
+      "kanji": "撫育",
       "choices": [
-        "かかし",
-        "あんざんし",
-        "あんざんこ",
-        "あんやまこ"
+        "なでる",
+        "はぐくむ",
+        "いだく",
+        "やしなう"
       ],
-      "answer": "かかし",
-      "explain": "「案山子」は熟字訓で「かかし」と読む。田畑に立てて鳥を追い払う人形",
+      "answer": "なでる",
+      "explain": "「撫育」（ぶいく）の「撫」は「なでる」と訓読みする。\n意味: かわいがって大切に育てること。\n正解の読み: なでる",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "案山子",
-        "targetKanjiInCompound": "案"
+        "targetCompound": "撫育",
+        "targetKanjiInCompound": "撫"
       }
     },
     {
-      "kanji": "蒲公英",
-      "prompt": "「蒲公英」の読みは？",
+      "kanji": "挽回",
       "choices": [
-        "たんぽぽ",
-        "ほこうえい",
-        "かまこうえい",
-        "ぶこうえい"
+        "ひく",
+        "かえす",
+        "もどす",
+        "まわす"
       ],
-      "answer": "たんぽぽ",
-      "explain": "「蒲公英」は熟字訓で「たんぽぽ」と読む。春に黄色い花を咲かせるキク科の植物",
+      "answer": "ひく",
+      "explain": "「挽回」（ばんかい）の「挽」は「ひく」と訓読みする。\n意味: 失ったものを取り戻すこと。\n正解の読み: ひく",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "蒲公英",
-        "targetKanjiInCompound": "蒲"
+        "targetCompound": "挽回",
+        "targetKanjiInCompound": "挽"
       }
     },
     {
-      "kanji": "向日葵",
-      "prompt": "「向日葵」の読みは？",
+      "kanji": "斡旋",
       "choices": [
-        "ひまわり",
-        "こうじつき",
-        "むかいひまわ",
-        "こうにちき"
+        "めぐる",
+        "とりもつ",
+        "すすめる",
+        "つなぐ"
       ],
-      "answer": "ひまわり",
-      "explain": "「向日葵」は熟字訓で「ひまわり」と読む。太陽に向かって咲く大輪の花",
+      "answer": "めぐる",
+      "explain": "「斡旋」（あっせん）の「斡」は「めぐる」と訓読みする。\n意味: 間に入ってうまく取り持つこと。\n正解の読み: めぐる",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "向日葵",
-        "targetKanjiInCompound": "向"
+        "targetCompound": "斡旋",
+        "targetKanjiInCompound": "斡"
       }
     },
     {
-      "kanji": "海豚",
-      "prompt": "「海豚」の読みは？",
+      "kanji": "蒐集",
       "choices": [
-        "いるか",
-        "かいとん",
-        "うみぶた",
-        "うみいの"
+        "あつめる",
+        "ひろう",
+        "かりる",
+        "たくわえる"
       ],
-      "answer": "いるか",
-      "explain": "「海豚」は熟字訓で「いるか」と読む。海に生息する知能の高い哺乳類",
+      "answer": "あつめる",
+      "explain": "「蒐集」（しゅうしゅう）の「蒐」は「あつめる」と訓読みする。\n意味: 趣味や研究のために物を集めること。\n正解の読み: あつめる",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "海豚",
-        "targetKanjiInCompound": "海"
+        "targetCompound": "蒐集",
+        "targetKanjiInCompound": "蒐"
       }
     },
     {
-      "kanji": "木乃伊",
-      "prompt": "「木乃伊」の読みは？",
+      "kanji": "繫留",
       "choices": [
-        "みいら",
-        "きのい",
-        "もくないい",
-        "このい"
+        "つなぐ",
+        "とめる",
+        "しばる",
+        "むすぶ"
       ],
-      "answer": "みいら",
-      "explain": "「木乃伊」は熟字訓で「みいら」と読む。乾燥して保存された遺体",
+      "answer": "つなぐ",
+      "explain": "「繫留」（けいりゅう）の「繫」は「つなぐ」と訓読みする。\n意味: 船などをつなぎとめること。\n正解の読み: つなぐ",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "木乃伊",
-        "targetKanjiInCompound": "木"
+        "targetCompound": "繫留",
+        "targetKanjiInCompound": "繫"
       }
     },
     {
-      "kanji": "流鏑馬",
-      "prompt": "「流鏑馬」の読みは？",
+      "kanji": "宥恕",
       "choices": [
-        "やぶさめ",
-        "りゅうてきば",
-        "ながれかぶらめ",
-        "るてきめ"
+        "ゆるす",
+        "やすむ",
+        "やわらぐ",
+        "いたわる"
       ],
-      "answer": "やぶさめ",
-      "explain": "「流鏑馬」は熟字訓で「やぶさめ」と読む。馬上から的を射る武芸",
+      "answer": "ゆるす",
+      "explain": "「宥恕」（ゆうじょ）の「宥」は「ゆるす」と訓読みする。\n意味: 寛大な心で許すこと。\n正解の読み: ゆるす",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "流鏑馬",
-        "targetKanjiInCompound": "流"
+        "targetCompound": "宥恕",
+        "targetKanjiInCompound": "宥"
       }
     },
     {
-      "kanji": "山車",
-      "prompt": "「山車」の読みは？",
+      "kanji": "峻険",
       "choices": [
-        "だし",
-        "さんしゃ",
-        "やまぐるま",
-        "やまくるま"
+        "けわしい",
+        "そびえる",
+        "ほそい",
+        "するどい"
       ],
-      "answer": "だし",
-      "explain": "「山車」は熟字訓で「だし」と読む。祭りで引く飾り付けた車",
+      "answer": "けわしい",
+      "explain": "「峻険」（しゅんけん）の「峻」は「けわしい」と訓読みする。\n意味: 山などが高くけわしいこと。\n正解の読み: けわしい",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "山車",
-        "targetKanjiInCompound": "山"
+        "targetCompound": "峻険",
+        "targetKanjiInCompound": "峻"
       }
     },
     {
-      "kanji": "神楽",
-      "prompt": "「神楽」の読みは？",
+      "kanji": "庇護",
       "choices": [
-        "かぐら",
-        "しんらく",
-        "かみらく",
-        "じんがく"
+        "かばう",
+        "よける",
+        "ささえる",
+        "かくす"
       ],
-      "answer": "かぐら",
-      "explain": "「神楽」は熟字訓で「かぐら」と読む。神前で奏する舞楽",
+      "answer": "かばう",
+      "explain": "「庇護」（ひご）の「庇」は「かばう」と訓読みする。\n意味: かばい守ること。\n正解の読み: かばう",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "神楽",
-        "targetKanjiInCompound": "神"
+        "targetCompound": "庇護",
+        "targetKanjiInCompound": "庇"
       }
     },
     {
-      "kanji": "時化",
-      "prompt": "「時化」の読みは？",
+      "kanji": "弛緩",
       "choices": [
-        "しけ",
-        "じか",
-        "ときけ",
-        "ときばけ"
+        "ゆるむ",
+        "とける",
+        "ほぐれる",
+        "ほどく"
       ],
-      "answer": "しけ",
-      "explain": "「時化」は熟字訓で「しけ」と読む。海が荒れること",
+      "answer": "ゆるむ",
+      "explain": "「弛緩」（しかん）の「弛」は「ゆるむ」と訓読みする。\n意味: ゆるむこと。たるむこと。\n正解の読み: ゆるむ",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "時化",
-        "targetKanjiInCompound": "時"
+        "targetCompound": "弛緩",
+        "targetKanjiInCompound": "弛"
       }
     },
     {
-      "kanji": "雪洞",
-      "prompt": "「雪洞」の読みは？",
+      "kanji": "慧眼",
       "choices": [
-        "ぼんぼり",
-        "せつどう",
-        "ゆきほら",
-        "ゆきぼら"
+        "さとい",
+        "まなぶ",
+        "するどい",
+        "あきらか"
       ],
-      "answer": "ぼんぼり",
-      "explain": "「雪洞」は熟字訓で「ぼんぼり」と読む。紙を張った小さな灯籠",
+      "answer": "さとい",
+      "explain": "「慧眼」（けいがん）の「慧」は「さとい」と訓読みする。\n意味: 物事の本質を見抜く鋭い眼力。\n正解の読み: さとい",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "雪洞",
-        "targetKanjiInCompound": "雪"
+        "targetCompound": "慧眼",
+        "targetKanjiInCompound": "慧"
       }
     },
     {
-      "kanji": "海星",
-      "prompt": "「海星」の読みは？",
+      "kanji": "欽慕",
       "choices": [
-        "ひとで",
-        "かいせい",
-        "うみぼし",
-        "かいぼし"
+        "つつしむ",
+        "したがう",
+        "したう",
+        "いのる"
       ],
-      "answer": "ひとで",
-      "explain": "「海星」は熟字訓で「ひとで」と読む。星形をした棘皮動物",
+      "answer": "つつしむ",
+      "explain": "「欽慕」（きんぼ）の「欽」は「つつしむ」と訓読みする。\n意味: 敬い慕うこと。\n正解の読み: つつしむ",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "海星",
-        "targetKanjiInCompound": "海"
+        "targetCompound": "欽慕",
+        "targetKanjiInCompound": "欽"
       }
     },
     {
-      "kanji": "玉蜀黍",
-      "prompt": "「玉蜀黍」の読みは？",
+      "kanji": "毅然",
       "choices": [
-        "とうもろこし",
-        "ぎょくしょくきび",
-        "たましょくきび",
-        "たまきび"
+        "つよい",
+        "あらい",
+        "いさましい",
+        "きよい"
       ],
-      "answer": "とうもろこし",
-      "explain": "「玉蜀黍」は熟字訓で「とうもろこし」と読む。イネ科の穀物。コーン",
+      "answer": "つよい",
+      "explain": "「毅然」（きぜん）の「毅」は「つよい」と訓読みする。\n意味: 意志が強く物事に動じないさま。\n正解の読み: つよい",
       "kind": "compoundReadingKun",
       "tags": [
-        "熟字訓"
+        "熟語の読み・一字訓"
       ],
       "difficulty": 4,
       "payload": {
         "type": "compoundReadingKun",
-        "targetCompound": "玉蜀黍",
-        "targetKanjiInCompound": "玉"
+        "targetCompound": "毅然",
+        "targetKanjiInCompound": "毅"
+      }
+    },
+    {
+      "kanji": "湛然",
+      "choices": [
+        "たたえる",
+        "そそぐ",
+        "ながす",
+        "みちる"
+      ],
+      "answer": "たたえる",
+      "explain": "「湛然」（たんぜん）の「湛」は「たたえる」と訓読みする。\n意味: 水などを満々とたたえて静かなさま。\n正解の読み: たたえる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "湛然",
+        "targetKanjiInCompound": "湛"
       }
     }
   ]

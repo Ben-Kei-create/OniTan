@@ -3,116 +3,68 @@
     {
       "id": 1,
       "file": "reading_stage1.json",
-      "title": "例文読み 1",
+      "title": "読み 1",
       "difficulty": 4
     },
     {
       "id": 2,
       "file": "reading_stage2.json",
-      "title": "例文読み 2",
+      "title": "読み 2",
       "difficulty": 4
     },
     {
       "id": 3,
       "file": "reading_stage3.json",
-      "title": "例文読み 3",
+      "title": "読み 3",
       "difficulty": 4
     },
     {
       "id": 4,
       "file": "reading_stage4.json",
-      "title": "例文読み 4",
+      "title": "読み 4",
       "difficulty": 4
     },
     {
       "id": 5,
       "file": "reading_stage5.json",
-      "title": "例文読み 5",
+      "title": "読み 5",
       "difficulty": 4
     },
     {
       "id": 6,
       "file": "reading_stage6.json",
-      "title": "例文読み 6",
+      "title": "読み 6",
       "difficulty": 4
     },
     {
       "id": 7,
       "file": "reading_stage7.json",
-      "title": "例文読み 7",
+      "title": "読み 7",
       "difficulty": 4
     },
     {
       "id": 8,
       "file": "reading_stage8.json",
-      "title": "例文読み 8",
+      "title": "読み 8",
       "difficulty": 4
     },
     {
       "id": 9,
       "file": "reading_stage9.json",
-      "title": "例文読み 9",
+      "title": "読み 9",
       "difficulty": 4
     },
     {
       "id": 10,
       "file": "reading_stage10.json",
-      "title": "例文読み 10",
-      "difficulty": 4
+      "title": "読み 10",
+      "difficulty": 3
     },
     {
       "id": 11,
       "file": "reading_stage11.json",
-      "title": "例文読み 11",
-      "difficulty": 4
-    },
-    {
-      "id": 12,
-      "file": "reading_stage12.json",
-      "title": "例文読み 12",
-      "difficulty": 4
-    },
-    {
-      "id": 13,
-      "file": "reading_stage13.json",
-      "title": "例文読み 13",
-      "difficulty": 4
-    },
-    {
-      "id": 14,
-      "file": "reading_stage14.json",
-      "title": "例文読み 14",
-      "difficulty": 4
-    },
-    {
-      "id": 15,
-      "file": "reading_stage15.json",
-      "title": "例文読み 15",
-      "difficulty": 4
-    },
-    {
-      "id": 16,
-      "file": "reading_stage16.json",
-      "title": "例文読み 16",
-      "difficulty": 4
-    },
-    {
-      "id": 17,
-      "file": "reading_stage17.json",
-      "title": "例文読み 17",
-      "difficulty": 4
-    },
-    {
-      "id": 18,
-      "file": "reading_stage18.json",
-      "title": "例文読み 18",
-      "difficulty": 4
-    },
-    {
-      "id": 19,
-      "file": "reading_stage19.json",
-      "title": "例文読み 19",
-      "difficulty": 4
+      "title": "読み 11",
+      "difficulty": 3
     }
   ]
 }

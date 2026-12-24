@@ -1,0 +1,335 @@
+{
+  "stage": 102,
+  "questions": [
+    {
+      "kanji": "鳩首凝議",
+      "choices": [
+        "鳩",
+        "九",
+        "旧",
+        "究"
+      ],
+      "answer": "鳩",
+      "explain": "意味: 人々が集まって熱心に相談すること。\n正解: 鳩首凝議（きゅうしゅぎょうぎ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□首凝議",
+        "missingIndex": 0,
+        "meaning": "人々が集まって熱心に相談すること。"
+      }
+    },
+    {
+      "kanji": "鶴髪童顔",
+      "choices": [
+        "鶴",
+        "角",
+        "格",
+        "覚"
+      ],
+      "answer": "鶴",
+      "explain": "意味: 白髪でありながら、顔色が若々しいこと。\n正解: 鶴髪童顔（かくはつどうがん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□髪童顔",
+        "missingIndex": 0,
+        "meaning": "白髪でありながら、顔色が若々しいこと。"
+      }
+    },
+    {
+      "kanji": "鯨飲馬食",
+      "choices": [
+        "鯨",
+        "芸",
+        "迎",
+        "鶏"
+      ],
+      "answer": "鯨",
+      "explain": "意味: 一度に大量に飲み食いすること。\n正解: 鯨飲馬食（げいいんばしょく）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□飲馬食",
+        "missingIndex": 0,
+        "meaning": "一度に大量に飲み食いすること。"
+      }
+    },
+    {
+      "kanji": "盤根錯節",
+      "choices": [
+        "錯",
+        "策",
+        "索",
+        "搾"
+      ],
+      "answer": "錯",
+      "explain": "意味: 物事が複雑に入り組んで、処理が難しいこと。\n正解: 盤根錯節（ばんこんさくせつ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "盤根□節",
+        "missingIndex": 2,
+        "meaning": "物事が複雑に入り組んで、処理が難しいこと。"
+      }
+    },
+    {
+      "kanji": "熟読玩味",
+      "choices": [
+        "玩",
+        "頑",
+        "含",
+        "岸"
+      ],
+      "answer": "玩",
+      "explain": "意味: 文章をよく読んで、その意味をじっくり味わうこと。\n正解: 熟読玩味（じゅくどくがんみ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "熟読□味",
+        "missingIndex": 2,
+        "meaning": "文章をよく読んで、その意味をじっくり味わうこと。"
+      }
+    },
+    {
+      "kanji": "拍手喝采",
+      "choices": [
+        "采",
+        "才",
+        "彩",
+        "菜"
+      ],
+      "answer": "采",
+      "explain": "意味: 手をたたき、声をあげて盛んにほめること。\n正解: 拍手喝采（はくしゅかっさい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "拍手喝□",
+        "missingIndex": 3,
+        "meaning": "手をたたき、声をあげて盛んにほめること。"
+      }
+    },
+    {
+      "kanji": "千載一遇",
+      "choices": [
+        "載",
+        "歳",
+        "才",
+        "裁"
+      ],
+      "answer": "載",
+      "explain": "意味: 千年に一度しか出会えないほどの、またとない機会。\n正解: 千載一遇（せんざいいちぐう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "千□一遇",
+        "missingIndex": 1,
+        "meaning": "千年に一度しか出会えないほどの、またとない機会。"
+      }
+    },
+    {
+      "kanji": "酔生夢死",
+      "choices": [
+        "酔",
+        "粋",
+        "睡",
+        "衰"
+      ],
+      "answer": "酔",
+      "explain": "意味: 何もせずに、ぼんやりと一生を終えること。\n正解: 酔生夢死（すいせいむし）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□生夢死",
+        "missingIndex": 0,
+        "meaning": "何もせずに、ぼんやりと一生を終えること。"
+      }
+    },
+    {
+      "kanji": "錦上添花",
+      "choices": [
+        "添",
+        "天",
+        "展",
+        "点"
+      ],
+      "answer": "添",
+      "explain": "意味: よいものの上に、さらによいものを加えること。\n正解: 錦上添花（きんじょうてんか）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "錦上□花",
+        "missingIndex": 2,
+        "meaning": "よいものの上に、さらによいものを加えること。"
+      }
+    },
+    {
+      "kanji": "秋霜烈日",
+      "choices": [
+        "霜",
+        "層",
+        "想",
+        "爽"
+      ],
+      "answer": "霜",
+      "explain": "意味: 刑罰や権威などが、きわめて厳しく厳かなこと。\n正解: 秋霜烈日（しゅうそうれつじつ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "秋□烈日",
+        "missingIndex": 1,
+        "meaning": "刑罰や権威などが、きわめて厳しく厳かなこと。"
+      }
+    },
+    {
+      "kanji": "胆大心小",
+      "choices": [
+        "胆",
+        "担",
+        "淡",
+        "単"
+      ],
+      "answer": "胆",
+      "explain": "意味: 大胆でありながら、細心の注意を払うこと。\n正解: 胆大心小（たんだいしんしょう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□大心小",
+        "missingIndex": 0,
+        "meaning": "大胆でありながら、細心の注意を払うこと。"
+      }
+    },
+    {
+      "kanji": "金科玉条",
+      "choices": [
+        "科",
+        "課",
+        "過",
+        "果"
+      ],
+      "answer": "科",
+      "explain": "意味: 最も大切に守るべき法律や規則。\n正解: 金科玉条（きんかぎょくじょう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "金□玉条",
+        "missingIndex": 1,
+        "meaning": "最も大切に守るべき法律や規則。"
+      }
+    },
+    {
+      "kanji": "経世済民",
+      "choices": [
+        "済",
+        "再",
+        "彩",
+        "際"
+      ],
+      "answer": "済",
+      "explain": "意味: 世の中を治め、人々の苦しみを救うこと。\n正解: 経世済民（けいせいさいみん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "経世□民",
+        "missingIndex": 2,
+        "meaning": "世の中を治め、人々の苦しみを救うこと。"
+      }
+    },
+    {
+      "kanji": "羽化登仙",
+      "choices": [
+        "仙",
+        "船",
+        "先",
+        "選"
+      ],
+      "answer": "仙",
+      "explain": "意味: 酒に酔うなどして、天に昇ったような気分になること。\n正解: 羽化登仙（うかとうせん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "羽化登□",
+        "missingIndex": 3,
+        "meaning": "酒に酔うなどして、天に昇ったような気分になること。"
+      }
+    },
+    {
+      "kanji": "頂門一針",
+      "choices": [
+        "針",
+        "心",
+        "深",
+        "進"
+      ],
+      "answer": "針",
+      "explain": "意味: 人の急所を突く、痛切な戒め。\n正解: 頂門一針（ちょうもんのいっしん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "頂門一□",
+        "missingIndex": 3,
+        "meaning": "人の急所を突く、痛切な戒め。"
+      }
+    }
+  ]
+}

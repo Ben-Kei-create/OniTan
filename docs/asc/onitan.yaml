@@ -1,0 +1,30 @@
+# asc-submit 用の記入例（OniTan v2.0.0）
+# Ben-Kei-create/asc-submit の apps/onitan.yaml にコピーして使う。
+# 分からない項目は書いていない（ツールは書いていない項目に触らない）。URL は GiveTeX のページで確かめてから使うこと。
+format_version: 1
+
+app:
+  bundle_id: "com.fumiakiMogi777.OniTan"
+  platform: "IOS"
+  primary_locale: "ja"
+  primary_category: "EDUCATION"
+
+version:
+  version_string: "2.0.0"
+  build_number: "3"
+  release_type: "AFTER_APPROVAL"
+
+localizations:
+  ja:
+    whats_new: "準1級の問題を全面的に作り直しました（全10分野・651問）。ホーム画面を新しくし、今日の目標と合格準備度がひと目で分かるようになりました。表外の読み・熟語の一字訓・書き取りの道場を追加しました。"
+    # support_url: "https://www.givetex.org/apps/onitan/support/"     # 要確認
+    # privacy_policy_url: "https://www.givetex.org/apps/onitan/privacy/"  # 要確認
+
+# AdMob の広告を出しているので advertising は true（既存の申告と合わせること）
+age_rating:
+  advertising: true
+
+source:
+  repo: "Ben-Kei-create/OniTan"
+  filled_from: ["project.yml", "OniTan/DonationManager.swift", "docs/V2_UPDATE.md"]
+  filled_by: "AI"

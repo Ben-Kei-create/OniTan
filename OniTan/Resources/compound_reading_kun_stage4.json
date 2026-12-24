@@ -1,0 +1,278 @@
+{
+  "stage": 904,
+  "questions": [
+    {
+      "kanji": "喧伝",
+      "choices": [
+        "かまびすしい",
+        "さわがしい",
+        "うるさい",
+        "おごそか"
+      ],
+      "answer": "かまびすしい",
+      "explain": "「喧伝」（けんでん）の「喧」は「かまびすしい」と訓読みする。\n意味: 盛んに言いふらすこと。\n正解の読み: かまびすしい",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "喧伝",
+        "targetKanjiInCompound": "喧"
+      }
+    },
+    {
+      "kanji": "哨兵",
+      "choices": [
+        "みはる",
+        "まもる",
+        "しらべる",
+        "ふせぐ"
+      ],
+      "answer": "みはる",
+      "explain": "「哨兵」（しょうへい）の「哨」は「みはる」と訓読みする。\n意味: 見張りの兵。\n正解の読み: みはる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "哨兵",
+        "targetKanjiInCompound": "哨"
+      }
+    },
+    {
+      "kanji": "宏遠",
+      "choices": [
+        "ひろい",
+        "おおきい",
+        "ふかい",
+        "はるか"
+      ],
+      "answer": "ひろい",
+      "explain": "「宏遠」（こうえん）の「宏」は「ひろい」と訓読みする。\n意味: 広く遠大なこと。\n正解の読み: ひろい",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "宏遠",
+        "targetKanjiInCompound": "宏"
+      }
+    },
+    {
+      "kanji": "尖端",
+      "choices": [
+        "とがる",
+        "まがる",
+        "ほそい",
+        "きざす"
+      ],
+      "answer": "とがる",
+      "explain": "「尖端」（せんたん）の「尖」は「とがる」と訓読みする。\n意味: 物のとがった先。最先端。\n正解の読み: とがる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "尖端",
+        "targetKanjiInCompound": "尖"
+      }
+    },
+    {
+      "kanji": "捧持",
+      "choices": [
+        "ささげる",
+        "もつ",
+        "いだく",
+        "おさめる"
+      ],
+      "answer": "ささげる",
+      "explain": "「捧持」（ほうじ）の「捧」は「ささげる」と訓読みする。\n意味: ささげ持つこと。\n正解の読み: ささげる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "捧持",
+        "targetKanjiInCompound": "捧"
+      }
+    },
+    {
+      "kanji": "播種",
+      "choices": [
+        "まく",
+        "うえる",
+        "ちらす",
+        "しく"
+      ],
+      "answer": "まく",
+      "explain": "「播種」（はしゅ）の「播」は「まく」と訓読みする。\n意味: 種をまくこと。\n正解の読み: まく",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "播種",
+        "targetKanjiInCompound": "播"
+      }
+    },
+    {
+      "kanji": "暢達",
+      "choices": [
+        "のびる",
+        "とおる",
+        "すすむ",
+        "ひろがる"
+      ],
+      "answer": "のびる",
+      "explain": "「暢達」（ちょうたつ）の「暢」は「のびる」と訓読みする。\n意味: のびのびとしていること。\n正解の読み: のびる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "暢達",
+        "targetKanjiInCompound": "暢"
+      }
+    },
+    {
+      "kanji": "淵源",
+      "choices": [
+        "ふち",
+        "みなもと",
+        "ふかい",
+        "そこ"
+      ],
+      "answer": "ふち",
+      "explain": "「淵源」（えんげん）の「淵」は「ふち」と訓読みする。\n意味: 物事の起こり。みなもと。\n正解の読み: ふち",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "淵源",
+        "targetKanjiInCompound": "淵"
+      }
+    },
+    {
+      "kanji": "糊塗",
+      "choices": [
+        "のり",
+        "ねばる",
+        "ぬる",
+        "はる"
+      ],
+      "answer": "のり",
+      "explain": "「糊塗」（こと）の「糊」は「のり」と訓読みする。\n意味: 一時しのぎにごまかすこと。\n正解の読み: のり",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "糊塗",
+        "targetKanjiInCompound": "糊"
+      }
+    },
+    {
+      "kanji": "狭窄",
+      "choices": [
+        "せまい",
+        "ふさぐ",
+        "とじる",
+        "ちぢむ"
+      ],
+      "answer": "せまい",
+      "explain": "「狭窄」（きょうさく）の「窄」は「せまい」と訓読みする。\n意味: すぼまって狭いこと。\n正解の読み: せまい",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "狭窄",
+        "targetKanjiInCompound": "窄"
+      }
+    },
+    {
+      "kanji": "饗応",
+      "choices": [
+        "もてなす",
+        "ふるまう",
+        "まねく",
+        "すすめる"
+      ],
+      "answer": "もてなす",
+      "explain": "「饗応」（きょうおう）の「饗」は「もてなす」と訓読みする。\n意味: 酒食を出してもてなすこと。\n正解の読み: もてなす",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "饗応",
+        "targetKanjiInCompound": "饗"
+      }
+    },
+    {
+      "kanji": "馨香",
+      "choices": [
+        "かおる",
+        "におう",
+        "ただよう",
+        "ふさぐ"
+      ],
+      "answer": "かおる",
+      "explain": "「馨香」（けいこう）の「馨」は「かおる」と訓読みする。\n意味: よいかおり。\n正解の読み: かおる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "馨香",
+        "targetKanjiInCompound": "馨"
+      }
+    },
+    {
+      "kanji": "鳩合",
+      "choices": [
+        "あつめる",
+        "むすぶ",
+        "まとめる",
+        "よせる"
+      ],
+      "answer": "あつめる",
+      "explain": "「鳩合」（きゅうごう）の「鳩」は「あつめる」と訓読みする。\n意味: 寄せ集めること。\n正解の読み: あつめる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "鳩合",
+        "targetKanjiInCompound": "鳩"
+      }
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "stage": 202,
+  "questions": [
+    {
+      "kanji": "激励",
+      "choices": [
+        "鼓舞",
+        "叱責",
+        "激昂",
+        "励行"
+      ],
+      "answer": "鼓舞",
+      "explain": "正解: 鼓舞\nどちらも、励まして奮い立たせること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "激励",
+        "relationWord": "鼓舞"
+      }
+    },
+    {
+      "kanji": "屈指",
+      "choices": [
+        "有数",
+        "屈服",
+        "卓見",
+        "指図"
+      ],
+      "answer": "有数",
+      "explain": "正解: 有数\nどちらも、指を折って数えられるほど優れていること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "屈指",
+        "relationWord": "有数"
+      }
+    },
+    {
+      "kanji": "混乱",
+      "choices": [
+        "紛糾",
+        "秩序",
+        "混合",
+        "糾弾"
+      ],
+      "answer": "紛糾",
+      "explain": "正解: 紛糾\nどちらも、物事が乱れてまとまらないこと。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "混乱",
+        "relationWord": "紛糾"
+      }
+    },
+    {
+      "kanji": "隠棲",
+      "choices": [
+        "隠遁",
+        "隠蔽",
+        "隠忍",
+        "栖息"
+      ],
+      "answer": "隠遁",
+      "explain": "正解: 隠遁\nどちらも、俗世間を離れてひっそり暮らすこと。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "隠棲",
+        "relationWord": "隠遁"
+      }
+    },
+    {
+      "kanji": "罵倒",
+      "choices": [
+        "痛罵",
+        "称賛",
+        "圧倒",
+        "傾倒"
+      ],
+      "answer": "痛罵",
+      "explain": "正解: 痛罵\nどちらも、激しくののしること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "罵倒",
+        "relationWord": "痛罵"
+      }
+    },
+    {
+      "kanji": "未練",
+      "choices": [
+        "執着",
+        "未熟",
+        "修練",
+        "熟練"
+      ],
+      "answer": "執着",
+      "explain": "正解: 執着\nどちらも、心がとらわれて思い切れないこと。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "未練",
+        "relationWord": "執着"
+      }
+    },
+    {
+      "kanji": "決心",
+      "choices": [
+        "覚悟",
+        "決裂",
+        "決算",
+        "放心"
+      ],
+      "answer": "覚悟",
+      "explain": "正解: 覚悟\nどちらも、心を決めること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "決心",
+        "relationWord": "覚悟"
+      }
+    },
+    {
+      "kanji": "横柄",
+      "choices": [
+        "尊大",
+        "謙虚",
+        "寛容",
+        "横断"
+      ],
+      "answer": "尊大",
+      "explain": "正解: 尊大\nどちらも、偉そうにして人を見下すこと。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "横柄",
+        "relationWord": "尊大"
+      }
+    },
+    {
+      "kanji": "豊富",
+      "choices": [
+        "潤沢",
+        "欠乏",
+        "枯渇",
+        "豊作"
+      ],
+      "answer": "潤沢",
+      "explain": "正解: 潤沢\nどちらも、物が十分にあること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "豊富",
+        "relationWord": "潤沢"
+      }
+    },
+    {
+      "kanji": "手本",
+      "choices": [
+        "亀鑑",
+        "手腕",
+        "鑑賞",
+        "亀裂"
+      ],
+      "answer": "亀鑑",
+      "explain": "正解: 亀鑑\nどちらも、行いの模範となるもの。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "手本",
+        "relationWord": "亀鑑"
+      }
+    },
+    {
+      "kanji": "才能",
+      "choices": [
+        "天稟",
+        "天命",
+        "稟議",
+        "天候"
+      ],
+      "answer": "天稟",
+      "explain": "正解: 天稟\nどちらも、生まれつき備わった優れた能力。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "才能",
+        "relationWord": "天稟"
+      }
+    },
+    {
+      "kanji": "臨終",
+      "choices": [
+        "末期",
+        "臨時",
+        "初期",
+        "終始"
+      ],
+      "answer": "末期",
+      "explain": "正解: 末期\nどちらも、死にぎわ。「末期」は「まつご」と読む。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "臨終",
+        "relationWord": "末期"
+      }
+    },
+    {
+      "kanji": "不朽",
+      "choices": [
+        "不滅",
+        "不屈",
+        "不備",
+        "腐朽"
+      ],
+      "answer": "不滅",
+      "explain": "正解: 不滅\nどちらも、いつまでも滅びないこと。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "不朽",
+        "relationWord": "不滅"
+      }
+    },
+    {
+      "kanji": "交渉",
+      "choices": [
+        "折衝",
+        "衝突",
+        "交代",
+        "折半"
+      ],
+      "answer": "折衝",
+      "explain": "正解: 折衝\nどちらも、相手と話し合って取り決めること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "交渉",
+        "relationWord": "折衝"
+      }
+    },
+    {
+      "kanji": "了解",
+      "choices": [
+        "諒承",
+        "解散",
+        "承継",
+        "誤解"
+      ],
+      "answer": "諒承",
+      "explain": "正解: 諒承\nどちらも、事情をくんで承知すること。",
+      "kind": "synonym",
+      "tags": [
+        "類義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "synonym",
+        "targetWord": "了解",
+        "relationWord": "諒承"
+      }
+    }
+  ]
+}

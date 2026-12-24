@@ -1,0 +1,365 @@
+{
+  "stage": 403,
+  "questions": [
+    {
+      "kanji": "凌駕",
+      "prompt": "りょうが",
+      "choices": [
+        "凌駕",
+        "陵駕",
+        "凌賀",
+        "稜駕"
+      ],
+      "answer": "凌駕",
+      "explain": "意味: 他をしのいでその上に出ること。\n正解: 凌駕（りょうが）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "りょうが",
+        "kanaPrompt": "りょうが",
+        "targetKanji": "凌駕",
+        "meaning": "他をしのいでその上に出ること。"
+      }
+    },
+    {
+      "kanji": "凱旋",
+      "prompt": "がいせん",
+      "choices": [
+        "凱旋",
+        "凱施",
+        "剴旋",
+        "該旋"
+      ],
+      "answer": "凱旋",
+      "explain": "意味: 戦いに勝って帰ること。\n正解: 凱旋（がいせん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "がいせん",
+        "kanaPrompt": "がいせん",
+        "targetKanji": "凱旋",
+        "meaning": "戦いに勝って帰ること。"
+      }
+    },
+    {
+      "kanji": "鳳凰",
+      "prompt": "ほうおう",
+      "choices": [
+        "鳳凰",
+        "鳳皇",
+        "鳳翁",
+        "奉凰"
+      ],
+      "answer": "鳳凰",
+      "explain": "意味: 古代中国の想像上のめでたい鳥。\n正解: 鳳凰（ほうおう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ほうおう",
+        "kanaPrompt": "ほうおう",
+        "targetKanji": "鳳凰",
+        "meaning": "古代中国の想像上のめでたい鳥。"
+      }
+    },
+    {
+      "kanji": "恰幅",
+      "prompt": "かっぷく",
+      "choices": [
+        "恰幅",
+        "恰福",
+        "洽幅",
+        "格幅"
+      ],
+      "answer": "恰幅",
+      "explain": "意味: からだつき。肉づきがよく堂々としているさま。\n正解: 恰幅（かっぷく）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "かっぷく",
+        "kanaPrompt": "かっぷく",
+        "targetKanji": "恰幅",
+        "meaning": "からだつき。肉づきがよく堂々としているさま。"
+      }
+    },
+    {
+      "kanji": "曳航",
+      "prompt": "えいこう",
+      "choices": [
+        "曳航",
+        "曳行",
+        "洩航",
+        "栄航"
+      ],
+      "answer": "曳航",
+      "explain": "意味: 船が他の船を引いて航行すること。\n正解: 曳航（えいこう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "えいこう",
+        "kanaPrompt": "えいこう",
+        "targetKanji": "曳航",
+        "meaning": "船が他の船を引いて航行すること。"
+      }
+    },
+    {
+      "kanji": "遁走",
+      "prompt": "とんそう",
+      "choices": [
+        "遁走",
+        "盾走",
+        "遁奏",
+        "循走"
+      ],
+      "answer": "遁走",
+      "explain": "意味: 逃げ走ること。\n正解: 遁走（とんそう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "とんそう",
+        "kanaPrompt": "とんそう",
+        "targetKanji": "遁走",
+        "meaning": "逃げ走ること。"
+      }
+    },
+    {
+      "kanji": "挽回",
+      "prompt": "ばんかい",
+      "choices": [
+        "挽回",
+        "晩回",
+        "挽会",
+        "勉回"
+      ],
+      "answer": "挽回",
+      "explain": "意味: 失ったものを取り戻すこと。\n正解: 挽回（ばんかい）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ばんかい",
+        "kanaPrompt": "ばんかい",
+        "targetKanji": "挽回",
+        "meaning": "失ったものを取り戻すこと。"
+      }
+    },
+    {
+      "kanji": "強靱",
+      "prompt": "きょうじん",
+      "choices": [
+        "強靱",
+        "強刃",
+        "強仁",
+        "強認"
+      ],
+      "answer": "強靱",
+      "explain": "意味: しなやかで強いこと。\n正解: 強靱（きょうじん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "きょうじん",
+        "kanaPrompt": "きょうじん",
+        "targetKanji": "強靱",
+        "meaning": "しなやかで強いこと。"
+      }
+    },
+    {
+      "kanji": "慧眼",
+      "prompt": "けいがん",
+      "choices": [
+        "慧眼",
+        "恵眼",
+        "慧顔",
+        "彗眼"
+      ],
+      "answer": "慧眼",
+      "explain": "意味: 物事の本質を見抜く鋭い眼力。\n正解: 慧眼（けいがん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "けいがん",
+        "kanaPrompt": "けいがん",
+        "targetKanji": "慧眼",
+        "meaning": "物事の本質を見抜く鋭い眼力。"
+      }
+    },
+    {
+      "kanji": "燎原",
+      "prompt": "りょうげん",
+      "choices": [
+        "燎原",
+        "療原",
+        "燎源",
+        "遼原"
+      ],
+      "answer": "燎原",
+      "explain": "意味: 野原を焼くこと。「燎原の火」で、勢いが盛んで防ぎ止められないことのたとえ。\n正解: 燎原（りょうげん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "writing",
+        "kana": "りょうげん",
+        "kanaPrompt": "りょうげん",
+        "targetKanji": "燎原",
+        "meaning": "野原を焼くこと。「燎原の火」で、勢いが盛んで防ぎ止められないことのたとえ。"
+      }
+    },
+    {
+      "kanji": "編纂",
+      "prompt": "へんさん",
+      "choices": [
+        "編纂",
+        "編簒",
+        "偏纂",
+        "編算"
+      ],
+      "answer": "編纂",
+      "explain": "意味: 資料を集めて書物にまとめること。\n正解: 編纂（へんさん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "へんさん",
+        "kanaPrompt": "へんさん",
+        "targetKanji": "編纂",
+        "meaning": "資料を集めて書物にまとめること。"
+      }
+    },
+    {
+      "kanji": "猶予",
+      "prompt": "ゆうよ",
+      "choices": [
+        "猶予",
+        "猶余",
+        "悠予",
+        "有予"
+      ],
+      "answer": "猶予",
+      "explain": "意味: 実行の期日を延ばすこと。ためらうこと。\n正解: 猶予（ゆうよ）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ゆうよ",
+        "kanaPrompt": "ゆうよ",
+        "targetKanji": "猶予",
+        "meaning": "実行の期日を延ばすこと。ためらうこと。"
+      }
+    },
+    {
+      "kanji": "瀕死",
+      "prompt": "ひんし",
+      "choices": [
+        "瀕死",
+        "頻死",
+        "瀕至",
+        "濱死"
+      ],
+      "answer": "瀕死",
+      "explain": "意味: 今にも死にそうなこと。\n正解: 瀕死（ひんし）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ひんし",
+        "kanaPrompt": "ひんし",
+        "targetKanji": "瀕死",
+        "meaning": "今にも死にそうなこと。"
+      }
+    },
+    {
+      "kanji": "逗留",
+      "prompt": "とうりゅう",
+      "choices": [
+        "逗留",
+        "豆留",
+        "逗流",
+        "頭留"
+      ],
+      "answer": "逗留",
+      "explain": "意味: 旅先にしばらく滞在すること。\n正解: 逗留（とうりゅう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "とうりゅう",
+        "kanaPrompt": "とうりゅう",
+        "targetKanji": "逗留",
+        "meaning": "旅先にしばらく滞在すること。"
+      }
+    },
+    {
+      "kanji": "撞着",
+      "prompt": "どうちゃく",
+      "choices": [
+        "撞着",
+        "憧着",
+        "童着",
+        "鐘着"
+      ],
+      "answer": "撞着",
+      "explain": "意味: つじつまが合わないこと。矛盾。\n正解: 撞着（どうちゃく）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "どうちゃく",
+        "kanaPrompt": "どうちゃく",
+        "targetKanji": "撞着",
+        "meaning": "つじつまが合わないこと。矛盾。"
+      }
+    }
+  ]
+}

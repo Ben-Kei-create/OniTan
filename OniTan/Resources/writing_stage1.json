@@ -2,39 +2,88 @@
   "stage": 401,
   "questions": [
     {
-      "kanji": "絢爛",
-      "prompt": "「けんらん」を漢字で書くと？",
+      "kanji": "斡旋",
+      "prompt": "あっせん",
       "choices": [
-        "絢爛",
-        "紋爛",
-        "絃爛",
-        "綺爛"
+        "斡旋",
+        "幹旋",
+        "斡施",
+        "乾旋"
       ],
-      "answer": "絢爛",
-      "explain": "意味: 華やかで美しいこと\n正解: 絢爛（けんらん）",
+      "answer": "斡旋",
+      "explain": "意味: 間に入って、うまく取り持つこと。\n正解: 斡旋（あっせん）",
       "kind": "writing",
       "tags": [
         "書き取り"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "あっせん",
+        "kanaPrompt": "あっせん",
+        "targetKanji": "斡旋",
+        "meaning": "間に入って、うまく取り持つこと。"
+      }
+    },
+    {
+      "kanji": "絢爛",
+      "prompt": "けんらん",
+      "choices": [
+        "絢爛",
+        "絢欄",
+        "拳爛",
+        "絹爛"
+      ],
+      "answer": "絢爛",
+      "explain": "意味: きらびやかで美しいさま。\n正解: 絢爛（けんらん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
       "payload": {
         "type": "writing",
         "kana": "けんらん",
         "kanaPrompt": "けんらん",
-        "targetKanji": "絢爛"
+        "targetKanji": "絢爛",
+        "meaning": "きらびやかで美しいさま。"
       }
     },
     {
-      "kanji": "進捗",
-      "prompt": "「しんちょく」を漢字で書くと？",
+      "kanji": "竣工",
+      "prompt": "しゅんこう",
       "choices": [
-        "進捗",
-        "進陟",
-        "進渉",
-        "進歩"
+        "竣工",
+        "峻工",
+        "俊工",
+        "駿工"
       ],
-      "answer": "進捗",
-      "explain": "意味: 物事が進みはかどること\n正解: 進捗（しんちょく）",
+      "answer": "竣工",
+      "explain": "意味: 工事が完了すること。\n正解: 竣工（しゅんこう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "しゅんこう",
+        "kanaPrompt": "しゅんこう",
+        "targetKanji": "竣工",
+        "meaning": "工事が完了すること。"
+      }
+    },
+    {
+      "kanji": "喧伝",
+      "prompt": "けんでん",
+      "choices": [
+        "喧伝",
+        "喧転",
+        "誼伝",
+        "健伝"
+      ],
+      "answer": "喧伝",
+      "explain": "意味: 盛んに言いふらすこと。\n正解: 喧伝（けんでん）",
       "kind": "writing",
       "tags": [
         "書き取り"
@@ -42,22 +91,167 @@
       "difficulty": 4,
       "payload": {
         "type": "writing",
-        "kana": "しんちょく",
-        "kanaPrompt": "しんちょく",
-        "targetKanji": "進捗"
+        "kana": "けんでん",
+        "kanaPrompt": "けんでん",
+        "targetKanji": "喧伝",
+        "meaning": "盛んに言いふらすこと。"
       }
     },
     {
-      "kanji": "氾濫",
-      "prompt": "「はんらん」を漢字で書くと？",
+      "kanji": "詮索",
+      "prompt": "せんさく",
       "choices": [
-        "氾濫",
-        "犯濫",
-        "汎濫",
-        "凡濫"
+        "詮索",
+        "栓索",
+        "詮策",
+        "銓索"
       ],
-      "answer": "氾濫",
-      "explain": "意味: 水があふれ出ること。物事が出回りすぎること\n正解: 氾濫（はんらん）",
+      "answer": "詮索",
+      "explain": "意味: 細かいところまで探り調べること。\n正解: 詮索（せんさく）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "せんさく",
+        "kanaPrompt": "せんさく",
+        "targetKanji": "詮索",
+        "meaning": "細かいところまで探り調べること。"
+      }
+    },
+    {
+      "kanji": "螺旋",
+      "prompt": "らせん",
+      "choices": [
+        "螺旋",
+        "羅旋",
+        "螺施",
+        "蝶旋"
+      ],
+      "answer": "螺旋",
+      "explain": "意味: 巻き貝の殻のような渦巻き状の曲線。\n正解: 螺旋（らせん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "らせん",
+        "kanaPrompt": "らせん",
+        "targetKanji": "螺旋",
+        "meaning": "巻き貝の殻のような渦巻き状の曲線。"
+      }
+    },
+    {
+      "kanji": "萌芽",
+      "prompt": "ほうが",
+      "choices": [
+        "萌芽",
+        "崩芽",
+        "萌牙",
+        "峰芽"
+      ],
+      "answer": "萌芽",
+      "explain": "意味: 芽生え。物事の始まり。\n正解: 萌芽（ほうが）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ほうが",
+        "kanaPrompt": "ほうが",
+        "targetKanji": "萌芽",
+        "meaning": "芽生え。物事の始まり。"
+      }
+    },
+    {
+      "kanji": "黎明",
+      "prompt": "れいめい",
+      "choices": [
+        "黎明",
+        "麗明",
+        "黎冥",
+        "励明"
+      ],
+      "answer": "黎明",
+      "explain": "意味: 夜明け。新しい時代の始まり。\n正解: 黎明（れいめい）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "れいめい",
+        "kanaPrompt": "れいめい",
+        "targetKanji": "黎明",
+        "meaning": "夜明け。新しい時代の始まり。"
+      }
+    },
+    {
+      "kanji": "勃興",
+      "prompt": "ぼっこう",
+      "choices": [
+        "勃興",
+        "渤興",
+        "勃攻",
+        "勃昂"
+      ],
+      "answer": "勃興",
+      "explain": "意味: 急に勢いを得て盛んになること。\n正解: 勃興（ぼっこう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ぼっこう",
+        "kanaPrompt": "ぼっこう",
+        "targetKanji": "勃興",
+        "meaning": "急に勢いを得て盛んになること。"
+      }
+    },
+    {
+      "kanji": "颯爽",
+      "prompt": "さっそう",
+      "choices": [
+        "颯爽",
+        "颯走",
+        "楓爽",
+        "颯壮"
+      ],
+      "answer": "颯爽",
+      "explain": "意味: 姿や態度がきびきびとして気持ちのよいさま。\n正解: 颯爽（さっそう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "さっそう",
+        "kanaPrompt": "さっそう",
+        "targetKanji": "颯爽",
+        "meaning": "姿や態度がきびきびとして気持ちのよいさま。"
+      }
+    },
+    {
+      "kanji": "忽然",
+      "prompt": "こつぜん",
+      "choices": [
+        "忽然",
+        "惚然",
+        "忽前",
+        "怱然"
+      ],
+      "answer": "忽然",
+      "explain": "意味: たちまち。不意に。\n正解: 忽然（こつぜん）",
       "kind": "writing",
       "tags": [
         "書き取り"
@@ -65,22 +259,71 @@
       "difficulty": 4,
       "payload": {
         "type": "writing",
-        "kana": "はんらん",
-        "kanaPrompt": "はんらん",
-        "targetKanji": "氾濫"
+        "kana": "こつぜん",
+        "kanaPrompt": "こつぜん",
+        "targetKanji": "忽然",
+        "meaning": "たちまち。不意に。"
       }
     },
     {
-      "kanji": "漏洩",
-      "prompt": "「ろうえい」を漢字で書くと？",
+      "kanji": "毅然",
+      "prompt": "きぜん",
       "choices": [
-        "漏洩",
-        "漏泄",
-        "漏曳",
-        "漏鋭"
+        "毅然",
+        "殻然",
+        "毅前",
+        "穀然"
       ],
-      "answer": "漏洩",
-      "explain": "意味: 秘密などが外部にもれること\n正解: 漏洩（ろうえい）",
+      "answer": "毅然",
+      "explain": "意味: 意志が強く、物事に動じないさま。\n正解: 毅然（きぜん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "きぜん",
+        "kanaPrompt": "きぜん",
+        "targetKanji": "毅然",
+        "meaning": "意志が強く、物事に動じないさま。"
+      }
+    },
+    {
+      "kanji": "完璧",
+      "prompt": "かんぺき",
+      "choices": [
+        "完璧",
+        "完壁",
+        "完癖",
+        "完碧"
+      ],
+      "answer": "完璧",
+      "explain": "意味: 欠点がまったくないこと。\n正解: 完璧（かんぺき）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "かんぺき",
+        "kanaPrompt": "かんぺき",
+        "targetKanji": "完璧",
+        "meaning": "欠点がまったくないこと。"
+      }
+    },
+    {
+      "kanji": "寵愛",
+      "prompt": "ちょうあい",
+      "choices": [
+        "寵愛",
+        "龍愛",
+        "寵哀",
+        "籠愛"
+      ],
+      "answer": "寵愛",
+      "explain": "意味: 特別にかわいがること。\n正解: 寵愛（ちょうあい）",
       "kind": "writing",
       "tags": [
         "書き取り"
@@ -88,22 +331,23 @@
       "difficulty": 4,
       "payload": {
         "type": "writing",
-        "kana": "ろうえい",
-        "kanaPrompt": "ろうえい",
-        "targetKanji": "漏洩"
+        "kana": "ちょうあい",
+        "kanaPrompt": "ちょうあい",
+        "targetKanji": "寵愛",
+        "meaning": "特別にかわいがること。"
       }
     },
     {
-      "kanji": "補塡",
-      "prompt": "「ほてん」を漢字で書くと？",
+      "kanji": "畢竟",
+      "prompt": "ひっきょう",
       "choices": [
-        "補塡",
-        "補填",
-        "補典",
-        "補顛"
+        "畢竟",
+        "必竟",
+        "畢境",
+        "筆竟"
       ],
-      "answer": "補塡",
-      "explain": "意味: 不足を補い埋めること\n正解: 補塡（ほてん）",
+      "answer": "畢竟",
+      "explain": "意味: つまるところ。結局。\n正解: 畢竟（ひっきょう）",
       "kind": "writing",
       "tags": [
         "書き取り"
@@ -111,239 +355,10 @@
       "difficulty": 4,
       "payload": {
         "type": "writing",
-        "kana": "ほてん",
-        "kanaPrompt": "ほてん",
-        "targetKanji": "補塡"
-      }
-    },
-    {
-      "kanji": "膾炙",
-      "prompt": "「かいしゃ」を漢字で書くと？",
-      "choices": [
-        "膾炙",
-        "膾灸",
-        "鱠炙",
-        "膾赤"
-      ],
-      "answer": "膾炙",
-      "explain": "意味: 広く世間に知れ渡ること\n正解: 膾炙（かいしゃ）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "かいしゃ",
-        "kanaPrompt": "かいしゃ",
-        "targetKanji": "膾炙"
-      }
-    },
-    {
-      "kanji": "矜持",
-      "prompt": "「きょうじ」を漢字で書くと？",
-      "choices": [
-        "矜持",
-        "矜恃",
-        "衿持",
-        "衿侍"
-      ],
-      "answer": "矜持",
-      "explain": "意味: 自分の能力を信じて持つ誇り\n正解: 矜持（きょうじ）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "きょうじ",
-        "kanaPrompt": "きょうじ",
-        "targetKanji": "矜持"
-      }
-    },
-    {
-      "kanji": "逡巡",
-      "prompt": "「しゅんじゅん」を漢字で書くと？",
-      "choices": [
-        "逡巡",
-        "遜巡",
-        "逡順",
-        "峻巡"
-      ],
-      "answer": "逡巡",
-      "explain": "意味: 決心がつかず躊躇すること\n正解: 逡巡（しゅんじゅん）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "しゅんじゅん",
-        "kanaPrompt": "しゅんじゅん",
-        "targetKanji": "逡巡"
-      }
-    },
-    {
-      "kanji": "吝嗇",
-      "prompt": "「りんしょく」を漢字で書くと？",
-      "choices": [
-        "吝嗇",
-        "吝薔",
-        "隣嗇",
-        "悋嗇"
-      ],
-      "answer": "吝嗇",
-      "explain": "意味: 金銭を出し惜しみすること\n正解: 吝嗇（りんしょく）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "りんしょく",
-        "kanaPrompt": "りんしょく",
-        "targetKanji": "吝嗇"
-      }
-    },
-    {
-      "kanji": "憔悴",
-      "prompt": "「しょうすい」を漢字で書くと？",
-      "choices": [
-        "憔悴",
-        "焦悴",
-        "憔翠",
-        "樵悴"
-      ],
-      "answer": "憔悴",
-      "explain": "意味: やつれ衰えること\n正解: 憔悴（しょうすい）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "しょうすい",
-        "kanaPrompt": "しょうすい",
-        "targetKanji": "憔悴"
-      }
-    },
-    {
-      "kanji": "跋扈",
-      "prompt": "「ばっこ」を漢字で書くと？",
-      "choices": [
-        "跋扈",
-        "抜扈",
-        "跋弧",
-        "跋壺"
-      ],
-      "answer": "跋扈",
-      "explain": "意味: 勝手気ままに振る舞うこと\n正解: 跋扈（ばっこ）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "ばっこ",
-        "kanaPrompt": "ばっこ",
-        "targetKanji": "跋扈"
-      }
-    },
-    {
-      "kanji": "懊悩",
-      "prompt": "「おうのう」を漢字で書くと？",
-      "choices": [
-        "懊悩",
-        "奥悩",
-        "懊脳",
-        "懊能"
-      ],
-      "answer": "懊悩",
-      "explain": "意味: 思い悩み苦しむこと\n正解: 懊悩（おうのう）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "おうのう",
-        "kanaPrompt": "おうのう",
-        "targetKanji": "懊悩"
-      }
-    },
-    {
-      "kanji": "瑕疵",
-      "prompt": "「かし」を漢字で書くと？",
-      "choices": [
-        "瑕疵",
-        "暇疵",
-        "瑕庇",
-        "瑕此"
-      ],
-      "answer": "瑕疵",
-      "explain": "意味: きずや欠点\n正解: 瑕疵（かし）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "かし",
-        "kanaPrompt": "かし",
-        "targetKanji": "瑕疵"
-      }
-    },
-    {
-      "kanji": "葛藤",
-      "prompt": "「かっとう」を漢字で書くと？",
-      "choices": [
-        "葛藤",
-        "喝藤",
-        "括藤",
-        "葛等"
-      ],
-      "answer": "葛藤",
-      "explain": "意味: 心の中の対立や争い\n正解: 葛藤（かっとう）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "かっとう",
-        "kanaPrompt": "かっとう",
-        "targetKanji": "葛藤"
-      }
-    },
-    {
-      "kanji": "驕慢",
-      "prompt": "「きょうまん」を漢字で書くと？",
-      "choices": [
-        "驕慢",
-        "嬌慢",
-        "矯慢",
-        "驕漫"
-      ],
-      "answer": "驕慢",
-      "explain": "意味: おごり高ぶり人を見下すこと\n正解: 驕慢（きょうまん）",
-      "kind": "writing",
-      "tags": [
-        "書き取り"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "writing",
-        "kana": "きょうまん",
-        "kanaPrompt": "きょうまん",
-        "targetKanji": "驕慢"
+        "kana": "ひっきょう",
+        "kanaPrompt": "ひっきょう",
+        "targetKanji": "畢竟",
+        "meaning": "つまるところ。結局。"
       }
     }
   ]

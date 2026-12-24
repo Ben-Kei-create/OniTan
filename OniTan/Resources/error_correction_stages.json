@@ -4,7 +4,13 @@
       "id": 501,
       "file": "error_correction_stage1.json",
       "title": "誤字訂正 1",
-      "difficulty": 4
+      "difficulty": 3
+    },
+    {
+      "id": 502,
+      "file": "error_correction_stage2.json",
+      "title": "誤字訂正 2",
+      "difficulty": 3
     }
   ]
 }

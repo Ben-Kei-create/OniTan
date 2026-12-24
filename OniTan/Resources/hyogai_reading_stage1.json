@@ -3,125 +3,102 @@
   "questions": [
     {
       "kanji": "強か",
-      "prompt": "「強か」の読みは？",
       "choices": [
         "したたか",
         "つよか",
-        "したか",
-        "こわか"
+        "こわか",
+        "きょうか"
       ],
       "answer": "したたか",
-      "explain": "「強か」は「したたか」と読む。強い意志を持つ様子。手ごわい",
+      "explain": "例文: 彼女は強かな交渉人として知られる。\n正解の読み: したたか\n意味: 手ごわく、しぶといさま。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "強",
-        "sentenceContext": "彼女は強かな交渉人だ。"
+        "targetKanji": "強か",
+        "sentenceContext": "彼女は強かな交渉人として知られる。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "態と",
-      "prompt": "「態と」の読みは？",
       "choices": [
         "わざと",
         "たいと",
         "ざまと",
-        "さまと"
+        "ことと"
       ],
       "answer": "わざと",
-      "explain": "「態と」は「わざと」と読む。故意に。意図的に",
+      "explain": "例文: 態と負けて相手に花を持たせた。\n正解の読み: わざと\n意味: 故意に。わざわざ。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "態",
-        "sentenceContext": "態と知らない振りをした。"
-      }
-    },
-    {
-      "kanji": "準える",
-      "prompt": "「準える」の読みは？",
-      "choices": [
-        "なぞらえる",
-        "じゅんえる",
-        "ならえる",
-        "ひとしえる"
-      ],
-      "answer": "なぞらえる",
-      "explain": "「準える」は「なぞらえる」と読む。似たものに当てはめること",
-      "kind": "hyogaiReading",
-      "tags": [
-        "表外の読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "hyogaiReading",
-        "targetKanji": "準",
-        "sentenceContext": "古典に準えて解釈する。"
+        "targetKanji": "態と",
+        "sentenceContext": "態と負けて相手に花を持たせた。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "労う",
-      "prompt": "「労う」の読みは？",
       "choices": [
         "ねぎらう",
+        "いたわう",
         "ろうう",
-        "つかろう",
-        "いたわう"
+        "つかろう"
       ],
       "answer": "ねぎらう",
-      "explain": "「労う」は「ねぎらう」と読む。苦労や骨折りに感謝すること",
+      "explain": "例文: 部下の長年の苦労を労う。\n正解の読み: ねぎらう\n意味: 苦労や骨折りに感謝し、いたわる。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "労",
-        "sentenceContext": "長年の功績を労う。"
+        "targetKanji": "労う",
+        "sentenceContext": "部下の長年の苦労を労う。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "設える",
-      "prompt": "「設える」の読みは？",
       "choices": [
         "しつらえる",
-        "もうける",
-        "たてる",
-        "そなえる"
+        "もうけえる",
+        "そなえる",
+        "せつえる"
       ],
       "answer": "しつらえる",
-      "explain": "「設える」は「しつらえる」と読む。整え飾ること。準備すること",
+      "explain": "例文: 客間を美しく設える。\n正解の読み: しつらえる\n意味: 部屋などを飾りつけて整える。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "設",
-        "sentenceContext": "客間を美しく設える。"
+        "targetKanji": "設える",
+        "sentenceContext": "客間を美しく設える。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "論う",
-      "prompt": "「論う」の読みは？",
       "choices": [
         "あげつらう",
-        "ろんう",
-        "とくう",
-        "のべう"
+        "ろんじらう",
+        "あげつろう",
+        "とがめらう"
       ],
       "answer": "あげつらう",
-      "explain": "「論う」は「あげつらう」と読む。物事の是非を議論すること",
+      "explain": "例文: 他人の欠点ばかり論う。\n正解の読み: あげつらう\n意味: あれこれと取り立てて言う。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
@@ -129,206 +106,295 @@
       "difficulty": 4,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "論",
-        "sentenceContext": "他人の過失を論う。"
+        "targetKanji": "論う",
+        "sentenceContext": "他人の欠点ばかり論う。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "具に",
-      "prompt": "「具に」の読みは？",
       "choices": [
         "つぶさに",
         "ぐに",
         "そなに",
-        "ともに"
+        "つまびに"
       ],
       "answer": "つぶさに",
-      "explain": "「具に」は「つぶさに」と読む。詳しく。細かいところまで",
+      "explain": "例文: 事件の経過を具に報告する。\n正解の読み: つぶさに\n意味: 詳しく。細かく。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "具",
-        "sentenceContext": "事情を具に報告する。"
+        "targetKanji": "具に",
+        "sentenceContext": "事件の経過を具に報告する。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "戦く",
-      "prompt": "「戦く」の読みは？",
       "choices": [
         "おののく",
         "いくさく",
         "たたかく",
-        "そよく"
+        "ふるく"
       ],
       "answer": "おののく",
-      "explain": "「戦く」は「おののく」と読む。恐怖で震えること",
+      "explain": "例文: 恐怖に戦く。\n正解の読み: おののく\n意味: 恐ろしさに体が震える。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "戦",
-        "sentenceContext": "恐ろしさに戦く。"
+        "targetKanji": "戦く",
+        "sentenceContext": "恐怖に戦く。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "長ける",
-      "prompt": "「長ける」の読みは？",
       "choices": [
         "たける",
-        "おさける",
         "ながける",
-        "すぐける"
+        "おさける",
+        "ちょうける"
       ],
       "answer": "たける",
-      "explain": "「長ける」は「たける」と読む。ある分野に優れること",
+      "explain": "例文: 交渉術に長ける彼に任せよう。\n正解の読み: たける\n意味: すぐれている。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "長",
-        "sentenceContext": "武芸に長けた人物だ。"
-      }
-    },
-    {
-      "kanji": "集る",
-      "prompt": "「集る」の読みは？",
-      "choices": [
-        "たかる",
-        "あつる",
-        "つどる",
-        "むらがる"
-      ],
-      "answer": "たかる",
-      "explain": "「集る」は「たかる」と読む。群がり寄ること。金品をせびること",
-      "kind": "hyogaiReading",
-      "tags": [
-        "表外の読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "hyogaiReading",
-        "targetKanji": "集",
-        "sentenceContext": "虫が灯りに集る。"
-      }
-    },
-    {
-      "kanji": "漸く",
-      "prompt": "「漸く」の読みは？",
-      "choices": [
-        "ようやく",
-        "しばらく",
-        "ぜんく",
-        "ほぼく"
-      ],
-      "answer": "ようやく",
-      "explain": "「漸く」は「ようやく」と読む。やっとのことで。しだいに",
-      "kind": "hyogaiReading",
-      "tags": [
-        "表外の読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "hyogaiReading",
-        "targetKanji": "漸",
-        "sentenceContext": "漸く目的地に着いた。"
+        "targetKanji": "長ける",
+        "sentenceContext": "交渉術に長ける彼に任せよう。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "与る",
-      "prompt": "「与る」の読みは？",
       "choices": [
         "あずかる",
         "あたえる",
-        "くみする",
-        "ともにする"
+        "ともなる",
+        "よる"
       ],
       "answer": "あずかる",
-      "explain": "「与る」は「あずかる」と読む。関係する。参加する",
+      "explain": "例文: 国政に与る立場にある。\n正解の読み: あずかる\n意味: 関係する。かかわる。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "与",
-        "sentenceContext": "国政に与る立場にある。"
-      }
-    },
-    {
-      "kanji": "清い",
-      "prompt": "「清い」の読みは？",
-      "choices": [
-        "すがい",
-        "きよい",
-        "さやい",
-        "あおい"
-      ],
-      "answer": "すがい",
-      "explain": "「清い」は「すがい」と読む。清らかで爽やかな（「すがすがしい」の古語的用法）",
-      "kind": "hyogaiReading",
-      "tags": [
-        "表外の読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "hyogaiReading",
-        "targetKanji": "清",
-        "sentenceContext": "清い風が吹き抜ける。"
-      }
-    },
-    {
-      "kanji": "懐く",
-      "prompt": "「懐く」の読みは？",
-      "choices": [
-        "なつく",
-        "ふところく",
-        "おもく",
-        "いだく"
-      ],
-      "answer": "なつく",
-      "explain": "「懐く」は「なつく」と読む。親しみを持って近づくこと",
-      "kind": "hyogaiReading",
-      "tags": [
-        "表外の読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "hyogaiReading",
-        "targetKanji": "懐",
-        "sentenceContext": "子猫がすぐに懐く。"
+        "targetKanji": "与る",
+        "sentenceContext": "国政に与る立場にある。",
+        "readingType": "hyogai"
       }
     },
     {
       "kanji": "弁える",
-      "prompt": "「弁える」の読みは？",
       "choices": [
         "わきまえる",
         "べんえる",
-        "つとえる",
-        "さばえる"
+        "ただえる",
+        "おさえる"
       ],
       "answer": "わきまえる",
-      "explain": "「弁える」は「わきまえる」と読む。物事の道理を理解すること",
+      "explain": "例文: 大人なら場所柄を弁えるべきだ。\n正解の読み: わきまえる\n意味: 物事の道理や区別を心得る。",
       "kind": "hyogaiReading",
       "tags": [
         "表外の読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "hyogaiReading",
-        "targetKanji": "弁",
-        "sentenceContext": "礼儀を弁える。"
+        "targetKanji": "弁える",
+        "sentenceContext": "大人なら場所柄を弁えるべきだ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "漸く",
+      "choices": [
+        "ようやく",
+        "しばらく",
+        "ぜんやく",
+        "すすやく"
+      ],
+      "answer": "ようやく",
+      "explain": "例文: 漸く目的地にたどり着いた。\n正解の読み: ようやく\n意味: やっとのことで。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "漸く",
+        "sentenceContext": "漸く目的地にたどり着いた。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "予め",
+      "choices": [
+        "あらかじめ",
+        "かねじめ",
+        "まえじめ",
+        "よじめ"
+      ],
+      "answer": "あらかじめ",
+      "explain": "例文: 会議の資料は予め配っておく。\n正解の読み: あらかじめ\n意味: 前もって。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "予め",
+        "sentenceContext": "会議の資料は予め配っておく。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "徐に",
+      "choices": [
+        "おもむろに",
+        "じょに",
+        "ゆるやかに",
+        "そろに"
+      ],
+      "answer": "おもむろに",
+      "explain": "例文: 老人は徐に口を開いた。\n正解の読み: おもむろに\n意味: ゆっくりと。静かに。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "徐に",
+        "sentenceContext": "老人は徐に口を開いた。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "頻りに",
+      "choices": [
+        "しきりに",
+        "ひんりに",
+        "しばりに",
+        "せわりに"
+      ],
+      "answer": "しきりに",
+      "explain": "例文: 犬が頻りに吠えている。\n正解の読み: しきりに\n意味: 何度も繰り返して。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "頻りに",
+        "sentenceContext": "犬が頻りに吠えている。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "拘る",
+      "choices": [
+        "こだわる",
+        "とどまる",
+        "こうる",
+        "とらわる"
+      ],
+      "answer": "こだわる",
+      "explain": "例文: 細部にまで拘る。\n正解の読み: こだわる\n意味: ささいなことにとらわれる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "拘る",
+        "sentenceContext": "細部にまで拘る。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "認める",
+      "choices": [
+        "したためる",
+        "したたむる",
+        "しるめる",
+        "かきとめる"
+      ],
+      "answer": "したためる",
+      "explain": "例文: 旧友に手紙を認める。\n正解の読み: したためる\n意味: 書き記す。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "認める",
+        "sentenceContext": "旧友に手紙を認める。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "遍く",
+      "choices": [
+        "あまねく",
+        "へんく",
+        "ことごとく",
+        "ひろく"
+      ],
+      "answer": "あまねく",
+      "explain": "例文: その名は遍く世に知られている。\n正解の読み: あまねく\n意味: 広く行きわたって。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "遍く",
+        "sentenceContext": "その名は遍く世に知られている。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "宛ら",
+      "choices": [
+        "さながら",
+        "あたかも",
+        "あてら",
+        "えんら"
+      ],
+      "answer": "さながら",
+      "explain": "例文: 宛ら絵のような景色だ。\n正解の読み: さながら\n意味: まるで。そっくり。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "宛ら",
+        "sentenceContext": "宛ら絵のような景色だ。",
+        "readingType": "hyogai"
       }
     }
   ]

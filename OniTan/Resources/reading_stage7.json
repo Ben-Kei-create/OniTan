@@ -2,318 +2,423 @@
   "stage": 7,
   "questions": [
     {
-      "kanji": "摺り",
+      "kanji": "楚々",
       "choices": [
-        "す",
-        "こす",
-        "きざ",
-        "よ"
+        "そそ",
+        "しょしょ",
+        "そうそう",
+        "ちょちょ"
       ],
-      "answer": "す",
-      "explain": "例文: 両者の案を摺り合わせる。\n正解の読み: す\n意味: 物をすり合わせること。",
+      "answer": "そそ",
+      "explain": "例文: 楚々とした佇まいの女性だ。\n正解の読み: そそ\n意味: 清らかで美しいさま。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "摺",
-        "sentenceContext": "両者の案を摺り合わせる。"
+        "targetKanji": "楚々",
+        "sentenceContext": "楚々とした佇まいの女性だ。"
       }
     },
     {
-      "kanji": "叡断",
+      "kanji": "檀家",
       "choices": [
-        "えいだん",
-        "えいけつ",
-        "げいだん",
-        "せいだん"
+        "だんか",
+        "たんか",
+        "せんか",
+        "まゆか"
       ],
-      "answer": "えいだん",
-      "explain": "例文: 天子に叡断を求める。\n正解の読み: えいだん\n意味: 天子が下す決断。",
+      "answer": "だんか",
+      "explain": "例文: 寺の檀家総代を務める。\n正解の読み: だんか\n意味: 一定の寺に属し、布施などで寺を支える家。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "叡断",
-        "sentenceContext": "天子に叡断を求める。"
+        "targetKanji": "檀家",
+        "sentenceContext": "寺の檀家総代を務める。"
       }
     },
     {
-      "kanji": "舛語",
+      "kanji": "汀線",
       "choices": [
-        "せんご",
-        "ごせん",
-        "さくご",
-        "ぜんご"
+        "ていせん",
+        "ちょうせん",
+        "しょうせん",
+        "ていぜん"
       ],
-      "answer": "せんご",
-      "explain": "例文: 一つも舛語が見当たらない。\n正解の読み: せんご\n意味: 誤った言葉。",
+      "answer": "ていせん",
+      "explain": "例文: 台風で汀線が大きく後退した。\n正解の読み: ていせん\n意味: 海面と陸地との境界線。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "舛語",
-        "sentenceContext": "一つも舛語が見当たらない。"
+        "targetKanji": "汀線",
+        "sentenceContext": "台風で汀線が大きく後退した。"
       }
     },
     {
-      "kanji": "山砦",
+      "kanji": "淵源",
       "choices": [
-        "さんさい",
-        "さんちく",
-        "やまとりで",
-        "せんさい"
+        "えんげん",
+        "しゅくげん",
+        "ふちげん",
+        "えんがん"
       ],
-      "answer": "さんさい",
-      "explain": "例文: 要害の地に山砦を築く。\n正解の読み: さんさい\n意味: 山中に築いたとりで。",
+      "answer": "えんげん",
+      "explain": "例文: 日本文化の淵源をたどる。\n正解の読み: えんげん\n意味: 物事の起こり。みなもと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "山砦",
-        "sentenceContext": "要害の地に山砦を築く。"
+        "targetKanji": "淵源",
+        "sentenceContext": "日本文化の淵源をたどる。"
       }
     },
     {
-      "kanji": "詰問",
+      "kanji": "漕艇",
       "choices": [
-        "きつもん",
-        "けつもん",
-        "きつぶん",
-        "きつごん"
+        "そうてい",
+        "こうてい",
+        "そうせん",
+        "ぞうてい"
       ],
-      "answer": "きつもん",
-      "explain": "例文: 詰問も鋭く追及した。\n正解の読み: きつもん\n意味: 厳しく問いただすこと。",
+      "answer": "そうてい",
+      "explain": "例文: 大学の漕艇部に入る。\n正解の読み: そうてい\n意味: ボートをこぐこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "詰問",
-        "sentenceContext": "詰問も鋭く追及した。"
+        "targetKanji": "漕艇",
+        "sentenceContext": "大学の漕艇部に入る。"
       }
     },
     {
-      "kanji": "播種",
+      "kanji": "瀕死",
       "choices": [
-        "はしゅ",
-        "はんしゅ",
-        "ばんしゅ",
-        "さいしゅ"
+        "ひんし",
+        "ほんし",
+        "ひんじ",
+        "せんし"
       ],
-      "answer": "はしゅ",
-      "explain": "例文: 播種の農夫を描いた名画だ。\n正解の読み: はしゅ\n意味: 種をまくこと。",
+      "answer": "ひんし",
+      "explain": "例文: 瀕死の重傷を負う。\n正解の読み: ひんし\n意味: 今にも死にそうなこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "播種",
-        "sentenceContext": "播種の農夫を描いた名画だ。"
+        "targetKanji": "瀕死",
+        "sentenceContext": "瀕死の重傷を負う。"
       }
     },
     {
-      "kanji": "憐察",
+      "kanji": "烏有",
       "choices": [
-        "れんさつ",
-        "りんさつ",
-        "れんかん",
-        "こうさつ"
+        "うゆう",
+        "おゆう",
+        "ちょうゆう",
+        "からゆう"
       ],
-      "answer": "れんさつ",
-      "explain": "例文: どうか憐察賜りたい。\n正解の読み: れんさつ\n意味: 思いやって察すること。",
+      "answer": "うゆう",
+      "explain": "例文: 戦火で貴重な文献が烏有に帰した。\n正解の読み: うゆう\n意味: 何もないこと。「烏有に帰す」で全部なくなること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "憐察",
-        "sentenceContext": "どうか憐察賜りたい。"
+        "targetKanji": "烏有",
+        "sentenceContext": "戦火で貴重な文献が烏有に帰した。"
       }
     },
     {
-      "kanji": "閏月",
+      "kanji": "煌々",
       "choices": [
-        "じゅんげつ",
-        "うるうげつ",
-        "じゅんがつ",
-        "にゅうげつ"
+        "こうこう",
+        "おうおう",
+        "きょうきょう",
+        "こうごう"
       ],
-      "answer": "じゅんげつ",
-      "explain": "例文: 三年ごとに閏月を置く。\n正解の読み: じゅんげつ\n意味: 陰暦で閏年に加える一か月。",
+      "answer": "こうこう",
+      "explain": "例文: ネオンが煌々と夜の街を照らす。\n正解の読み: こうこう\n意味: きらきらと明るく輝くさま。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "閏月",
-        "sentenceContext": "三年ごとに閏月を置く。"
+        "targetKanji": "煌々",
+        "sentenceContext": "ネオンが煌々と夜の街を照らす。"
       }
     },
     {
-      "kanji": "砧杵",
+      "kanji": "燕尾服",
       "choices": [
-        "ちんしょ",
-        "ちんじょ",
-        "とうしょ",
-        "きぬたしょ"
+        "えんびふく",
+        "えんぴふく",
+        "つばめおふく",
+        "しゅうびふく"
       ],
-      "answer": "ちんしょ",
-      "explain": "例文: 家々から砧杵の音が聞こえる。\n正解の読み: ちんしょ\n意味: きぬたと、それを打つきね。",
+      "answer": "えんびふく",
+      "explain": "例文: 指揮者は燕尾服で舞台に現れた。\n正解の読み: えんびふく\n意味: 上着の後ろが燕の尾のように割れた男性の礼服。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "砧杵",
-        "sentenceContext": "家々から砧杵の音が聞こえる。"
+        "targetKanji": "燕尾服",
+        "sentenceContext": "指揮者は燕尾服で舞台に現れた。"
       }
     },
     {
-      "kanji": "朔北",
+      "kanji": "獅子吼",
       "choices": [
-        "さくほく",
-        "ぼくほく",
-        "さくぼく",
-        "ほくさく"
+        "ししく",
+        "ししこう",
+        "しじく",
+        "しりく"
       ],
-      "answer": "さくほく",
-      "explain": "例文: 朔北の荒野に寒風が吹く。\n正解の読み: さくほく\n意味: 北方。北の果て。",
+      "answer": "ししく",
+      "explain": "例文: 演説者は壇上で獅子吼した。\n正解の読み: ししく\n意味: 熱弁をふるうこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "朔北",
-        "sentenceContext": "朔北の荒野に寒風が吹く。"
+        "targetKanji": "獅子吼",
+        "sentenceContext": "演説者は壇上で獅子吼した。"
       }
     },
     {
-      "kanji": "世諺",
+      "kanji": "琢磨",
       "choices": [
-        "せいげん",
-        "せげん",
-        "よげん",
-        "せいごん"
+        "たくま",
+        "しょくま",
+        "たくば",
+        "ちくま"
       ],
-      "answer": "せいげん",
-      "explain": "例文: 世諺を輯めて辞書を編む。\n正解の読み: せいげん\n意味: 世間で語り継がれてきた言い伝え。",
+      "answer": "たくま",
+      "explain": "例文: 仲間と切磋琢磨して腕を磨く。\n正解の読み: たくま\n意味: 玉や石をみがくこと。学問や技芸を磨き上げること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "世諺",
-        "sentenceContext": "世諺を輯めて辞書を編む。"
+        "targetKanji": "琢磨",
+        "sentenceContext": "仲間と切磋琢磨して腕を磨く。"
       }
     },
     {
-      "kanji": "馴致",
+      "kanji": "禽獣",
       "choices": [
-        "じゅんち",
-        "じゅんし",
-        "くんち",
-        "しゅんち"
+        "きんじゅう",
+        "こんじゅう",
+        "きんしゅう",
+        "ぎんじゅう"
       ],
-      "answer": "じゅんち",
-      "explain": "例文: 動物を根気よく馴致する。\n正解の読み: じゅんち\n意味: 次第に慣れさせること。",
+      "answer": "きんじゅう",
+      "explain": "例文: 禽獣にも劣る振る舞いだ。\n正解の読み: きんじゅう\n意味: 鳥とけもの。道理をわきまえない者のたとえ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "馴致",
-        "sentenceContext": "動物を根気よく馴致する。"
+        "targetKanji": "禽獣",
+        "sentenceContext": "禽獣にも劣る振る舞いだ。"
       }
     },
     {
-      "kanji": "寛恕",
+      "kanji": "繫留",
       "choices": [
-        "かんじょ",
-        "かんにょ",
-        "かんよ",
-        "ひろじょ"
+        "けいりゅう",
+        "げきりゅう",
+        "かいりゅう",
+        "けりゅう"
       ],
-      "answer": "かんじょ",
-      "explain": "例文: どうか寛恕いただきたい。\n正解の読み: かんじょ\n意味: 相手を思いやって許すこと。",
+      "answer": "けいりゅう",
+      "explain": "例文: ヨットを桟橋に繫留する。\n正解の読み: けいりゅう\n意味: 船などをつなぎとめること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "寛恕",
-        "sentenceContext": "どうか寛恕いただきたい。"
+        "targetKanji": "繫留",
+        "sentenceContext": "ヨットを桟橋に繫留する。"
       }
     },
     {
-      "kanji": "烏鷺",
+      "kanji": "編纂",
       "choices": [
-        "うろ",
-        "おろ",
-        "うさぎ",
-        "おう"
+        "へんさん",
+        "へんせん",
+        "へんぞう",
+        "へんちょう"
       ],
-      "answer": "うろ",
-      "explain": "例文: 烏鷺の争いに興じる。\n正解の読み: うろ\n意味: 黒と白。囲碁。",
+      "answer": "へんさん",
+      "explain": "例文: 郷土史を編纂する。\n正解の読み: へんさん\n意味: 資料を集めて書物にまとめること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "烏鷺",
-        "sentenceContext": "烏鷺の争いに興じる。"
+        "targetKanji": "編纂",
+        "sentenceContext": "郷土史を編纂する。"
       }
     },
     {
-      "kanji": "亀卜",
+      "kanji": "肋膜",
       "choices": [
-        "きぼく",
-        "かめぼく",
-        "きうら",
-        "ぼくき"
+        "ろくまく",
+        "ろうまく",
+        "きょうまく",
+        "ろくばく"
       ],
-      "answer": "きぼく",
-      "explain": "例文: 吉凶を亀卜で占う。\n正解の読み: きぼく\n意味: 亀の甲を用いる占い。",
+      "answer": "ろくまく",
+      "explain": "例文: 肋膜炎を患う。\n正解の読み: ろくまく\n意味: 胸膜。肺の表面と胸壁の内面を覆う膜。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "亀卜",
-        "sentenceContext": "吉凶を亀卜で占う。"
+        "targetKanji": "肋膜",
+        "sentenceContext": "肋膜炎を患う。"
+      }
+    },
+    {
+      "kanji": "太閤",
+      "choices": [
+        "たいこう",
+        "たいごう",
+        "だいこう",
+        "たいかく"
+      ],
+      "answer": "たいこう",
+      "explain": "例文: 太閤秀吉ゆかりの城を訪ねる。\n正解の読み: たいこう\n意味: 摂政や関白を子に譲った人の称。特に豊臣秀吉。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "太閤",
+        "sentenceContext": "太閤秀吉ゆかりの城を訪ねる。"
+      }
+    },
+    {
+      "kanji": "瑞兆",
+      "choices": [
+        "ずいちょう",
+        "すいちょう",
+        "ずいしょう",
+        "ずいとう"
+      ],
+      "answer": "ずいちょう",
+      "explain": "例文: 朝の虹を瑞兆と喜ぶ。\n正解の読み: ずいちょう\n意味: めでたいことの起こる前ぶれ。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "瑞兆",
+        "sentenceContext": "朝の虹を瑞兆と喜ぶ。"
+      }
+    },
+    {
+      "kanji": "俸禄",
+      "choices": [
+        "ほうろく",
+        "ほうりょく",
+        "ぼうろく",
+        "ほうどく"
+      ],
+      "answer": "ほうろく",
+      "explain": "例文: 武士は主君から俸禄を受けた。\n正解の読み: ほうろく\n意味: 武士などが受けた給与。扶持。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "俸禄",
+        "sentenceContext": "武士は主君から俸禄を受けた。"
+      }
+    },
+    {
+      "kanji": "飛沫",
+      "choices": [
+        "ひまつ",
+        "ひばつ",
+        "とびまつ",
+        "ひまい"
+      ],
+      "answer": "ひまつ",
+      "explain": "例文: 飛沫による感染を防ぐ。\n正解の読み: ひまつ\n意味: 細かく飛び散る水滴。しぶき。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "飛沫",
+        "sentenceContext": "飛沫による感染を防ぐ。"
+      }
+    },
+    {
+      "kanji": "胡乱",
+      "choices": [
+        "うろん",
+        "こらん",
+        "ごらん",
+        "うらん"
+      ],
+      "answer": "うろん",
+      "explain": "例文: 胡乱な人物が辺りをうろついている。\n正解の読み: うろん\n意味: 怪しく疑わしいこと。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "胡乱",
+        "sentenceContext": "胡乱な人物が辺りをうろついている。"
       }
     }
   ]

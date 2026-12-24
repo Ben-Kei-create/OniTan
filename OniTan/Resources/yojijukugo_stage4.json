@@ -1,0 +1,335 @@
+{
+  "stage": 104,
+  "questions": [
+    {
+      "kanji": "円転滑脱",
+      "choices": [
+        "滑",
+        "活",
+        "割",
+        "括"
+      ],
+      "answer": "滑",
+      "explain": "意味: 物事を角を立てずに、すらすらと処理すること。\n正解: 円転滑脱（えんてんかつだつ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "円転□脱",
+        "missingIndex": 2,
+        "meaning": "物事を角を立てずに、すらすらと処理すること。"
+      }
+    },
+    {
+      "kanji": "輔車相依",
+      "choices": [
+        "輔",
+        "補",
+        "捕",
+        "保"
+      ],
+      "answer": "輔",
+      "explain": "意味: 互いに助け合い、離れられない関係にあること。\n正解: 輔車相依（ほしゃそうい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□車相依",
+        "missingIndex": 0,
+        "meaning": "互いに助け合い、離れられない関係にあること。"
+      }
+    },
+    {
+      "kanji": "魚目燕石",
+      "choices": [
+        "燕",
+        "円",
+        "延",
+        "宴"
+      ],
+      "answer": "燕",
+      "explain": "意味: 本物に似ているが、価値のない偽物のたとえ。\n正解: 魚目燕石（ぎょもくえんせき）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "魚目□石",
+        "missingIndex": 2,
+        "meaning": "本物に似ているが、価値のない偽物のたとえ。"
+      }
+    },
+    {
+      "kanji": "磨穿鉄硯",
+      "choices": [
+        "硯",
+        "研",
+        "験",
+        "剣"
+      ],
+      "answer": "硯",
+      "explain": "意味: 強い意志を持って、学問に励むこと。\n正解: 磨穿鉄硯（ませんてっけん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "磨穿鉄□",
+        "missingIndex": 3,
+        "meaning": "強い意志を持って、学問に励むこと。"
+      }
+    },
+    {
+      "kanji": "韋編三絶",
+      "choices": [
+        "編",
+        "偏",
+        "遍",
+        "篇"
+      ],
+      "answer": "編",
+      "explain": "意味: 書物を繰り返し熟読すること。\n正解: 韋編三絶（いへんさんぜつ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "韋□三絶",
+        "missingIndex": 1,
+        "meaning": "書物を繰り返し熟読すること。"
+      }
+    },
+    {
+      "kanji": "和光同塵",
+      "choices": [
+        "塵",
+        "陣",
+        "尽",
+        "迅"
+      ],
+      "answer": "塵",
+      "explain": "意味: 才能を隠して、世俗に交わって目立たずに暮らすこと。\n正解: 和光同塵（わこうどうじん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "和光同□",
+        "missingIndex": 3,
+        "meaning": "才能を隠して、世俗に交わって目立たずに暮らすこと。"
+      }
+    },
+    {
+      "kanji": "泰然自若",
+      "choices": [
+        "泰",
+        "大",
+        "太",
+        "態"
+      ],
+      "answer": "泰",
+      "explain": "意味: 落ち着いていて、物事に動じないさま。\n正解: 泰然自若（たいぜんじじゃく）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□然自若",
+        "missingIndex": 0,
+        "meaning": "落ち着いていて、物事に動じないさま。"
+      }
+    },
+    {
+      "kanji": "有為転変",
+      "choices": [
+        "為",
+        "位",
+        "意",
+        "威"
+      ],
+      "answer": "為",
+      "explain": "意味: 世の中のすべてのものは、絶えず移り変わり、はかないということ。\n正解: 有為転変（ういてんぺん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "有□転変",
+        "missingIndex": 1,
+        "meaning": "世の中のすべてのものは、絶えず移り変わり、はかないということ。"
+      }
+    },
+    {
+      "kanji": "南船北馬",
+      "choices": [
+        "船",
+        "先",
+        "線",
+        "選"
+      ],
+      "answer": "船",
+      "explain": "意味: 絶えず各地を忙しく旅すること。\n正解: 南船北馬（なんせんほくば）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "南□北馬",
+        "missingIndex": 1,
+        "meaning": "絶えず各地を忙しく旅すること。"
+      }
+    },
+    {
+      "kanji": "唯我独尊",
+      "choices": [
+        "唯",
+        "遺",
+        "維",
+        "依"
+      ],
+      "answer": "唯",
+      "explain": "意味: 自分だけが優れていると、うぬぼれること。\n正解: 唯我独尊（ゆいがどくそん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□我独尊",
+        "missingIndex": 0,
+        "meaning": "自分だけが優れていると、うぬぼれること。"
+      }
+    },
+    {
+      "kanji": "一陽来復",
+      "choices": [
+        "復",
+        "福",
+        "服",
+        "伏"
+      ],
+      "answer": "復",
+      "explain": "意味: 悪いことが続いた後に、ようやく幸運が開けること。\n正解: 一陽来復（いちようらいふく）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "一陽来□",
+        "missingIndex": 3,
+        "meaning": "悪いことが続いた後に、ようやく幸運が開けること。"
+      }
+    },
+    {
+      "kanji": "旭日昇天",
+      "choices": [
+        "旭",
+        "曲",
+        "局",
+        "極"
+      ],
+      "answer": "旭",
+      "explain": "意味: 朝日が昇るように、勢いが盛んなこと。\n正解: 旭日昇天（きょくじつしょうてん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□日昇天",
+        "missingIndex": 0,
+        "meaning": "朝日が昇るように、勢いが盛んなこと。"
+      }
+    },
+    {
+      "kanji": "錦衣玉食",
+      "choices": [
+        "錦",
+        "金",
+        "琴",
+        "謹"
+      ],
+      "answer": "錦",
+      "explain": "意味: ぜいたくな生活のたとえ。\n正解: 錦衣玉食（きんいぎょくしょく）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□衣玉食",
+        "missingIndex": 0,
+        "meaning": "ぜいたくな生活のたとえ。"
+      }
+    },
+    {
+      "kanji": "紫電一閃",
+      "choices": [
+        "閃",
+        "旋",
+        "扇",
+        "煎"
+      ],
+      "answer": "閃",
+      "explain": "意味: 研ぎ澄ました刀を一振りする際のきらめき。また、事態が急激に変化すること。\n正解: 紫電一閃（しでんいっせん）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "紫電一□",
+        "missingIndex": 3,
+        "meaning": "研ぎ澄ました刀を一振りする際のきらめき。また、事態が急激に変化すること。"
+      }
+    },
+    {
+      "kanji": "暗中模索",
+      "choices": [
+        "索",
+        "策",
+        "作",
+        "削"
+      ],
+      "answer": "索",
+      "explain": "意味: 手がかりがないまま、あれこれと探し求めること。\n正解: 暗中模索（あんちゅうもさく）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "暗中模□",
+        "missingIndex": 3,
+        "meaning": "手がかりがないまま、あれこれと探し求めること。"
+      }
+    }
+  ]
+}

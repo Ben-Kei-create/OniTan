@@ -5,6 +5,24 @@
       "file": "yojijukugo_stage1.json",
       "title": "四字熟語 1",
       "difficulty": 4
+    },
+    {
+      "id": 102,
+      "file": "yojijukugo_stage2.json",
+      "title": "四字熟語 2",
+      "difficulty": 4
+    },
+    {
+      "id": 103,
+      "file": "yojijukugo_stage3.json",
+      "title": "四字熟語 3",
+      "difficulty": 4
+    },
+    {
+      "id": 104,
+      "file": "yojijukugo_stage4.json",
+      "title": "四字熟語 4",
+      "difficulty": 4
     }
   ]
 }

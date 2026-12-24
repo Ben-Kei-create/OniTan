@@ -8,6 +8,7 @@ struct CategoryTrainingView: View {
     @EnvironmentObject var themeManager: ThemeManager
     @EnvironmentObject var statsRepo: StudyStatsRepository
     @EnvironmentObject var xpRepo: GamificationRepository
+    @EnvironmentObject var masteryRepo: MasteryRepository
 
     private var categories: [CategoryEntry] {
         categoryManifest?.categories ?? CategoryEntry.fallbacks
@@ -15,25 +16,7 @@ struct CategoryTrainingView: View {
 
     /// Accuracy across all stages belonging to this category, or `nil` if no attempts yet.
     private func accuracy(for entry: CategoryEntry) -> Double? {
-        guard !entry.stageIDs.isEmpty else { return nil }
-        let stats = entry.stageIDs.compactMap { statsRepo.stageStats[$0] }
-        let total = stats.reduce(0) { $0 + $1.totalAttempts }
-        guard total > 0 else { return nil }
-        let correct = stats.reduce(0) { $0 + $1.correctAttempts }
-        return Double(correct) / Double(total)
-    }
-
-    /// Categories sorted so the weakest (lowest accuracy) come first; categories
-    /// with no attempts yet keep their original order at the end.
-    private var sortedCategories: [CategoryEntry] {
-        categories.sorted { a, b in
-            switch (accuracy(for: a), accuracy(for: b)) {
-            case let (accA?, accB?): return accA < accB
-            case (.some, nil): return true
-            case (nil, .some): return false
-            case (nil, nil): return false
-            }
-        }
+        masteryRepo.progress(for: entry, in: allQuestions).accuracy
     }
 
     private func isUnlocked(_ entry: CategoryEntry) -> Bool {
@@ -49,7 +32,8 @@ struct CategoryTrainingView: View {
                 LazyVStack(spacing: 14) {
                     header
 
-                    ForEach(sortedCategories) { entry in
+                    // 本番の出題順で並べる（正答率で並びが入れ替わると目的の道場を探しにくいため）
+                    ForEach(categories) { entry in
                         if isUnlocked(entry) {
                             let acc = accuracy(for: entry)
                             NavigationLink(destination: TrainingModePickerView(category: entry)) {
@@ -58,7 +42,8 @@ struct CategoryTrainingView: View {
                                     accuracy: acc,
                                     needsReview: acc.map { $0 < entry.targetAccuracy } ?? false,
                                     isLocked: false,
-                                    requiredLevel: nil
+                                    requiredLevel: nil,
+                                    progress: masteryRepo.progress(for: entry, in: allQuestions)
                                 )
                             }
                             .buttonStyle(OniPressScaleButtonStyle(pressedScale: 0.98, animationDuration: 0.1))
@@ -117,6 +102,7 @@ private struct CategoryRowCard: View {
     let needsReview: Bool
     let isLocked: Bool
     let requiredLevel: Int?
+    var progress: DojoProgress? = nil
 
     private var accentColor: Color {
         if isLocked { return OniTanTheme.textTertiary }
@@ -193,6 +179,10 @@ private struct CategoryRowCard: View {
                                 )
                         }
                     }
+
+                    if let progress, progress.total > 0 {
+                        masteryBar(progress)
+                    }
                 }
             }
 
@@ -237,6 +227,31 @@ private struct CategoryRowCard: View {
         )
         .opacity(isLocked ? 0.56 : 1)
         .shadow(color: .black.opacity(0.24), radius: 10, y: 5)
+    }
+
+    private func masteryBar(_ progress: DojoProgress) -> some View {
+        HStack(spacing: 8) {
+            GeometryReader { proxy in
+                ZStack(alignment: .leading) {
+                    Capsule()
+                        .fill(Color.white.opacity(0.08))
+                    Capsule()
+                        .fill(Color(hex: entry.colorHex).opacity(0.45))
+                        .frame(width: proxy.size.width * progress.attemptedRatio)
+                    Capsule()
+                        .fill(Color(hex: entry.colorHex))
+                        .frame(width: proxy.size.width * progress.masteryRatio)
+                }
+            }
+            .frame(height: 4)
+
+            Text("習得 \(progress.mastered)/\(progress.total)")
+                .font(.system(size: 10, weight: .semibold, design: .rounded))
+                .foregroundColor(OniTanTheme.textTertiary)
+                .fixedSize()
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("全\(progress.total)問中、習得\(progress.mastered)問、挑戦済み\(progress.attempted)問")
     }
 
     private func metadataPill(text: String, color: Color = OniTanTheme.textTertiary) -> some View {

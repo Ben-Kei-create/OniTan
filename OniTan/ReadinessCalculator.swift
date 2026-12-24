@@ -22,7 +22,7 @@ struct ReadinessScore {
         estimatedExamScore: 0,
         byKind: [:],
         weakestKinds: [],
-        recommendation: "まずは読み道場から始めましょう"
+        recommendation: "まずは読み道場から始めましょう。"
     )
 }
 
@@ -66,9 +66,10 @@ struct ReadinessCalculator {
         let eligibleIDs = Set(eligibleQuestions.map(\.id))
 
         // Per-kind accuracy
+        // 今の問題データに含まれる問題の記録だけで計算する（入れ替え前の古い記録は数えない）
         var kindAccuracies: [QuestionKind: Double] = [:]
         for (kind, _) in coreKinds {
-            kindAccuracies[kind] = masteryRepo.accuracy(for: kind)
+            kindAccuracies[kind] = masteryRepo.progress(for: [kind], in: eligibleQuestions).accuracy ?? 0
         }
 
         // Component 1: weighted overall accuracy across core kinds

@@ -1,0 +1,365 @@
+{
+  "stage": 702,
+  "questions": [
+    {
+      "kanji": "□学・□徳・□儒",
+      "choices": [
+        "碩",
+        "篤",
+        "美",
+        "漢"
+      ],
+      "answer": "碩",
+      "explain": "正解: 碩\n碩学（せきがく）・碩徳（せきとく）・碩儒（せきじゅ）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□学",
+          "□徳",
+          "□儒"
+        ]
+      }
+    },
+    {
+      "kanji": "典□・□趣・風□",
+      "choices": [
+        "雅",
+        "優",
+        "情",
+        "興"
+      ],
+      "answer": "雅",
+      "explain": "正解: 雅\n典雅（てんが）・雅趣（がしゅ）・風雅（ふうが）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "典□",
+          "□趣",
+          "風□"
+        ]
+      }
+    },
+    {
+      "kanji": "□細・□末・□事",
+      "choices": [
+        "些",
+        "詳",
+        "粗",
+        "雑"
+      ],
+      "answer": "些",
+      "explain": "正解: 些\n些細（ささい）・些末（さまつ）・些事（さじ）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□細",
+          "□末",
+          "□事"
+        ]
+      }
+    },
+    {
+      "kanji": "□烈・□酷・□刻",
+      "choices": [
+        "苛",
+        "熾",
+        "残",
+        "深"
+      ],
+      "answer": "苛",
+      "explain": "正解: 苛\n苛烈（かれつ）・苛酷（かこく）・苛刻（かこく）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□烈",
+          "□酷",
+          "□刻"
+        ]
+      }
+    },
+    {
+      "kanji": "□慢・□岸・□然",
+      "choices": [
+        "傲",
+        "怠",
+        "自",
+        "彼"
+      ],
+      "answer": "傲",
+      "explain": "正解: 傲\n傲慢（ごうまん）・傲岸（ごうがん）・傲然（ごうぜん）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□慢",
+          "□岸",
+          "□然"
+        ]
+      }
+    },
+    {
+      "kanji": "□引・□漠・探□",
+      "choices": [
+        "索",
+        "吸",
+        "砂",
+        "査"
+      ],
+      "answer": "索",
+      "explain": "正解: 索\n索引（さくいん）・索漠（さくばく）・探索（たんさく）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□引",
+          "□漠",
+          "探□"
+        ]
+      }
+    },
+    {
+      "kanji": "□慎・□直・□厳",
+      "choices": [
+        "謹",
+        "実",
+        "荘",
+        "素"
+      ],
+      "answer": "謹",
+      "explain": "正解: 謹\n謹慎（きんしん）・謹直（きんちょく）・謹厳（きんげん）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□慎",
+          "□直",
+          "□厳"
+        ]
+      }
+    },
+    {
+      "kanji": "配□・遠□・□外",
+      "choices": [
+        "慮",
+        "心",
+        "足",
+        "達"
+      ],
+      "answer": "慮",
+      "explain": "正解: 慮\n配慮（はいりょ）・遠慮（えんりょ）・慮外（りょがい）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "配□",
+          "遠□",
+          "□外"
+        ]
+      }
+    },
+    {
+      "kanji": "□漫・□長・□談",
+      "choices": [
+        "冗",
+        "散",
+        "延",
+        "会"
+      ],
+      "answer": "冗",
+      "explain": "正解: 冗\n冗漫（じょうまん）・冗長（じょうちょう）・冗談（じょうだん）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□漫",
+          "□長",
+          "□談"
+        ]
+      }
+    },
+    {
+      "kanji": "□命・□語・□使",
+      "choices": [
+        "勅",
+        "下",
+        "特",
+        "用"
+      ],
+      "answer": "勅",
+      "explain": "正解: 勅\n勅命（ちょくめい）・勅語（ちょくご）・勅使（ちょくし）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□命",
+          "□語",
+          "□使"
+        ]
+      }
+    },
+    {
+      "kanji": "□遠・□回・□路",
+      "choices": [
+        "迂",
+        "永",
+        "旋",
+        "帰"
+      ],
+      "answer": "迂",
+      "explain": "正解: 迂\n迂遠（うえん）・迂回（うかい）・迂路（うろ）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□遠",
+          "□回",
+          "□路"
+        ]
+      }
+    },
+    {
+      "kanji": "□首・□合・□舎",
+      "choices": [
+        "鳩",
+        "会",
+        "校",
+        "党"
+      ],
+      "answer": "鳩",
+      "explain": "正解: 鳩\n鳩首（きゅうしゅ）・鳩合（きゅうごう）・鳩舎（きゅうしゃ）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□首",
+          "□合",
+          "□舎"
+        ]
+      }
+    },
+    {
+      "kanji": "□愛・□児・恩□",
+      "choices": [
+        "寵",
+        "恩",
+        "孤",
+        "慈"
+      ],
+      "answer": "寵",
+      "explain": "正解: 寵\n寵愛（ちょうあい）・寵児（ちょうじ）・恩寵（おんちょう）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□愛",
+          "□児",
+          "恩□"
+        ]
+      }
+    },
+    {
+      "kanji": "□歌・□徳・□詞",
+      "choices": [
+        "頌",
+        "校",
+        "美",
+        "祝"
+      ],
+      "answer": "頌",
+      "explain": "正解: 頌\n頌歌（しょうか）・頌徳（しょうとく）・頌詞（しょうし）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□歌",
+          "□徳",
+          "□詞"
+        ]
+      }
+    },
+    {
+      "kanji": "□膜・□骨・□間",
+      "choices": [
+        "肋",
+        "鼓",
+        "鎖",
+        "民"
+      ],
+      "answer": "肋",
+      "explain": "正解: 肋\n肋膜（ろくまく）・肋骨（ろっこつ）・肋間（ろっかん）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□膜",
+          "□骨",
+          "□間"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "stage": 902,
+  "questions": [
+    {
+      "kanji": "溢水",
+      "choices": [
+        "あふれる",
+        "もれる",
+        "ながれる",
+        "わく"
+      ],
+      "answer": "あふれる",
+      "explain": "「溢水」（いっすい）の「溢」は「あふれる」と訓読みする。\n意味: 水があふれ出ること。\n正解の読み: あふれる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "溢水",
+        "targetKanjiInCompound": "溢"
+      }
+    },
+    {
+      "kanji": "灼熱",
+      "choices": [
+        "やく",
+        "あぶる",
+        "もえる",
+        "こがす"
+      ],
+      "answer": "やく",
+      "explain": "「灼熱」（しゃくねつ）の「灼」は「やく」と訓読みする。\n意味: 焼けつくように熱いこと。\n正解の読み: やく",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "灼熱",
+        "targetKanjiInCompound": "灼"
+      }
+    },
+    {
+      "kanji": "瞥見",
+      "choices": [
+        "みる",
+        "のぞく",
+        "うかがう",
+        "ながめる"
+      ],
+      "answer": "みる",
+      "explain": "「瞥見」（べっけん）の「瞥」は「みる」と訓読みする。\n意味: ちらっと見ること。\n正解の読み: みる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "瞥見",
+        "targetKanjiInCompound": "瞥"
+      }
+    },
+    {
+      "kanji": "碩学",
+      "choices": [
+        "おおきい",
+        "ふかい",
+        "かしこい",
+        "ひろい"
+      ],
+      "answer": "おおきい",
+      "explain": "「碩学」（せきがく）の「碩」は「おおきい」と訓読みする。\n意味: 学問が広く深い人。\n正解の読み: おおきい",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "碩学",
+        "targetKanjiInCompound": "碩"
+      }
+    },
+    {
+      "kanji": "稀少",
+      "choices": [
+        "まれ",
+        "かすか",
+        "すくない",
+        "とぼしい"
+      ],
+      "answer": "まれ",
+      "explain": "「稀少」（きしょう）の「稀」は「まれ」と訓読みする。\n意味: 非常に少ないこと。\n正解の読み: まれ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "稀少",
+        "targetKanjiInCompound": "稀"
+      }
+    },
+    {
+      "kanji": "穿孔",
+      "choices": [
+        "うがつ",
+        "えぐる",
+        "さす",
+        "ぬく"
+      ],
+      "answer": "うがつ",
+      "explain": "「穿孔」（せんこう）の「穿」は「うがつ」と訓読みする。\n意味: 穴をあけること。\n正解の読み: うがつ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "穿孔",
+        "targetKanjiInCompound": "穿"
+      }
+    },
+    {
+      "kanji": "竣工",
+      "choices": [
+        "おわる",
+        "なす",
+        "たてる",
+        "きわまる"
+      ],
+      "answer": "おわる",
+      "explain": "「竣工」（しゅんこう）の「竣」は「おわる」と訓読みする。\n意味: 工事が完了すること。\n正解の読み: おわる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "竣工",
+        "targetKanjiInCompound": "竣"
+      }
+    },
+    {
+      "kanji": "綴字",
+      "choices": [
+        "つづる",
+        "しるす",
+        "むすぶ",
+        "あむ"
+      ],
+      "answer": "つづる",
+      "explain": "「綴字」（ていじ）の「綴」は「つづる」と訓読みする。\n意味: 語をつづる文字。つづり。\n正解の読み: つづる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "綴字",
+        "targetKanjiInCompound": "綴"
+      }
+    },
+    {
+      "kanji": "纏綿",
+      "choices": [
+        "まとう",
+        "からむ",
+        "かさねる",
+        "つつむ"
+      ],
+      "answer": "まとう",
+      "explain": "「纏綿」（てんめん）の「纏」は「まとう」と訓読みする。\n意味: 心にまつわりついて離れないさま。\n正解の読み: まとう",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "纏綿",
+        "targetKanjiInCompound": "纏"
+      }
+    },
+    {
+      "kanji": "耽読",
+      "choices": [
+        "ふける",
+        "ひたる",
+        "おぼれる",
+        "このむ"
+      ],
+      "answer": "ふける",
+      "explain": "「耽読」（たんどく）の「耽」は「ふける」と訓読みする。\n意味: 夢中になって読みふけること。\n正解の読み: ふける",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "耽読",
+        "targetKanjiInCompound": "耽"
+      }
+    },
+    {
+      "kanji": "肇国",
+      "choices": [
+        "はじめる",
+        "ひらく",
+        "おこす",
+        "たてる"
+      ],
+      "answer": "はじめる",
+      "explain": "「肇国」（ちょうこく）の「肇」は「はじめる」と訓読みする。\n意味: 新しく国を建てること。\n正解の読み: はじめる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "肇国",
+        "targetKanjiInCompound": "肇"
+      }
+    },
+    {
+      "kanji": "臥床",
+      "choices": [
+        "ふす",
+        "ねる",
+        "やすむ",
+        "よこたわる"
+      ],
+      "answer": "ふす",
+      "explain": "「臥床」（がしょう）の「臥」は「ふす」と訓読みする。\n意味: 床について寝ていること。\n正解の読み: ふす",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "臥床",
+        "targetKanjiInCompound": "臥"
+      }
+    },
+    {
+      "kanji": "訣別",
+      "choices": [
+        "わかれる",
+        "たつ",
+        "はなれる",
+        "さる"
+      ],
+      "answer": "わかれる",
+      "explain": "「訣別」（けつべつ）の「訣」は「わかれる」と訓読みする。\n意味: きっぱりと別れること。\n正解の読み: わかれる",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "訣別",
+        "targetKanjiInCompound": "訣"
+      }
+    },
+    {
+      "kanji": "跨線",
+      "choices": [
+        "またぐ",
+        "こえる",
+        "わたる",
+        "かける"
+      ],
+      "answer": "またぐ",
+      "explain": "「跨線」（こせん）の「跨」は「またぐ」と訓読みする。\n意味: 線路の上をまたぐこと。\n正解の読み: またぐ",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "跨線",
+        "targetKanjiInCompound": "跨"
+      }
+    },
+    {
+      "kanji": "轟然",
+      "choices": [
+        "とどろく",
+        "ひびく",
+        "うなる",
+        "なる"
+      ],
+      "answer": "とどろく",
+      "explain": "「轟然」（ごうぜん）の「轟」は「とどろく」と訓読みする。\n意味: 大きな音がとどろき響くさま。\n正解の読み: とどろく",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "轟然",
+        "targetKanjiInCompound": "轟"
+      }
+    },
+    {
+      "kanji": "迂遠",
+      "choices": [
+        "とおい",
+        "ゆるい",
+        "おそい",
+        "まわる"
+      ],
+      "answer": "とおい",
+      "explain": "「迂遠」（うえん）の「迂」は「とおい」と訓読みする。\n意味: まわりくどいこと。遠回りなこと。\n正解の読み: とおい",
+      "kind": "compoundReadingKun",
+      "tags": [
+        "熟語の読み・一字訓"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "compoundReadingKun",
+        "targetCompound": "迂遠",
+        "targetKanjiInCompound": "迂"
+      }
+    }
+  ]
+}

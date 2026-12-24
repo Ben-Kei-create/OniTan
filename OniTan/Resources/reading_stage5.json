@@ -2,45 +2,108 @@
   "stage": 5,
   "questions": [
     {
-      "kanji": "老杉",
+      "kanji": "冥利",
       "choices": [
-        "ろうさん",
-        "ろうすぎ",
-        "こうさん",
-        "おいすぎ"
+        "みょうり",
+        "めいり",
+        "みょうえき",
+        "めいよう"
       ],
-      "answer": "ろうさん",
-      "explain": "例文: 神木とされる老杉が立つ。\n正解の読み: ろうさん\n意味: 古い杉の木。",
+      "answer": "みょうり",
+      "explain": "例文: 教師冥利に尽きる言葉をもらった。\n正解の読み: みょうり\n意味: ある立場にいることで得られる恩恵や幸せ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "老杉",
-        "sentenceContext": "神木とされる老杉が立つ。"
+        "targetKanji": "冥利",
+        "sentenceContext": "教師冥利に尽きる言葉をもらった。"
       }
     },
     {
-      "kanji": "曳航",
+      "kanji": "凜然",
       "choices": [
-        "えいこう",
-        "えいかん",
-        "ようこう",
-        "えいごう"
+        "りんぜん",
+        "ひんぜん",
+        "りょうぜん",
+        "りんねん"
       ],
-      "answer": "えいこう",
-      "explain": "例文: 遭難船を救助して曳航する。\n正解の読み: えいこう\n意味: 船が他の船を引いて行くこと。",
+      "answer": "りんぜん",
+      "explain": "例文: 凜然とした態度で記者会見に臨む。\n正解の読み: りんぜん\n意味: りりしく勇ましいさま。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "曳航",
-        "sentenceContext": "遭難船を救助して曳航する。"
+        "targetKanji": "凜然",
+        "sentenceContext": "凜然とした態度で記者会見に臨む。"
+      }
+    },
+    {
+      "kanji": "凱旋",
+      "choices": [
+        "がいせん",
+        "きせん",
+        "かいせん",
+        "がいぜん"
+      ],
+      "answer": "がいせん",
+      "explain": "例文: 優勝チームが故郷に凱旋した。\n正解の読み: がいせん\n意味: 戦いに勝って帰ること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "凱旋",
+        "sentenceContext": "優勝チームが故郷に凱旋した。"
+      }
+    },
+    {
+      "kanji": "劫火",
+      "choices": [
+        "ごうか",
+        "きょうか",
+        "ごうび",
+        "そうか"
+      ],
+      "answer": "ごうか",
+      "explain": "例文: 寺院は劫火に包まれた。\n正解の読み: ごうか\n意味: 世界を焼き尽くすという大火。激しい炎。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "劫火",
+        "sentenceContext": "寺院は劫火に包まれた。"
+      }
+    },
+    {
+      "kanji": "勃興",
+      "choices": [
+        "ぼっこう",
+        "ぼつこう",
+        "はっこう",
+        "ぼっきょう"
+      ],
+      "answer": "ぼっこう",
+      "explain": "例文: 新興国が次々と勃興する。\n正解の読み: ぼっこう\n意味: 急に勢いを得て盛んになること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "勃興",
+        "sentenceContext": "新興国が次々と勃興する。"
       }
     },
     {
@@ -48,272 +111,314 @@
       "choices": [
         "きょうせい",
         "おうせい",
-        "きょうしょう",
-        "こうせい"
+        "こうせい",
+        "きょうしょう"
       ],
       "answer": "きょうせい",
-      "explain": "例文: 乱れた生活を匡正する。\n正解の読み: きょうせい\n意味: 欠点などを正しく直すこと。",
+      "explain": "例文: 乱れた風俗を匡正する。\n正解の読み: きょうせい\n意味: 悪い点を正し改めること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
         "targetKanji": "匡正",
-        "sentenceContext": "乱れた生活を匡正する。"
+        "sentenceContext": "乱れた風俗を匡正する。"
       }
     },
     {
-      "kanji": "爾汝",
+      "kanji": "叢書",
       "choices": [
-        "じじょ",
-        "にじょ",
-        "じにょ",
-        "なんじょ"
+        "そうしょ",
+        "しゅうしょ",
+        "ぞうしょ",
+        "くさしょ"
       ],
-      "answer": "じじょ",
-      "explain": "例文: 互いに爾汝の交わりを結ぶ。\n正解の読み: じじょ\n意味: 親しみをもって呼びかけ合う交わり。",
+      "answer": "そうしょ",
+      "explain": "例文: 日本文学叢書を全巻そろえた。\n正解の読み: そうしょ\n意味: 同じ形式で継続して刊行される一連の書物。シリーズ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "爾汝",
-        "sentenceContext": "互いに爾汝の交わりを結ぶ。"
+        "targetKanji": "叢書",
+        "sentenceContext": "日本文学叢書を全巻そろえた。"
       }
     },
     {
-      "kanji": "舛錯",
+      "kanji": "吻合",
       "choices": [
-        "せんさく",
-        "せんしゃく",
-        "ぜんさく",
-        "せんそ"
+        "ふんごう",
+        "ふんあい",
+        "もんごう",
+        "ぶんごう"
       ],
-      "answer": "せんさく",
-      "explain": "例文: 舛錯に因り未だ之を遂げず。\n正解の読み: せんさく\n意味: 物事が反対になったり混乱すること。",
+      "answer": "ふんごう",
+      "explain": "例文: 両者の証言はぴたりと吻合する。\n正解の読み: ふんごう\n意味: 上下の唇が合うように、ぴったり合うこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "吻合",
+        "sentenceContext": "両者の証言はぴたりと吻合する。"
+      }
+    },
+    {
+      "kanji": "哨戒",
+      "choices": [
+        "しょうかい",
+        "そうかい",
+        "ちょうかい",
+        "しょうけ"
+      ],
+      "answer": "しょうかい",
+      "explain": "例文: 沿岸を哨戒機が飛ぶ。\n正解の読み: しょうかい\n意味: 敵の襲撃に備えて見張りをすること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "舛錯",
-        "sentenceContext": "舛錯に因り未だ之を遂げず。"
+        "targetKanji": "哨戒",
+        "sentenceContext": "沿岸を哨戒機が飛ぶ。"
       }
     },
     {
-      "kanji": "肇国",
+      "kanji": "喧騒",
       "choices": [
-        "ちょうこく",
-        "しこく",
-        "ちょうごく",
-        "きこく"
+        "けんそう",
+        "かんそう",
+        "げんそう",
+        "けんぞう"
       ],
-      "answer": "ちょうこく",
-      "explain": "例文: 肇国の精神を受け継ぐ。\n正解の読み: ちょうこく\n意味: 新しい国を建てること。建国。",
+      "answer": "けんそう",
+      "explain": "例文: 都会の喧騒を離れて山里で暮らす。\n正解の読み: けんそう\n意味: 人の声や物音でやかましいこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "喧騒",
+        "sentenceContext": "都会の喧騒を離れて山里で暮らす。"
+      }
+    },
+    {
+      "kanji": "嘉納",
+      "choices": [
+        "かのう",
+        "けのう",
+        "がのう",
+        "かどう"
+      ],
+      "answer": "かのう",
+      "explain": "例文: 献上の品をご嘉納ください。\n正解の読み: かのう\n意味: 献上品などを喜んで受け入れること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "嘉納",
+        "sentenceContext": "献上の品をご嘉納ください。"
+      }
+    },
+    {
+      "kanji": "堰堤",
+      "choices": [
+        "えんてい",
+        "せきてい",
+        "いんてい",
+        "えんでい"
+      ],
+      "answer": "えんてい",
+      "explain": "例文: ダムの堰堤から放流が始まった。\n正解の読み: えんてい\n意味: 水をせき止めるための堤。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "肇国",
-        "sentenceContext": "肇国の精神を受け継ぐ。"
+        "targetKanji": "堰堤",
+        "sentenceContext": "ダムの堰堤から放流が始まった。"
       }
     },
     {
-      "kanji": "婁宿",
+      "kanji": "常套",
       "choices": [
-        "ろうしゅく",
-        "るしゅく",
-        "ろうしゅう",
-        "とうしゅく"
+        "じょうとう",
+        "じょうとく",
+        "じょうたい",
+        "じょうそう"
       ],
-      "answer": "ろうしゅく",
-      "explain": "例文: 婁宿の清朗なる夜に月を眺める。\n正解の読み: ろうしゅく\n意味: 二十八宿の一つ。",
+      "answer": "じょうとう",
+      "explain": "例文: それは詐欺師の常套手段だ。\n正解の読み: じょうとう\n意味: ありふれたやり方。決まりきった方法。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "常套",
+        "sentenceContext": "それは詐欺師の常套手段だ。"
+      }
+    },
+    {
+      "kanji": "宏壮",
+      "choices": [
+        "こうそう",
+        "こうしょう",
+        "ごうそう",
+        "こうぞう"
+      ],
+      "answer": "こうそう",
+      "explain": "例文: 丘の上に宏壮な邸宅がそびえる。\n正解の読み: こうそう\n意味: 広々としていて立派なさま。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "婁宿",
-        "sentenceContext": "婁宿の清朗なる夜に月を眺める。"
+        "targetKanji": "宏壮",
+        "sentenceContext": "丘の上に宏壮な邸宅がそびえる。"
       }
     },
     {
-      "kanji": "嬰児",
+      "kanji": "宥和",
       "choices": [
-        "えいじ",
-        "えいに",
-        "ようじ",
-        "けいじ"
+        "ゆうわ",
+        "ゆうか",
+        "いうわ",
+        "じゅうわ"
       ],
-      "answer": "えいじ",
-      "explain": "例文: 嬰児に産着を着せる。\n正解の読み: えいじ\n意味: 生まれたばかりの赤子。",
+      "answer": "ゆうわ",
+      "explain": "例文: 宥和政策が裏目に出た。\n正解の読み: ゆうわ\n意味: 相手の態度を大目に見て仲よくすること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "嬰児",
-        "sentenceContext": "嬰児に産着を着せる。"
+        "targetKanji": "宥和",
+        "sentenceContext": "宥和政策が裏目に出た。"
       }
     },
     {
-      "kanji": "宮娃",
+      "kanji": "寵愛",
       "choices": [
-        "きゅうあい",
-        "きゅうわ",
-        "くあい",
-        "ぐうあい"
+        "ちょうあい",
+        "りゅうあい",
+        "ろうあい",
+        "ちょあい"
       ],
-      "answer": "きゅうあい",
-      "explain": "例文: 白髪の宮娃が悲しむ。\n正解の読み: きゅうあい\n意味: 宮中に仕える美女。",
+      "answer": "ちょうあい",
+      "explain": "例文: 王の寵愛を一身に受ける。\n正解の読み: ちょうあい\n意味: 特別にかわいがること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "寵愛",
+        "sentenceContext": "王の寵愛を一身に受ける。"
+      }
+    },
+    {
+      "kanji": "尖鋭",
+      "choices": [
+        "せんえい",
+        "しょうえい",
+        "せんぜい",
+        "けんえい"
+      ],
+      "answer": "せんえい",
+      "explain": "例文: 対立はますます尖鋭化した。\n正解の読み: せんえい\n意味: 先がとがって鋭いこと。思想や行動が急進的なこと。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "宮娃",
-        "sentenceContext": "白髪の宮娃が悲しむ。"
+        "targetKanji": "尖鋭",
+        "sentenceContext": "対立はますます尖鋭化した。"
       }
     },
     {
-      "kanji": "残鶯",
+      "kanji": "峻厳",
       "choices": [
-        "ざんおう",
-        "ざんのう",
-        "さんおう",
-        "ぜんおう"
+        "しゅんげん",
+        "しゅうげん",
+        "そうげん",
+        "しゅんごん"
       ],
-      "answer": "ざんおう",
-      "explain": "例文: 夏の山道に残鶯の声が響く。\n正解の読み: ざんおう\n意味: 夏まで居残ったウグイス。",
+      "answer": "しゅんげん",
+      "explain": "例文: 峻厳な態度で不正に臨む。\n正解の読み: しゅんげん\n意味: きわめて厳しいこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "残鶯",
-        "sentenceContext": "夏の山道に残鶯の声が響く。"
+        "targetKanji": "峻厳",
+        "sentenceContext": "峻厳な態度で不正に臨む。"
       }
     },
     {
-      "kanji": "砧声",
+      "kanji": "分水嶺",
       "choices": [
-        "ちんせい",
-        "しんせい",
-        "とうせい",
-        "ちんしょう"
+        "ぶんすいれい",
+        "ぶんすいりょう",
+        "ぶんすいみね",
+        "ふんすいれい"
       ],
-      "answer": "ちんせい",
-      "explain": "例文: 絶え間なく砧声が響く。\n正解の読み: ちんせい\n意味: 砧を打つ音。",
+      "answer": "ぶんすいれい",
+      "explain": "例文: 今回の選挙は政局の分水嶺となる。\n正解の読み: ぶんすいれい\n意味: 雨水が分かれて流れる境の山稜。物事の方向が決まる分かれ目。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "砧声",
-        "sentenceContext": "絶え間なく砧声が響く。"
+        "targetKanji": "分水嶺",
+        "sentenceContext": "今回の選挙は政局の分水嶺となる。"
       }
     },
     {
-      "kanji": "衡量",
+      "kanji": "巷間",
       "choices": [
-        "こうりょう",
-        "こうりゃく",
-        "ごうりょう",
-        "きんりょう"
+        "こうかん",
+        "ごうかん",
+        "きょうかん",
+        "ちまかん"
       ],
-      "answer": "こうりょう",
-      "explain": "例文: 事の重大性を衡量する。\n正解の読み: こうりょう\n意味: 重さをはかること。物事の重大性を見定めること。",
+      "answer": "こうかん",
+      "explain": "例文: 巷間に流布する噂を鵜呑みにするな。\n正解の読み: こうかん\n意味: 世間。ちまた。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "衡量",
-        "sentenceContext": "事の重大性を衡量する。"
-      }
-    },
-    {
-      "kanji": "聯亘",
-      "choices": [
-        "れんこう",
-        "れんせん",
-        "りこう",
-        "れんかん"
-      ],
-      "answer": "れんこう",
-      "explain": "例文: 山々が聯亘している。\n正解の読み: れんこう\n意味: 山々などが連なり広がっていること。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "聯亘",
-        "sentenceContext": "山々が聯亘している。"
-      }
-    },
-    {
-      "kanji": "笈",
-      "choices": [
-        "おい",
-        "ふご",
-        "つづら",
-        "かご"
-      ],
-      "answer": "おい",
-      "explain": "例文: 笈を背負って家を出た。\n正解の読み: おい\n意味: 書物などを納めて背負う箱。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "笈",
-        "sentenceContext": "笈を背負って家を出た。"
-      }
-    },
-    {
-      "kanji": "覗う",
-      "choices": [
-        "うかが",
-        "のぞ",
-        "ねら",
-        "すかが"
-      ],
-      "answer": "うかが",
-      "explain": "例文: じっと反撃の機会を覗う。\n正解の読み: うかが\n意味: 隙を見て様子をうかがうこと。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "覗",
-        "sentenceContext": "じっと反撃の機会を覗う。"
+        "targetKanji": "巷間",
+        "sentenceContext": "巷間に流布する噂を鵜呑みにするな。"
       }
     }
   ]

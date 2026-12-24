@@ -2,129 +2,423 @@
   "stage": 8,
   "questions": [
     {
-      "kanji": "肴核",
+      "kanji": "莞爾",
       "choices": [
-        "こうかく",
-        "さかなかく",
-        "ようかく",
-        "こうがく"
+        "かんじ",
+        "かんに",
+        "かんしょう",
+        "えんじ"
       ],
-      "answer": "こうかく",
-      "explain": "例文: 卓上には肴核が並ぶ。\n正解の読み: こうかく\n意味: 酒のつまみ。",
+      "answer": "かんじ",
+      "explain": "例文: 祖父は孫の顔を見て莞爾と笑った。\n正解の読み: かんじ\n意味: にっこりと笑うさま。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "肴核",
-        "sentenceContext": "卓上には肴核が並ぶ。"
+        "targetKanji": "莞爾",
+        "sentenceContext": "祖父は孫の顔を見て莞爾と笑った。"
       }
     },
     {
-      "kanji": "雛僧",
+      "kanji": "蕪雑",
       "choices": [
-        "すうそう",
-        "ひなそう",
-        "ちゅうそう",
-        "すそう"
+        "ぶざつ",
+        "むざつ",
+        "かぶざつ",
+        "ぶぞう"
       ],
-      "answer": "すうそう",
-      "explain": "例文: 雛僧の案内で本堂に入る。\n正解の読み: すうそう\n意味: 年若い僧。",
+      "answer": "ぶざつ",
+      "explain": "例文: 蕪雑な文章を推敲する。\n正解の読み: ぶざつ\n意味: 雑然として整っていないこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "雛僧",
-        "sentenceContext": "雛僧の案内で本堂に入る。"
+        "targetKanji": "蕪雑",
+        "sentenceContext": "蕪雑な文章を推敲する。"
       }
     },
     {
-      "kanji": "鍾愛",
+      "kanji": "而立",
       "choices": [
-        "しょうあい",
-        "しゅあい",
-        "じゅあい",
-        "しょうれん"
+        "じりつ",
+        "にりつ",
+        "じりゅう",
+        "しりつ"
       ],
-      "answer": "しょうあい",
-      "explain": "例文: 孫娘をとくに鍾愛した。\n正解の読み: しょうあい\n意味: 非常に大事にすること。",
+      "answer": "じりつ",
+      "explain": "例文: 而立を迎えて独立を決意した。\n正解の読み: じりつ\n意味: 三十歳のこと。論語の「三十にして立つ」から。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "鍾愛",
-        "sentenceContext": "孫娘をとくに鍾愛した。"
+        "targetKanji": "而立",
+        "sentenceContext": "而立を迎えて独立を決意した。"
       }
     },
     {
-      "kanji": "妖姫",
+      "kanji": "糊口",
       "choices": [
-        "ようき",
-        "ようひ",
-        "ようじょ",
-        "えんき"
+        "ここう",
+        "こくち",
+        "のりぐち",
+        "ごこう"
       ],
-      "answer": "ようき",
-      "explain": "例文: 魔性の妖姫に心を奪われる。\n正解の読み: ようき\n意味: 妖しい魅力を持つ美女。",
+      "answer": "ここう",
+      "explain": "例文: 内職で糊口をしのぐ。\n正解の読み: ここう\n意味: 暮らしを立てること。「糊口をしのぐ」で貧しく生計を立てる意。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "妖姫",
-        "sentenceContext": "魔性の妖姫に心を奪われる。"
+        "targetKanji": "糊口",
+        "sentenceContext": "内職で糊口をしのぐ。"
       }
     },
     {
-      "kanji": "嚥下",
+      "kanji": "管絃",
       "choices": [
-        "えんか",
-        "いんか",
-        "げんか",
-        "えんが"
+        "かんげん",
+        "かんけん",
+        "かんせん",
+        "かんげ"
       ],
-      "answer": "えんか",
-      "explain": "例文: 錠剤薬を水で嚥下する。\n正解の読み: えんか\n意味: 飲み下すこと。",
+      "answer": "かんげん",
+      "explain": "例文: 宮中で管絃の宴が催された。\n正解の読み: かんげん\n意味: 管楽器と弦楽器。雅楽の演奏。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "嚥下",
-        "sentenceContext": "錠剤薬を水で嚥下する。"
+        "targetKanji": "管絃",
+        "sentenceContext": "宮中で管絃の宴が催された。"
       }
     },
     {
-      "kanji": "危殆",
+      "kanji": "輿論",
       "choices": [
-        "きたい",
-        "きたん",
-        "がたい",
-        "ききたい"
+        "よろん",
+        "こしろん",
+        "ようろん",
+        "よろく"
       ],
-      "answer": "きたい",
-      "explain": "例文: 国家財政が危殆に瀕する。\n正解の読み: きたい\n意味: 危険な状態に近づくこと。",
+      "answer": "よろん",
+      "explain": "例文: 輿論に訴えて政策を改めさせる。\n正解の読み: よろん\n意味: 世間一般の人々の意見。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "危殆",
-        "sentenceContext": "国家財政が危殆に瀕する。"
+        "targetKanji": "輿論",
+        "sentenceContext": "輿論に訴えて政策を改めさせる。"
+      }
+    },
+    {
+      "kanji": "逗留",
+      "choices": [
+        "とうりゅう",
+        "ずりゅう",
+        "とうる",
+        "ちゅうりゅう"
+      ],
+      "answer": "とうりゅう",
+      "explain": "例文: 温泉宿に十日ほど逗留した。\n正解の読み: とうりゅう\n意味: 旅先にしばらく滞在すること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "逗留",
+        "sentenceContext": "温泉宿に十日ほど逗留した。"
+      }
+    },
+    {
+      "kanji": "逢着",
+      "choices": [
+        "ほうちゃく",
+        "ほうじゃく",
+        "あいちゃく",
+        "ぼうちゃく"
+      ],
+      "answer": "ほうちゃく",
+      "explain": "例文: 研究は大きな壁に逢着した。\n正解の読み: ほうちゃく\n意味: 出あうこと。行き当たること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "逢着",
+        "sentenceContext": "研究は大きな壁に逢着した。"
+      }
+    },
+    {
+      "kanji": "遥拝",
+      "choices": [
+        "ようはい",
+        "ようばい",
+        "はるはい",
+        "ゆうはい"
+      ],
+      "answer": "ようはい",
+      "explain": "例文: 元旦に皇居を遥拝する。\n正解の読み: ようはい\n意味: 遠く離れた所から神仏などを拝むこと。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "遥拝",
+        "sentenceContext": "元旦に皇居を遥拝する。"
+      }
+    },
+    {
+      "kanji": "鞍部",
+      "choices": [
+        "あんぶ",
+        "くらぶ",
+        "あんべ",
+        "けんぶ"
+      ],
+      "answer": "あんぶ",
+      "explain": "例文: 山の鞍部で一休みする。\n正解の読み: あんぶ\n意味: 山の尾根のくぼんだ所。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "鞍部",
+        "sentenceContext": "山の鞍部で一休みする。"
+      }
+    },
+    {
+      "kanji": "顚末",
+      "choices": [
+        "てんまつ",
+        "てんばつ",
+        "しんまつ",
+        "てんみ"
+      ],
+      "answer": "てんまつ",
+      "explain": "例文: 事件の顚末を報告する。\n正解の読み: てんまつ\n意味: 事の初めから終わりまでの事情。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "顚末",
+        "sentenceContext": "事件の顚末を報告する。"
+      }
+    },
+    {
+      "kanji": "鷹揚",
+      "choices": [
+        "おうよう",
+        "ようよう",
+        "たかよう",
+        "ほうよう"
+      ],
+      "answer": "おうよう",
+      "explain": "例文: 社長は鷹揚に構えている。\n正解の読み: おうよう\n意味: ゆったりとしていて、こせこせしないさま。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "鷹揚",
+        "sentenceContext": "社長は鷹揚に構えている。"
+      }
+    },
+    {
+      "kanji": "頗る",
+      "choices": [
+        "すこぶる",
+        "いたって",
+        "はなはだ",
+        "すこしる"
+      ],
+      "answer": "すこぶる",
+      "explain": "例文: 今日は頗る気分がよい。\n正解の読み: すこぶる\n意味: 非常に。たいそう。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "頗る",
+        "sentenceContext": "今日は頗る気分がよい。"
+      }
+    },
+    {
+      "kanji": "恰も",
+      "choices": [
+        "あたかも",
+        "さながら",
+        "まるでも",
+        "あえかも"
+      ],
+      "answer": "あたかも",
+      "explain": "例文: 恰も夢の中にいるような心地だ。\n正解の読み: あたかも\n意味: まるで。ちょうど。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "恰も",
+        "sentenceContext": "恰も夢の中にいるような心地だ。"
+      }
+    },
+    {
+      "kanji": "悉く",
+      "choices": [
+        "ことごとく",
+        "しっかく",
+        "ことさらく",
+        "おしなべく"
+      ],
+      "answer": "ことごとく",
+      "explain": "例文: 反対意見は悉く退けられた。\n正解の読み: ことごとく\n意味: 残らず全部。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "悉く",
+        "sentenceContext": "反対意見は悉く退けられた。"
+      }
+    },
+    {
+      "kanji": "殆ど",
+      "choices": [
+        "ほとんど",
+        "あやうど",
+        "たいがいど",
+        "おおかたど"
+      ],
+      "answer": "ほとんど",
+      "explain": "例文: 殆ど眠れないまま朝を迎えた。\n正解の読み: ほとんど\n意味: 大部分。おおかた。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "殆ど",
+        "sentenceContext": "殆ど眠れないまま朝を迎えた。"
+      }
+    },
+    {
+      "kanji": "洵に",
+      "choices": [
+        "まことに",
+        "じゅんに",
+        "しんに",
+        "げにに"
+      ],
+      "answer": "まことに",
+      "explain": "例文: 洵に申し訳ございません。\n正解の読み: まことに\n意味: 本当に。実に。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "洵に",
+        "sentenceContext": "洵に申し訳ございません。"
+      }
+    },
+    {
+      "kanji": "而して",
+      "choices": [
+        "しかして",
+        "ならして",
+        "じして",
+        "にして"
+      ],
+      "answer": "しかして",
+      "explain": "例文: 而して、新しい時代が幕を開けた。\n正解の読み: しかして\n意味: そうして。そして。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "而して",
+        "sentenceContext": "而して、新しい時代が幕を開けた。"
+      }
+    },
+    {
+      "kanji": "斯く",
+      "choices": [
+        "かく",
+        "これく",
+        "しく",
+        "さく"
+      ],
+      "answer": "かく",
+      "explain": "例文: 斯くして計画は失敗に終わった。\n正解の読み: かく\n意味: このように。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "斯く",
+        "sentenceContext": "斯くして計画は失敗に終わった。"
+      }
+    },
+    {
+      "kanji": "惟る",
+      "choices": [
+        "おもんみる",
+        "おもねる",
+        "ただみる",
+        "ゆいみる"
+      ],
+      "answer": "おもんみる",
+      "explain": "例文: 先人の苦労を惟る。\n正解の読み: おもんみる\n意味: よくよく考える。思いめぐらす。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "惟る",
+        "sentenceContext": "先人の苦労を惟る。"
       }
     }
   ]

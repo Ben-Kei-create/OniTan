@@ -4,6 +4,12 @@
       "id": 701,
       "file": "common_kanji_stage1.json",
       "title": "共通漢字 1",
+      "difficulty": 3
+    },
+    {
+      "id": 702,
+      "file": "common_kanji_stage2.json",
+      "title": "共通漢字 2",
       "difficulty": 4
     }
   ]

@@ -2,171 +2,507 @@
   "stage": 11,
   "questions": [
     {
-      "kanji": "鋭く",
+      "kanji": "蓬",
       "choices": [
-        "するどく",
-        "えいく",
-        "とがく",
-        "さときく"
+        "よもぎ",
+        "すすき",
+        "ほう",
+        "ちがや"
       ],
-      "answer": "するどく",
-      "explain": "例文: 出足も鋭く攻め込んでいく。\n正解の読み: するどく\n意味: 激しくて強いこと。",
+      "answer": "よもぎ",
+      "explain": "例文: 河原に蓬が生い茂る。\n正解の読み: よもぎ\n意味: キク科の多年草。もちぐさ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "鋭",
-        "sentenceContext": "出足も鋭く攻め込んでいく。"
+        "targetKanji": "蓬",
+        "sentenceContext": "河原に蓬が生い茂る。"
       }
     },
     {
-      "kanji": "叛く",
+      "kanji": "渚",
       "choices": [
-        "そむく",
-        "はんく",
-        "さからく",
-        "たがく"
+        "なぎさ",
+        "はまべ",
+        "いそ",
+        "はま"
       ],
-      "answer": "そむく",
-      "explain": "例文: 朝廷に叛いて兵を挙げる。\n正解の読み: そむく\n意味: 裏切る。はむかうこと。",
+      "answer": "なぎさ",
+      "explain": "例文: 渚に寄せては返す波。\n正解の読み: なぎさ\n意味: 波の打ち寄せる所。波打ち際。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "叛",
-        "sentenceContext": "朝廷に叛いて兵を挙げる。"
+        "targetKanji": "渚",
+        "sentenceContext": "渚に寄せては返す波。"
       }
     },
     {
-      "kanji": "真菰",
+      "kanji": "霞む",
       "choices": [
-        "まこも",
-        "しんこ",
-        "まこ",
-        "しんごも"
+        "かすむ",
+        "かげむ",
+        "くもむ",
+        "にじむ"
       ],
-      "answer": "まこも",
-      "explain": "例文: 真菰が沼地に群生する。\n正解の読み: まこも\n意味: イネ科の多年草。",
+      "answer": "かすむ",
+      "explain": "例文: 涙で目が霞む。\n正解の読み: かすむ\n意味: ぼんやりとはっきり見えなくなる。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "真菰",
-        "sentenceContext": "真菰が沼地に群生する。"
+        "targetKanji": "霞む",
+        "sentenceContext": "涙で目が霞む。"
       }
     },
     {
-      "kanji": "旺ん",
+      "kanji": "煌めく",
       "choices": [
-        "さかん",
-        "おうん",
-        "さかい",
-        "さこん"
+        "きらめく",
+        "ゆらめく",
+        "ときめく",
+        "こうめく"
       ],
-      "answer": "さかん",
-      "explain": "例文: 意気旺んで闘志がみなぎる。\n正解の読み: さかん\n意味: 勢いがいい様子。",
+      "answer": "きらめく",
+      "explain": "例文: 夜空に星が煌めく。\n正解の読み: きらめく\n意味: きらきらと光り輝く。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "旺",
-        "sentenceContext": "意気旺んで闘志がみなぎる。"
+        "targetKanji": "煌めく",
+        "sentenceContext": "夜空に星が煌めく。"
       }
     },
     {
-      "kanji": "怯んだ",
+      "kanji": "閃く",
       "choices": [
-        "ひるんだ",
-        "きょうんだ",
-        "おびえんだ",
-        "ひそんだ"
+        "ひらめく",
+        "せんく",
+        "ときめく",
+        "かがやく"
       ],
-      "answer": "ひるんだ",
-      "explain": "例文: 威嚇射撃に一瞬怯んだ。\n正解の読み: ひるんだ\n意味: 気後れすること。",
+      "answer": "ひらめく",
+      "explain": "例文: ふとした瞬間に名案が閃く。\n正解の読み: ひらめく\n意味: 瞬間的に光る。考えが突然浮かぶ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "怯",
-        "sentenceContext": "威嚇射撃に一瞬怯んだ。"
+        "targetKanji": "閃く",
+        "sentenceContext": "ふとした瞬間に名案が閃く。"
       }
     },
     {
-      "kanji": "葎",
+      "kanji": "賑わう",
       "choices": [
-        "むぐら",
-        "りつ",
-        "しん",
-        "むくら"
+        "にぎわう",
+        "しんわう",
+        "あつまう",
+        "ざわう"
       ],
-      "answer": "むぐら",
-      "explain": "例文: 庭に葎が生い茂る。\n正解の読み: むぐら\n意味: 生い茂っている雑草。",
+      "answer": "にぎわう",
+      "explain": "例文: 初詣の参拝客で境内が賑わう。\n正解の読み: にぎわう\n意味: 人が多く集まって活気がある。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "葎",
-        "sentenceContext": "庭に葎が生い茂る。"
+        "targetKanji": "賑わう",
+        "sentenceContext": "初詣の参拝客で境内が賑わう。"
       }
     },
     {
-      "kanji": "筏",
+      "kanji": "詫びる",
       "choices": [
-        "いかだ",
-        "ばつ",
-        "いかた",
-        "さお"
+        "わびる",
+        "たびる",
+        "すみびる",
+        "こびる"
       ],
-      "answer": "いかだ",
-      "explain": "例文: 材木を筏で組んで運ぶ。\n正解の読み: いかだ\n意味: 木材を並べて結んだ簡易な船。",
+      "answer": "わびる",
+      "explain": "例文: 遅刻したことを先方に詫びる。\n正解の読み: わびる\n意味: 過ちを謝る。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "筏",
-        "sentenceContext": "材木を筏で組んで運ぶ。"
+        "targetKanji": "詫びる",
+        "sentenceContext": "遅刻したことを先方に詫びる。"
       }
     },
     {
-      "kanji": "潤目鰮",
+      "kanji": "憐れむ",
       "choices": [
-        "うるめいわし",
-        "うるめざかな",
-        "じゅんもくいわし",
-        "うるめざめ"
+        "あわれむ",
+        "れんれむ",
+        "いとしむ",
+        "かなしむ"
       ],
-      "answer": "うるめいわし",
-      "explain": "例文: 潤目鰮の丸干しが並ぶ。\n正解の読み: うるめいわし\n意味: イワシの一種。",
+      "answer": "あわれむ",
+      "explain": "例文: 捨て猫を憐れむ。\n正解の読み: あわれむ\n意味: かわいそうに思う。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "憐れむ",
+        "sentenceContext": "捨て猫を憐れむ。"
+      }
+    },
+    {
+      "kanji": "昂る",
+      "choices": [
+        "たかぶる",
+        "こうぶる",
+        "いきる",
+        "あがぶる"
+      ],
+      "answer": "たかぶる",
+      "explain": "例文: 試合を前に気持ちが昂る。\n正解の読み: たかぶる\n意味: 興奮して気持ちが高まる。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "潤目鰮",
-        "sentenceContext": "潤目鰮の丸干しが並ぶ。"
+        "targetKanji": "昂る",
+        "sentenceContext": "試合を前に気持ちが昂る。"
+      }
+    },
+    {
+      "kanji": "按ずる",
+      "choices": [
+        "あんずる",
+        "おさずる",
+        "しらずる",
+        "おもんずる"
+      ],
+      "answer": "あんずる",
+      "explain": "例文: 一計を按ずる。\n正解の読み: あんずる\n意味: 考えをめぐらす。思案する。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "按ずる",
+        "sentenceContext": "一計を按ずる。"
+      }
+    },
+    {
+      "kanji": "尖る",
+      "choices": [
+        "とがる",
+        "せんる",
+        "するどる",
+        "そびる"
+      ],
+      "answer": "とがる",
+      "explain": "例文: 鉛筆の先が鋭く尖る。\n正解の読み: とがる\n意味: 先が細く鋭くなる。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "尖る",
+        "sentenceContext": "鉛筆の先が鋭く尖る。"
+      }
+    },
+    {
+      "kanji": "淀む",
+      "choices": [
+        "よどむ",
+        "てんむ",
+        "にごむ",
+        "しずむ"
+      ],
+      "answer": "よどむ",
+      "explain": "例文: 川の流れが淀む。\n正解の読み: よどむ\n意味: 水などが流れずにたまる。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "淀む",
+        "sentenceContext": "川の流れが淀む。"
+      }
+    },
+    {
+      "kanji": "溢れる",
+      "choices": [
+        "あふれる",
+        "みなぎる",
+        "いつれる",
+        "みちれる"
+      ],
+      "answer": "あふれる",
+      "explain": "例文: 喜びに満ち溢れる。\n正解の読み: あふれる\n意味: いっぱいになってこぼれ出る。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "溢れる",
+        "sentenceContext": "喜びに満ち溢れる。"
+      }
+    },
+    {
+      "kanji": "漕ぐ",
+      "choices": [
+        "こぐ",
+        "そうぐ",
+        "かぐ",
+        "ろぐ"
+      ],
+      "answer": "こぐ",
+      "explain": "例文: 小舟を漕ぐ漁師の姿が見える。\n正解の読み: こぐ\n意味: 櫂や櫓で舟を進める。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "漕ぐ",
+        "sentenceContext": "小舟を漕ぐ漁師の姿が見える。"
+      }
+    },
+    {
+      "kanji": "焚く",
+      "choices": [
+        "たく",
+        "ふんく",
+        "もやく",
+        "やく"
+      ],
+      "answer": "たく",
+      "explain": "例文: 落ち葉を焚く煙が立ちのぼる。\n正解の読み: たく\n意味: 火を燃やす。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "焚く",
+        "sentenceContext": "落ち葉を焚く煙が立ちのぼる。"
+      }
+    },
+    {
+      "kanji": "稔る",
+      "choices": [
+        "みのる",
+        "ねんる",
+        "じゅくる",
+        "たわる"
+      ],
+      "answer": "みのる",
+      "explain": "例文: 田の稲が稔る。\n正解の読み: みのる\n意味: 穀物が実を結ぶ。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "稔る",
+        "sentenceContext": "田の稲が稔る。"
+      }
+    },
+    {
+      "kanji": "紐解く",
+      "choices": [
+        "ひもとく",
+        "ちゅうとく",
+        "ひもほどく",
+        "ときとく"
+      ],
+      "answer": "ひもとく",
+      "explain": "例文: 古い文献を紐解く。\n正解の読み: ひもとく\n意味: 書物を開いて読む。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "紐解く",
+        "sentenceContext": "古い文献を紐解く。"
+      }
+    },
+    {
+      "kanji": "臥す",
+      "choices": [
+        "ふす",
+        "がす",
+        "ねす",
+        "よす"
+      ],
+      "answer": "ふす",
+      "explain": "例文: 病の床に臥す。\n正解の読み: ふす\n意味: 横になる。寝る。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "臥す",
+        "sentenceContext": "病の床に臥す。"
+      }
+    },
+    {
+      "kanji": "蒔く",
+      "choices": [
+        "まく",
+        "じく",
+        "ちく",
+        "うく"
+      ],
+      "answer": "まく",
+      "explain": "例文: 畑に種を蒔く。\n正解の読み: まく\n意味: 種を地にちらして植える。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "蒔く",
+        "sentenceContext": "畑に種を蒔く。"
+      }
+    },
+    {
+      "kanji": "辿る",
+      "choices": [
+        "たどる",
+        "てんる",
+        "さぐる",
+        "めぐる"
+      ],
+      "answer": "たどる",
+      "explain": "例文: 古い記憶を辿る。\n正解の読み: たどる\n意味: 道筋などを探りながら進む。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "辿る",
+        "sentenceContext": "古い記憶を辿る。"
+      }
+    },
+    {
+      "kanji": "雛",
+      "choices": [
+        "ひな",
+        "すう",
+        "ちご",
+        "こがら"
+      ],
+      "answer": "ひな",
+      "explain": "例文: 燕の雛が巣から顔を出す。\n正解の読み: ひな\n意味: 卵からかえったばかりの鳥。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "雛",
+        "sentenceContext": "燕の雛が巣から顔を出す。"
+      }
+    },
+    {
+      "kanji": "馴れる",
+      "choices": [
+        "なれる",
+        "じゅんれる",
+        "ならう",
+        "くれる"
+      ],
+      "answer": "なれる",
+      "explain": "例文: 新しい環境に馴れる。\n正解の読み: なれる\n意味: たびたび経験して慣れる。親しむ。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "馴れる",
+        "sentenceContext": "新しい環境に馴れる。"
+      }
+    },
+    {
+      "kanji": "喋る",
+      "choices": [
+        "しゃべる",
+        "ちょうる",
+        "かたる",
+        "さえずる"
+      ],
+      "answer": "しゃべる",
+      "explain": "例文: 彼はよく喋る男だ。\n正解の読み: しゃべる\n意味: 話す。口数多く話す。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "喋る",
+        "sentenceContext": "彼はよく喋る男だ。"
+      }
+    },
+    {
+      "kanji": "嘗める",
+      "choices": [
+        "なめる",
+        "しょうめる",
+        "あじめる",
+        "ためる"
+      ],
+      "answer": "なめる",
+      "explain": "例文: 辛酸を嘗める。\n正解の読み: なめる\n意味: 舌で味わう。また、苦しみなどを経験する。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "嘗める",
+        "sentenceContext": "辛酸を嘗める。"
       }
     }
   ]

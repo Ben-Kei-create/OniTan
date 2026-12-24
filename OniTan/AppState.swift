@@ -113,7 +113,7 @@ final class AppState: ObservableObject {
 
     private func migrateContentVersionIfNeeded() {
         let savedVersion = loadContentVersion()
-        guard savedVersion == quizContentVersion else {
+        guard savedVersion == stageContentVersion else {
             clearedStages = []
             saveClearedStages()
             saveContentVersion()
@@ -136,7 +136,7 @@ final class AppState: ObservableObject {
     }
 
     private func saveContentVersion() {
-        guard let encoded = try? JSONEncoder().encode(quizContentVersion) else { return }
+        guard let encoded = try? JSONEncoder().encode(stageContentVersion) else { return }
         store.set(encoded, forKey: contentVersionKey)
     }
 }

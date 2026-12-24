@@ -2,318 +2,423 @@
   "stage": 6,
   "questions": [
     {
-      "kanji": "砧",
+      "kanji": "庇護",
       "choices": [
-        "きぬた",
-        "つち",
-        "きね",
-        "つつみ"
+        "ひご",
+        "へいご",
+        "ひがい",
+        "しご"
       ],
-      "answer": "きぬた",
-      "explain": "例文: 麓の家々から砧の音がする。\n正解の読み: きぬた\n意味: 布を打って柔らかくするための台や槌。",
+      "answer": "ひご",
+      "explain": "例文: 弱い立場の人々を庇護する。\n正解の読み: ひご\n意味: かばい守ること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "砧",
-        "sentenceContext": "麓の家々から砧の音がする。"
+        "targetKanji": "庇護",
+        "sentenceContext": "弱い立場の人々を庇護する。"
       }
     },
     {
-      "kanji": "瀞",
+      "kanji": "弛緩",
       "choices": [
-        "とろ",
-        "せ",
-        "ふち",
-        "たき"
+        "しかん",
+        "いかん",
+        "じかん",
+        "せかん"
       ],
-      "answer": "とろ",
-      "explain": "例文: 少し上流に美しい瀞がある。\n正解の読み: とろ\n意味: 川の流れが緩やかで深い場所。",
+      "answer": "しかん",
+      "explain": "例文: 緊張が解けて筋肉が弛緩する。\n正解の読み: しかん\n意味: ゆるむこと。たるむこと。（慣用読みで「ちかん」とも）",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "瀞",
-        "sentenceContext": "少し上流に美しい瀞がある。"
+        "targetKanji": "弛緩",
+        "sentenceContext": "緊張が解けて筋肉が弛緩する。"
       }
     },
     {
-      "kanji": "掬ぶ",
+      "kanji": "忽然",
       "choices": [
-        "むす",
-        "すく",
-        "つか",
-        "にぎ"
+        "こつぜん",
+        "そうぜん",
+        "こつねん",
+        "ごつぜん"
       ],
-      "answer": "むす",
-      "explain": "例文: 清流の水を手に掬ぶ。\n正解の読み: むす\n意味: 水などを手のひらで汲むこと。",
+      "answer": "こつぜん",
+      "explain": "例文: 少年は忽然と姿を消した。\n正解の読み: こつぜん\n意味: たちまち。不意に。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "掬",
-        "sentenceContext": "清流の水を手に掬ぶ。"
+        "targetKanji": "忽然",
+        "sentenceContext": "少年は忽然と姿を消した。"
       }
     },
     {
-      "kanji": "掬って",
+      "kanji": "寛恕",
       "choices": [
-        "すく",
-        "むす",
-        "さら",
-        "よ"
+        "かんじょ",
+        "かんにょ",
+        "かんど",
+        "かんしょ"
       ],
-      "answer": "すく",
-      "explain": "例文: 水を柄杓で掬って飲む。\n正解の読み: すく\n意味: 手やひしゃくで水などをすくい取ること。",
+      "answer": "かんじょ",
+      "explain": "例文: 非礼のほど、ご寛恕を請う。\n正解の読み: かんじょ\n意味: 心が広く、過ちをとがめずに許すこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "掬",
-        "sentenceContext": "水を柄杓で掬って飲む。"
+        "targetKanji": "寛恕",
+        "sentenceContext": "非礼のほど、ご寛恕を請う。"
       }
     },
     {
-      "kanji": "堤",
+      "kanji": "慧眼",
       "choices": [
-        "つつみ",
-        "どて",
-        "きし",
-        "はま"
+        "けいがん",
+        "えがん",
+        "すいがん",
+        "けいげん"
       ],
-      "answer": "つつみ",
-      "explain": "例文: 池の堤に沿って歩く。\n正解の読み: つつみ\n意味: 川や池の水を防ぐために土を盛ったもの。",
+      "answer": "けいがん",
+      "explain": "例文: 批評家の慧眼に舌を巻く。\n正解の読み: けいがん\n意味: 物事の本質を見抜く鋭い眼力。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "堤",
-        "sentenceContext": "池の堤に沿って歩く。"
+        "targetKanji": "慧眼",
+        "sentenceContext": "批評家の慧眼に舌を巻く。"
       }
     },
     {
-      "kanji": "檜扇",
+      "kanji": "戊辰",
       "choices": [
-        "ひおうぎ",
-        "かしわせん",
-        "さくらおうぎ",
-        "まつせん"
+        "ぼしん",
+        "じゅしん",
+        "ぼたつ",
+        "ぶしん"
       ],
-      "answer": "ひおうぎ",
-      "explain": "例文: 檜扇を持つ貴族の絵を見る。\n正解の読み: ひおうぎ\n意味: ヒノキの薄板を重ねて作った扇。",
+      "answer": "ぼしん",
+      "explain": "例文: 戊辰戦争の資料館を訪ねた。\n正解の読み: ぼしん\n意味: 十干の戊と十二支の辰が組み合わさる年。つちのえたつ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "檜扇",
-        "sentenceContext": "檜扇を持つ貴族の絵を見る。"
+        "targetKanji": "戊辰",
+        "sentenceContext": "戊辰戦争の資料館を訪ねた。"
       }
     },
     {
-      "kanji": "轍",
+      "kanji": "按分",
       "choices": [
-        "わだち",
-        "くるま",
-        "あと",
-        "みち"
+        "あんぶん",
+        "あんぷん",
+        "やすぶん",
+        "せきぶん"
       ],
-      "answer": "わだち",
-      "explain": "例文: ぬかるんだ道に轍が残る。\n正解の読み: わだち\n意味: 車輪が通った跡。",
+      "answer": "あんぶん",
+      "explain": "例文: 費用を参加人数で按分する。\n正解の読み: あんぶん\n意味: 基準となる数量に比例して割り振ること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "轍",
-        "sentenceContext": "ぬかるんだ道に轍が残る。"
+        "targetKanji": "按分",
+        "sentenceContext": "費用を参加人数で按分する。"
       }
     },
     {
-      "kanji": "矢鱈",
+      "kanji": "挺身",
       "choices": [
-        "やたら",
-        "むやみ",
-        "やにわ",
-        "がむしゃら"
+        "ていしん",
+        "てんしん",
+        "せんしん",
+        "ていじん"
       ],
-      "answer": "やたら",
-      "explain": "例文: 矢鱈に文句ばかり言う。\n正解の読み: やたら\n意味: みだりに。やみくもに。",
+      "answer": "ていしん",
+      "explain": "例文: 挺身して救助活動にあたる。\n正解の読み: ていしん\n意味: 自ら進んで身を投げ出して物事にあたること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "矢鱈",
-        "sentenceContext": "矢鱈に文句ばかり言う。"
+        "targetKanji": "挺身",
+        "sentenceContext": "挺身して救助活動にあたる。"
       }
     },
     {
-      "kanji": "奄ち",
+      "kanji": "挽回",
       "choices": [
-        "たちまち",
-        "にわかに",
-        "ようやく",
-        "つねに"
+        "ばんかい",
+        "めんかい",
+        "ばんえ",
+        "ひきかい"
       ],
-      "answer": "たちまち",
-      "explain": "例文: 奄ちのうちに消え失せた。\n正解の読み: たちまち\n意味: あっという間に。",
+      "answer": "ばんかい",
+      "explain": "例文: 次の試合で名誉挽回を期する。\n正解の読み: ばんかい\n意味: 失ったものを取り戻すこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "奄",
-        "sentenceContext": "奄ちのうちに消え失せた。"
+        "targetKanji": "挽回",
+        "sentenceContext": "次の試合で名誉挽回を期する。"
       }
     },
     {
-      "kanji": "巽",
+      "kanji": "捷報",
       "choices": [
-        "たつみ",
-        "ひつじさる",
-        "うしとら",
-        "いぬい"
+        "しょうほう",
+        "しょうぼう",
+        "せっぽう",
+        "しょうほ"
       ],
-      "answer": "たつみ",
-      "explain": "例文: 巽の方角から強風が吹く。\n正解の読み: たつみ\n意味: 南東の方角。",
+      "answer": "しょうほう",
+      "explain": "例文: 前線から捷報が届いた。\n正解の読み: しょうほう\n意味: 勝利の知らせ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "巽",
-        "sentenceContext": "巽の方角から強風が吹く。"
+        "targetKanji": "捷報",
+        "sentenceContext": "前線から捷報が届いた。"
       }
     },
     {
-      "kanji": "籾殻",
+      "kanji": "撰者",
       "choices": [
-        "もみがら",
-        "ぬかがら",
-        "わらがら",
-        "こめがら"
+        "せんじゃ",
+        "さんじゃ",
+        "せんしゃ",
+        "ぜんじゃ"
       ],
-      "answer": "もみがら",
-      "explain": "例文: 籾殻を梱包材に利用する。\n正解の読み: もみがら\n意味: 稲の実を包む外皮。",
+      "answer": "せんじゃ",
+      "explain": "例文: 勅撰和歌集の撰者に選ばれる。\n正解の読み: せんじゃ\n意味: 詩歌などを選んで書物を編む人。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "籾殻",
-        "sentenceContext": "籾殻を梱包材に利用する。"
+        "targetKanji": "撰者",
+        "sentenceContext": "勅撰和歌集の撰者に選ばれる。"
       }
     },
     {
-      "kanji": "粥いで",
+      "kanji": "撞着",
       "choices": [
-        "ひさ",
-        "う",
-        "あきな",
-        "つく"
+        "どうちゃく",
+        "とうちゃく",
+        "しょうちゃく",
+        "どうじゃく"
       ],
-      "answer": "ひさ",
-      "explain": "例文: 小間物を粥いで生業とする。\n正解の読み: ひさ\n意味: 売ること。商うこと。",
+      "answer": "どうちゃく",
+      "explain": "例文: 彼の主張は自家撞着に陥っている。\n正解の読み: どうちゃく\n意味: つじつまが合わないこと。矛盾。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "粥",
-        "sentenceContext": "小間物を粥いで生業とする。"
+        "targetKanji": "撞着",
+        "sentenceContext": "彼の主張は自家撞着に陥っている。"
       }
     },
     {
-      "kanji": "煽られ",
+      "kanji": "撫育",
       "choices": [
-        "あおら",
-        "ふか",
-        "ゆす",
-        "あふ"
+        "ぶいく",
+        "むいく",
+        "ふいく",
+        "ぶよう"
       ],
-      "answer": "あおら",
-      "explain": "例文: 突風に煽られて倒れる。\n正解の読み: あおら\n意味: 風などが勢いを与えて動かすこと。",
+      "answer": "ぶいく",
+      "explain": "例文: 孤児を引き取って撫育する。\n正解の読み: ぶいく\n意味: かわいがって大切に育てること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "煽",
-        "sentenceContext": "突風に煽られて倒れる。"
+        "targetKanji": "撫育",
+        "sentenceContext": "孤児を引き取って撫育する。"
       }
     },
     {
-      "kanji": "椴松",
+      "kanji": "昂揚",
       "choices": [
-        "とどまつ",
-        "からまつ",
-        "あかまつ",
-        "えぞまつ"
+        "こうよう",
+        "ぎょうよう",
+        "こうしょう",
+        "ごうよう"
       ],
-      "answer": "とどまつ",
-      "explain": "例文: 椴松の木材で家具を作る。\n正解の読み: とどまつ\n意味: マツ科の常緑高木。",
+      "answer": "こうよう",
+      "explain": "例文: 大会を前に士気が昂揚する。\n正解の読み: こうよう\n意味: 気分や精神が高まること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "椴松",
-        "sentenceContext": "椴松の木材で家具を作る。"
+        "targetKanji": "昂揚",
+        "sentenceContext": "大会を前に士気が昂揚する。"
       }
     },
     {
-      "kanji": "鰮",
+      "kanji": "晦渋",
       "choices": [
-        "いわし",
-        "にしん",
-        "さば",
-        "あじ"
+        "かいじゅう",
+        "まいじゅう",
+        "かいしゅう",
+        "ばいじゅう"
       ],
-      "answer": "いわし",
-      "explain": "例文: 鰮の大漁で市場が賑わう。\n正解の読み: いわし\n意味: ニシン科の海水魚。いわし。",
+      "answer": "かいじゅう",
+      "explain": "例文: 晦渋な文章で読者を悩ませる。\n正解の読み: かいじゅう\n意味: 言葉や文章が難しく、意味がわかりにくいこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "晦渋",
+        "sentenceContext": "晦渋な文章で読者を悩ませる。"
+      }
+    },
+    {
+      "kanji": "曝露",
+      "choices": [
+        "ばくろ",
+        "ぼうろ",
+        "ばくろう",
+        "しゃろ"
+      ],
+      "answer": "ばくろ",
+      "explain": "例文: 機密が外部に曝露された。\n正解の読み: ばくろ\n意味: 秘密や悪事をあばいて明るみに出すこと。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "鰮",
-        "sentenceContext": "鰮の大漁で市場が賑わう。"
+        "targetKanji": "曝露",
+        "sentenceContext": "機密が外部に曝露された。"
+      }
+    },
+    {
+      "kanji": "曳航",
+      "choices": [
+        "えいこう",
+        "えいかん",
+        "ようこう",
+        "えいしょう"
+      ],
+      "answer": "えいこう",
+      "explain": "例文: 故障した漁船を港まで曳航する。\n正解の読み: えいこう\n意味: 船が他の船を引いて航行すること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "曳航",
+        "sentenceContext": "故障した漁船を港まで曳航する。"
+      }
+    },
+    {
+      "kanji": "杜撰",
+      "choices": [
+        "ずさん",
+        "とせん",
+        "ずせん",
+        "もりさん"
+      ],
+      "answer": "ずさん",
+      "explain": "例文: 杜撰な管理体制が事故を招いた。\n正解の読み: ずさん\n意味: 物事のやり方がいい加減で手落ちが多いこと。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "杜撰",
+        "sentenceContext": "杜撰な管理体制が事故を招いた。"
+      }
+    },
+    {
+      "kanji": "柴扉",
+      "choices": [
+        "さいひ",
+        "しばひ",
+        "さいび",
+        "しひ"
+      ],
+      "answer": "さいひ",
+      "explain": "例文: 山奥の柴扉を訪れる人もない。\n正解の読み: さいひ\n意味: しばで作った粗末な戸。わびしい住まい。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "柴扉",
+        "sentenceContext": "山奥の柴扉を訪れる人もない。"
+      }
+    },
+    {
+      "kanji": "棲息",
+      "choices": [
+        "せいそく",
+        "さいそく",
+        "すそく",
+        "せいしょく"
+      ],
+      "answer": "せいそく",
+      "explain": "例文: この湖には珍しい魚が棲息する。\n正解の読み: せいそく\n意味: 動物が住んでいること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "棲息",
+        "sentenceContext": "この湖には珍しい魚が棲息する。"
       }
     }
   ]

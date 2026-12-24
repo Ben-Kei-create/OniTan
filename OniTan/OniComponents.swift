@@ -6,6 +6,10 @@ import UIKit
 enum OniArtworkAsset {
     static let splash = "OniSplashIllustration"
     static let home = "OniHomeIllustration"
+    /// ホーム左上の小さな顔マーク（v2）。未追加なら「鬼」の文字で代用する。
+    static let headerMark = "OniHeaderMark"
+    /// 今日の稽古カード右上の飾り絵（v2）。未追加なら薄い「鬼」の文字で代用する。
+    static let todayCard = "OniTodayCardIllustration"
 }
 
 struct OniOptionalArtwork<Fallback: View>: View {

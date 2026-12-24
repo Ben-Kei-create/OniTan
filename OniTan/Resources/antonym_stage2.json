@@ -1,0 +1,320 @@
+{
+  "stage": 302,
+  "questions": [
+    {
+      "kanji": "拙速",
+      "choices": [
+        "巧遅",
+        "迅速",
+        "早計",
+        "軽率"
+      ],
+      "answer": "巧遅",
+      "explain": "正解: 巧遅\n「拙速」はできは悪いが仕上がりが速いこと。「巧遅」はできはよいが仕上がりが遅いこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "拙速",
+        "relationWord": "巧遅"
+      }
+    },
+    {
+      "kanji": "漸進",
+      "choices": [
+        "急進",
+        "前進",
+        "漸次",
+        "徐行"
+      ],
+      "answer": "急進",
+      "explain": "正解: 急進\n「漸進」は段階を追って少しずつ進むこと。「急進」は急いで目的を実現しようとすること。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "漸進",
+        "relationWord": "急進"
+      }
+    },
+    {
+      "kanji": "進取",
+      "choices": [
+        "退嬰",
+        "積極",
+        "果敢",
+        "進歩"
+      ],
+      "answer": "退嬰",
+      "explain": "正解: 退嬰\n「進取」は自ら進んで物事に取り組むこと。「退嬰」は新しいことに取り組む意欲がないこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "進取",
+        "relationWord": "退嬰"
+      }
+    },
+    {
+      "kanji": "閑散",
+      "choices": [
+        "繁忙",
+        "閑寂",
+        "静寂",
+        "寂寥"
+      ],
+      "answer": "繁忙",
+      "explain": "正解: 繁忙\n「閑散」はひまで静かなこと。「繁忙」は用事が多くて忙しいこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "閑散",
+        "relationWord": "繁忙"
+      }
+    },
+    {
+      "kanji": "安堵",
+      "choices": [
+        "危惧",
+        "安心",
+        "安寧",
+        "放念"
+      ],
+      "answer": "危惧",
+      "explain": "正解: 危惧\n「安堵」は安心すること。「危惧」はあやぶみおそれること。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "安堵",
+        "relationWord": "危惧"
+      }
+    },
+    {
+      "kanji": "偏狭",
+      "choices": [
+        "寛容",
+        "狭量",
+        "狷介",
+        "頑固"
+      ],
+      "answer": "寛容",
+      "explain": "正解: 寛容\n「偏狭」は度量が狭いこと。「寛容」は心が広く人を受け入れること。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "偏狭",
+        "relationWord": "寛容"
+      }
+    },
+    {
+      "kanji": "高雅",
+      "choices": [
+        "卑俗",
+        "典雅",
+        "優美",
+        "風雅"
+      ],
+      "answer": "卑俗",
+      "explain": "正解: 卑俗\n「高雅」は気高く上品なこと。「卑俗」は下品で俗っぽいこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "高雅",
+        "relationWord": "卑俗"
+      }
+    },
+    {
+      "kanji": "召還",
+      "choices": [
+        "派遣",
+        "帰還",
+        "招致",
+        "召集"
+      ],
+      "answer": "派遣",
+      "explain": "正解: 派遣\n「召還」は派遣した者を呼び戻すこと。「派遣」は任務を与えて出向かせること。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "召還",
+        "relationWord": "派遣"
+      }
+    },
+    {
+      "kanji": "恭順",
+      "choices": [
+        "反抗",
+        "従順",
+        "柔順",
+        "服従"
+      ],
+      "answer": "反抗",
+      "explain": "正解: 反抗\n「恭順」は命令につつしんで従うこと。「反抗」は逆らうこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "恭順",
+        "relationWord": "反抗"
+      }
+    },
+    {
+      "kanji": "晦渋",
+      "choices": [
+        "平易",
+        "難解",
+        "晦冥",
+        "難渋"
+      ],
+      "answer": "平易",
+      "explain": "正解: 平易\n「晦渋」は言葉や文章が難しくわかりにくいこと。「平易」はわかりやすいこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "晦渋",
+        "relationWord": "平易"
+      }
+    },
+    {
+      "kanji": "秘匿",
+      "choices": [
+        "暴露",
+        "隠蔽",
+        "隠匿",
+        "秘蔵"
+      ],
+      "answer": "暴露",
+      "explain": "正解: 暴露\n「秘匿」はこっそり隠すこと。「暴露」は秘密をあばいて明るみに出すこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "秘匿",
+        "relationWord": "暴露"
+      }
+    },
+    {
+      "kanji": "謹厳",
+      "choices": [
+        "放縦",
+        "厳格",
+        "実直",
+        "謹直"
+      ],
+      "answer": "放縦",
+      "explain": "正解: 放縦\n「謹厳」はつつしみ深くまじめなこと。「放縦」は勝手気ままにふるまうこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "謹厳",
+        "relationWord": "放縦"
+      }
+    },
+    {
+      "kanji": "稚拙",
+      "choices": [
+        "老練",
+        "幼稚",
+        "拙劣",
+        "未熟"
+      ],
+      "answer": "老練",
+      "explain": "正解: 老練\n「稚拙」は子どもっぽく下手なこと。「老練」は経験を積んで巧みなこと。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "稚拙",
+        "relationWord": "老練"
+      }
+    },
+    {
+      "kanji": "凝固",
+      "choices": [
+        "融解",
+        "凝結",
+        "固着",
+        "凍結"
+      ],
+      "answer": "融解",
+      "explain": "正解: 融解\n「凝固」は液体などが固まること。「融解」は固体がとけて液体になること。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "凝固",
+        "relationWord": "融解"
+      }
+    },
+    {
+      "kanji": "迂遠",
+      "choices": [
+        "直截",
+        "迂回",
+        "冗長",
+        "遼遠"
+      ],
+      "answer": "直截",
+      "explain": "正解: 直截\n「迂遠」はまわりくどいこと。「直截」はまわりくどくなく、きっぱりしていること。",
+      "kind": "antonym",
+      "tags": [
+        "対義語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "antonym",
+        "targetWord": "迂遠",
+        "relationWord": "直截"
+      }
+    }
+  ]
+}

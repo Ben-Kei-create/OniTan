@@ -475,7 +475,7 @@ struct MainView: View {
 
     @ViewBuilder
     private func yojijukugoMeaningHint(scale: CGFloat) -> some View {
-        if vm.currentQuestion.kind == .yojijukugo,
+        if vm.currentQuestion.kind == .yojijukugo || vm.currentQuestion.kind == .writing,
            let meaning = yojijukugoMeaningText(for: vm.currentQuestion) {
             HStack(alignment: .top, spacing: scaled(9, by: scale, min: 7)) {
                 Image(systemName: "book.closed.fill")
@@ -511,7 +511,7 @@ struct MainView: View {
                     )
             )
             .accessibilityElement(children: .combine)
-            .accessibilityLabel("四字熟語の意味: \(meaning)")
+            .accessibilityLabel("\(vm.currentQuestion.kind.displayName)の意味: \(meaning)")
         }
     }
 

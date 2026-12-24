@@ -2,91 +2,87 @@
   "stage": 701,
   "questions": [
     {
-      "kanji": "□根・□福・□害",
-      "prompt": "□根・□福・□害 に共通する漢字を選べ。",
+      "kanji": "□鬱・□愁・□慮",
       "choices": [
-        "禍",
-        "渦",
-        "過",
-        "鍋"
+        "憂",
+        "沈",
+        "哀",
+        "考"
       ],
-      "answer": "禍",
-      "explain": "禍根・禍福・禍害に共通する「禍」（わざわい）",
+      "answer": "憂",
+      "explain": "正解: 憂\n憂鬱（ゆううつ）・憂愁（ゆうしゅう）・憂慮（ゆうりょ）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "commonKanji",
         "blankTerms": [
-          "□根",
-          "□福",
-          "□害"
+          "□鬱",
+          "□愁",
+          "□慮"
         ]
       }
     },
     {
-      "kanji": "□土・□利・□福",
-      "prompt": "□土・□利・□福 に共通する漢字を選べ。",
+      "kanji": "□黙・□言・□聞",
       "choices": [
-        "冥",
-        "名",
-        "明",
-        "命"
+        "寡",
+        "沈",
+        "無",
+        "伝"
       ],
-      "answer": "冥",
-      "explain": "冥土・冥利・冥福に共通する「冥」（あの世・暗い）",
+      "answer": "寡",
+      "explain": "正解: 寡\n寡黙（かもく）・寡言（かげん）・寡聞（かぶん）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "commonKanji",
         "blankTerms": [
-          "□土",
-          "□利",
-          "□福"
+          "□黙",
+          "□言",
+          "□聞"
         ]
       }
     },
     {
-      "kanji": "□敬・□怖・□縮",
-      "prompt": "□敬・□怖・□縮 に共通する漢字を選べ。",
+      "kanji": "□潔・□価・清□",
       "choices": [
-        "畏",
-        "委",
-        "威",
-        "偉"
+        "廉",
+        "簡",
+        "純",
+        "安"
       ],
-      "answer": "畏",
-      "explain": "畏敬・畏怖・畏縮に共通する「畏」（おそれる）",
+      "answer": "廉",
+      "explain": "正解: 廉\n廉潔（れんけつ）・廉価（れんか）・清廉（せいれん）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "commonKanji",
         "blankTerms": [
-          "□敬",
-          "□怖",
-          "□縮"
+          "□潔",
+          "□価",
+          "清□"
         ]
       }
     },
     {
-      "kanji": "□旋・□歌・□戦",
-      "prompt": "□旋・□歌・□戦 に共通する漢字を選べ。",
+      "kanji": "□旋・□歌・□風",
       "choices": [
         "凱",
-        "快",
-        "回",
-        "懐"
+        "周",
+        "校",
+        "回"
       ],
       "answer": "凱",
-      "explain": "凱旋・凱歌・凱戦に共通する「凱」（かちどき）",
+      "explain": "正解: 凱\n凱旋（がいせん）・凱歌（がいか）・凱風（がいふう）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
@@ -97,46 +93,92 @@
         "blankTerms": [
           "□旋",
           "□歌",
-          "□戦"
+          "□風"
         ]
       }
     },
     {
-      "kanji": "□潔・□価・□恥",
-      "prompt": "□潔・□価・□恥 に共通する漢字を選べ。",
+      "kanji": "□敬・□怖・□縮",
       "choices": [
-        "廉",
-        "簾",
-        "兼",
-        "謙"
+        "畏",
+        "尊",
+        "恐",
+        "萎"
       ],
-      "answer": "廉",
-      "explain": "廉潔・廉価・廉恥に共通する「廉」（いさぎよい）",
+      "answer": "畏",
+      "explain": "正解: 畏\n畏敬（いけい）・畏怖（いふ）・畏縮（いしゅく）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "commonKanji",
         "blankTerms": [
-          "□潔",
-          "□価",
-          "□恥"
+          "□敬",
+          "□怖",
+          "□縮"
+        ]
+      }
+    },
+    {
+      "kanji": "□土・□福・□利",
+      "choices": [
+        "冥",
+        "幸",
+        "郷",
+        "名"
+      ],
+      "answer": "冥",
+      "explain": "正解: 冥\n冥土（めいど）・冥福（めいふく）・冥利（みょうり）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□土",
+          "□福",
+          "□利"
+        ]
+      }
+    },
+    {
+      "kanji": "□根・□福・災□",
+      "choices": [
+        "禍",
+        "幸",
+        "病",
+        "戦"
+      ],
+      "answer": "禍",
+      "explain": "正解: 禍\n禍根（かこん）・禍福（かふく）・災禍（さいか）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□根",
+          "□福",
+          "災□"
         ]
       }
     },
     {
       "kanji": "□子・□男・□流",
-      "prompt": "□子・□男・□流 に共通する漢字を選べ。",
       "choices": [
         "嫡",
-        "適",
-        "摘",
-        "的"
+        "次",
+        "女",
+        "末"
       ],
       "answer": "嫡",
-      "explain": "嫡子・嫡男・嫡流に共通する「嫡」（正統の）",
+      "explain": "正解: 嫡\n嫡子（ちゃくし）・嫡男（ちゃくなん）・嫡流（ちゃくりゅう）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
@@ -152,16 +194,87 @@
       }
     },
     {
-      "kanji": "□命・□令・□語",
-      "prompt": "□命・□令・□語 に共通する漢字を選べ。",
+      "kanji": "□嘆・感□・憤□",
       "choices": [
-        "勅",
-        "直",
-        "勤",
-        "赦"
+        "慨",
+        "悲",
+        "激",
+        "怒"
       ],
-      "answer": "勅",
-      "explain": "勅命・勅令・勅語に共通する「勅」（天子の命令）",
+      "answer": "慨",
+      "explain": "正解: 慨\n慨嘆（がいたん）・感慨（かんがい）・憤慨（ふんがい）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□嘆",
+          "感□",
+          "憤□"
+        ]
+      }
+    },
+    {
+      "kanji": "俊□・豪□・英□",
+      "choices": [
+        "傑",
+        "才",
+        "雄",
+        "気"
+      ],
+      "answer": "傑",
+      "explain": "正解: 傑\n俊傑（しゅんけつ）・豪傑（ごうけつ）・英傑（えいけつ）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "俊□",
+          "豪□",
+          "英□"
+        ]
+      }
+    },
+    {
+      "kanji": "□淡・□徹・□笑",
+      "choices": [
+        "冷",
+        "平",
+        "苦",
+        "透"
+      ],
+      "answer": "冷",
+      "explain": "正解: 冷\n冷淡（れいたん）・冷徹（れいてつ）・冷笑（れいしょう）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "□淡",
+          "□徹",
+          "□笑"
+        ]
+      }
+    },
+    {
+      "kanji": "□勲・□位・□情",
+      "choices": [
+        "叙",
+        "抒",
+        "爵",
+        "感"
+      ],
+      "answer": "叙",
+      "explain": "正解: 叙\n叙勲（じょくん）・叙位（じょい）・叙情（じょじょう）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
@@ -170,23 +283,46 @@
       "payload": {
         "type": "commonKanji",
         "blankTerms": [
-          "□命",
-          "□令",
-          "□語"
+          "□勲",
+          "□位",
+          "□情"
+        ]
+      }
+    },
+    {
+      "kanji": "狂□・□走・□放",
+      "choices": [
+        "奔",
+        "疾",
+        "解",
+        "追"
+      ],
+      "answer": "奔",
+      "explain": "正解: 奔\n狂奔（きょうほん）・奔走（ほんそう）・奔放（ほんぽう）。",
+      "kind": "commonKanji",
+      "tags": [
+        "共通漢字"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "commonKanji",
+        "blankTerms": [
+          "狂□",
+          "□走",
+          "□放"
         ]
       }
     },
     {
       "kanji": "□索・□議・所□",
-      "prompt": "□索・□議・所□ に共通する漢字を選べ。",
       "choices": [
         "詮",
-        "栓",
-        "泉",
-        "銓"
+        "探",
+        "審",
+        "討"
       ],
       "answer": "詮",
-      "explain": "詮索・詮議・所詮に共通する「詮」（明らかにする）",
+      "explain": "正解: 詮\n詮索（せんさく）・詮議（せんぎ）・所詮（しょせん）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
@@ -202,177 +338,25 @@
       }
     },
     {
-      "kanji": "□事・□弔・□祝",
-      "prompt": "□事・□弔・□祝 に共通する漢字を選べ。",
+      "kanji": "□宴・□応",
       "choices": [
-        "慶",
-        "計",
-        "経",
-        "敬"
+        "饗",
+        "祝",
+        "配",
+        "供"
       ],
-      "answer": "慶",
-      "explain": "慶事・慶弔・慶祝に共通する「慶」（よろこぶ）",
+      "answer": "饗",
+      "explain": "正解: 饗\n饗宴（きょうえん）・饗応（きょうおう）。",
       "kind": "commonKanji",
       "tags": [
         "共通漢字"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "commonKanji",
         "blankTerms": [
-          "□事",
-          "□弔",
-          "□祝"
-        ]
-      }
-    },
-    {
-      "kanji": "□走・□馳・□放",
-      "prompt": "□走・□馳・□放 に共通する漢字を選べ。",
-      "choices": [
-        "奔",
-        "本",
-        "翻",
-        "犇"
-      ],
-      "answer": "奔",
-      "explain": "奔走・奔馳・奔放に共通する「奔」（はしる）",
-      "kind": "commonKanji",
-      "tags": [
-        "共通漢字"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "commonKanji",
-        "blankTerms": [
-          "□走",
-          "□馳",
-          "□放"
-        ]
-      }
-    },
-    {
-      "kanji": "感□・嘆□・憤□",
-      "prompt": "感□・嘆□・憤□ に共通する漢字を選べ。",
-      "choices": [
-        "慨",
-        "概",
-        "該",
-        "蓋"
-      ],
-      "answer": "慨",
-      "explain": "感慨・嘆慨・憤慨に共通する「慨」（なげく）",
-      "kind": "commonKanji",
-      "tags": [
-        "共通漢字"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "commonKanji",
-        "blankTerms": [
-          "感□",
-          "嘆□",
-          "憤□"
-        ]
-      }
-    },
-    {
-      "kanji": "俊□・豪□・英□",
-      "prompt": "俊□・豪□・英□ に共通する漢字を選べ。",
-      "choices": [
-        "傑",
-        "潔",
-        "決",
-        "結"
-      ],
-      "answer": "傑",
-      "explain": "俊傑・豪傑・英傑に共通する「傑」（すぐれた人）",
-      "kind": "commonKanji",
-      "tags": [
-        "共通漢字"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "commonKanji",
-        "blankTerms": [
-          "俊□",
-          "豪□",
-          "英□"
-        ]
-      }
-    },
-    {
-      "kanji": "□淡・□然・□静",
-      "prompt": "□淡・□然・□静 に共通する漢字を選べ。",
-      "choices": [
-        "恬",
-        "添",
-        "甜",
-        "店"
-      ],
-      "answer": "恬",
-      "explain": "恬淡・恬然・恬静に共通する「恬」（やすらか）",
-      "kind": "commonKanji",
-      "tags": [
-        "共通漢字"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "commonKanji",
-        "blankTerms": [
-          "□淡",
-          "□然",
-          "□静"
-        ]
-      }
-    },
-    {
-      "kanji": "□年・□月・□日",
-      "prompt": "□年・□月・□日 に共通する漢字を選べ。",
-      "choices": [
-        "閏",
-        "潤",
-        "順",
-        "準"
-      ],
-      "answer": "閏",
-      "explain": "閏年・閏月・閏日に共通する「閏」（うるう）",
-      "kind": "commonKanji",
-      "tags": [
-        "共通漢字"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "commonKanji",
-        "blankTerms": [
-          "□年",
-          "□月",
-          "□日"
-        ]
-      }
-    },
-    {
-      "kanji": "□勲・□位・□情",
-      "prompt": "□勲・□位・□情 に共通する漢字を選べ。",
-      "choices": [
-        "叙",
-        "序",
-        "除",
-        "徐"
-      ],
-      "answer": "叙",
-      "explain": "叙勲・叙位・叙情に共通する「叙」（のべる・順序）",
-      "kind": "commonKanji",
-      "tags": [
-        "共通漢字"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "commonKanji",
-        "blankTerms": [
-          "□勲",
-          "□位",
-          "□情"
+          "□宴",
+          "□応"
         ]
       }
     }

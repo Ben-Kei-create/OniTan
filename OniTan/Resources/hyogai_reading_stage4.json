@@ -1,0 +1,357 @@
+{
+  "stage": 804,
+  "questions": [
+    {
+      "kanji": "弄る",
+      "choices": [
+        "いじる",
+        "ろうる",
+        "もてる",
+        "はじる"
+      ],
+      "answer": "いじる",
+      "explain": "例文: 機械を勝手に弄るな。\n正解の読み: いじる\n意味: 指先で触ってもてあそぶ。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "弄る",
+        "sentenceContext": "機械を勝手に弄るな。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "詳らか",
+      "choices": [
+        "つまびらか",
+        "くわしらか",
+        "しょうらか",
+        "あきらか"
+      ],
+      "answer": "つまびらか",
+      "explain": "例文: 事件の真相を詳らかにする。\n正解の読み: つまびらか\n意味: 細かくはっきりしているさま。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "詳らか",
+        "sentenceContext": "事件の真相を詳らかにする。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "購う",
+      "choices": [
+        "あがなう",
+        "こうう",
+        "かいなう",
+        "もとう"
+      ],
+      "answer": "あがなう",
+      "explain": "例文: 大枚をはたいて名画を購う。\n正解の読み: あがなう\n意味: 買い求める。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "購う",
+        "sentenceContext": "大枚をはたいて名画を購う。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "微か",
+      "choices": [
+        "かすか",
+        "びか",
+        "こまか",
+        "びょうか"
+      ],
+      "answer": "かすか",
+      "explain": "例文: 微かな物音に気づく。\n正解の読み: かすか\n意味: わずかに感じ取れるさま。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "微か",
+        "sentenceContext": "微かな物音に気づく。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "遜る",
+      "choices": [
+        "へりくだる",
+        "そんる",
+        "ゆずくだる",
+        "したがる"
+      ],
+      "answer": "へりくだる",
+      "explain": "例文: 客の前では遜る姿勢を崩さない。\n正解の読み: へりくだる\n意味: 相手を敬って自分を低くする。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "遜る",
+        "sentenceContext": "客の前では遜る姿勢を崩さない。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "蔑ろ",
+      "choices": [
+        "ないがしろ",
+        "さげすろ",
+        "べつろ",
+        "なおざりろ"
+      ],
+      "answer": "ないがしろ",
+      "explain": "例文: 親を蔑ろにしてはいけない。\n正解の読み: ないがしろ\n意味: 軽んじて、いい加減に扱うこと。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "蔑ろ",
+        "sentenceContext": "親を蔑ろにしてはいけない。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "虚ろ",
+      "choices": [
+        "うつろ",
+        "むなろ",
+        "きょろ",
+        "そらろ"
+      ],
+      "answer": "うつろ",
+      "explain": "例文: 虚ろな目で窓の外を見る。\n正解の読み: うつろ\n意味: 中身がなくからっぽなさま。気が抜けたさま。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "虚ろ",
+        "sentenceContext": "虚ろな目で窓の外を見る。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "妄りに",
+      "choices": [
+        "みだりに",
+        "もうりに",
+        "ぼうりに",
+        "むやみに"
+      ],
+      "answer": "みだりに",
+      "explain": "例文: 妄りに立ち入るべからず。\n正解の読み: みだりに\n意味: 正当な理由もなく。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "妄りに",
+        "sentenceContext": "妄りに立ち入るべからず。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "唯",
+      "choices": [
+        "ただ",
+        "ひとえ",
+        "もはら",
+        "ひとり"
+      ],
+      "answer": "ただ",
+      "explain": "例文: 唯、ひたすら祈るばかりだ。\n正解の読み: ただ\n意味: それだけ。ひたすら。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "唯",
+        "sentenceContext": "唯、ひたすら祈るばかりだ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "挙って",
+      "choices": [
+        "こぞって",
+        "あげって",
+        "きょって",
+        "そろって"
+      ],
+      "answer": "こぞって",
+      "explain": "例文: 町の人々が挙って祝福した。\n正解の読み: こぞって\n意味: 残らず。みんな。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "挙って",
+        "sentenceContext": "町の人々が挙って祝福した。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "交々",
+      "choices": [
+        "こもごも",
+        "かわがわ",
+        "こうこう",
+        "まじまじ"
+      ],
+      "answer": "こもごも",
+      "explain": "例文: 悲喜交々の人生だ。\n正解の読み: こもごも\n意味: 入りまじって。かわるがわる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "交々",
+        "sentenceContext": "悲喜交々の人生だ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "侍る",
+      "choices": [
+        "はべる",
+        "さむらる",
+        "じる",
+        "つかえる"
+      ],
+      "answer": "はべる",
+      "explain": "例文: 主君のそばに侍る。\n正解の読み: はべる\n意味: 貴人のそば近くに仕える。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "侍る",
+        "sentenceContext": "主君のそばに侍る。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "宣う",
+      "choices": [
+        "のたまう",
+        "せんう",
+        "のべう",
+        "つげう"
+      ],
+      "answer": "のたまう",
+      "explain": "例文: 師は厳かにこう宣うた。\n正解の読み: のたまう\n意味: 「言う」の尊敬語。おっしゃる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "宣う",
+        "sentenceContext": "師は厳かにこう宣うた。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "漁る",
+      "choices": [
+        "あさる",
+        "ぎょる",
+        "いさる",
+        "りょうる"
+      ],
+      "answer": "あさる",
+      "explain": "例文: 古書店で珍しい本を漁る。\n正解の読み: あさる\n意味: 探し求める。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "漁る",
+        "sentenceContext": "古書店で珍しい本を漁る。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "罷り通る",
+      "choices": [
+        "まかりとおる",
+        "ひかりとおる",
+        "やめりとおる",
+        "のかりとおる"
+      ],
+      "answer": "まかりとおる",
+      "explain": "例文: 不正が罷り通る世の中だ。\n正解の読み: まかりとおる\n意味: 堂々と通用する。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "罷り通る",
+        "sentenceContext": "不正が罷り通る世の中だ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "克つ",
+      "choices": [
+        "かつ",
+        "こくつ",
+        "うつ",
+        "よくつ"
+      ],
+      "answer": "かつ",
+      "explain": "例文: 己に克つことが肝要だ。\n正解の読み: かつ\n意味: 欲望や困難にうちかつ。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "克つ",
+        "sentenceContext": "己に克つことが肝要だ。",
+        "readingType": "hyogai"
+      }
+    }
+  ]
+}

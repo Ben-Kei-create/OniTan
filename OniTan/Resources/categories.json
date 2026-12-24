@@ -3,7 +3,7 @@
     {
       "id": "reading",
       "title": "読み道場",
-      "description": "例文中の傍線部の読みを鍛える",
+      "description": "例文の中の語の読みを鍛える（音読み・訓読み）",
       "questionKinds": [
         "sentenceReading"
       ],
@@ -11,6 +11,30 @@
       "targetAccuracy": 0.9,
       "iconName": "character.book.closed",
       "colorHex": "#D8B45A"
+    },
+    {
+      "id": "hyogaiReading",
+      "title": "表外の読み道場",
+      "description": "常用漢字の表にない特別な読みを覚える",
+      "questionKinds": [
+        "hyogaiReading"
+      ],
+      "stageIDs": [],
+      "targetAccuracy": 0.9,
+      "iconName": "book.pages",
+      "colorHex": "#C98A3D"
+    },
+    {
+      "id": "compoundReadingKun",
+      "title": "熟語の一字訓道場",
+      "description": "熟語の中の一字を訓読みする",
+      "questionKinds": [
+        "compoundReadingKun"
+      ],
+      "stageIDs": [],
+      "targetAccuracy": 0.9,
+      "iconName": "text.magnifyingglass",
+      "colorHex": "#B5835A"
     },
     {
       "id": "commonKanji",
@@ -75,6 +99,18 @@
       "iconName": "quote.bubble",
       "colorHex": "#D4AC0D",
       "unlockLevel": 7
+    },
+    {
+      "id": "writing",
+      "title": "書き取り道場",
+      "description": "読みと意味から正しい漢字を選ぶ",
+      "questionKinds": [
+        "writing"
+      ],
+      "stageIDs": [],
+      "targetAccuracy": 0.9,
+      "iconName": "pencil.and.outline",
+      "colorHex": "#5D8AA8"
     },
     {
       "id": "passage",

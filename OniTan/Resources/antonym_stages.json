@@ -4,6 +4,12 @@
       "id": 301,
       "file": "antonym_stage1.json",
       "title": "対義語 1",
+      "difficulty": 3
+    },
+    {
+      "id": 302,
+      "file": "antonym_stage2.json",
+      "title": "対義語 2",
       "difficulty": 4
     }
   ]

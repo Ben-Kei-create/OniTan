@@ -29,7 +29,7 @@ struct TrainingModePickerView: View {
         let kindSet = Set(category.questionKinds)
         var seen = Set<String>()
         let filtered = allQuestions
-            .filter { kindSet.contains($0.kind) && $0.kind.isExamEligible }
+            .filter { kindSet.contains($0.kind) && ($0.kind.isExamEligible || $0.kind == .writing) }
             .filter { seen.insert($0.id).inserted }
 
         // Sort by difficulty ascending so early stages start with easier

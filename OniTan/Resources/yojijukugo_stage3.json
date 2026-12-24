@@ -1,0 +1,335 @@
+{
+  "stage": 103,
+  "questions": [
+    {
+      "kanji": "曲学阿世",
+      "choices": [
+        "阿",
+        "亜",
+        "唖",
+        "蛙"
+      ],
+      "answer": "阿",
+      "explain": "意味: 真理を曲げて、世間や権力者にこびへつらうこと。\n正解: 曲学阿世（きょくがくあせい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "曲学□世",
+        "missingIndex": 2,
+        "meaning": "真理を曲げて、世間や権力者にこびへつらうこと。"
+      }
+    },
+    {
+      "kanji": "漱石枕流",
+      "choices": [
+        "漱",
+        "草",
+        "早",
+        "争"
+      ],
+      "answer": "漱",
+      "explain": "意味: 負け惜しみが強く、こじつけて言い逃れること。\n正解: 漱石枕流（そうせきちんりゅう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□石枕流",
+        "missingIndex": 0,
+        "meaning": "負け惜しみが強く、こじつけて言い逃れること。"
+      }
+    },
+    {
+      "kanji": "雲散霧消",
+      "choices": [
+        "霧",
+        "夢",
+        "務",
+        "無"
+      ],
+      "answer": "霧",
+      "explain": "意味: 跡形もなく消えてなくなること。\n正解: 雲散霧消（うんさんむしょう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "雲散□消",
+        "missingIndex": 2,
+        "meaning": "跡形もなく消えてなくなること。"
+      }
+    },
+    {
+      "kanji": "万古不易",
+      "choices": [
+        "易",
+        "益",
+        "駅",
+        "疫"
+      ],
+      "answer": "易",
+      "explain": "意味: 永久に変わらないこと。\n正解: 万古不易（ばんこふえき）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "万古不□",
+        "missingIndex": 3,
+        "meaning": "永久に変わらないこと。"
+      }
+    },
+    {
+      "kanji": "遠交近攻",
+      "choices": [
+        "攻",
+        "功",
+        "考",
+        "効"
+      ],
+      "answer": "攻",
+      "explain": "意味: 遠い国と親しく交わり、近い国を攻める外交政策。\n正解: 遠交近攻（えんこうきんこう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "遠交近□",
+        "missingIndex": 3,
+        "meaning": "遠い国と親しく交わり、近い国を攻める外交政策。"
+      }
+    },
+    {
+      "kanji": "頓首再拝",
+      "choices": [
+        "頓",
+        "屯",
+        "鈍",
+        "敦"
+      ],
+      "answer": "頓",
+      "explain": "意味: 頭を地につけて礼をし、さらに重ねて拝むこと。手紙の末尾に記す敬語。\n正解: 頓首再拝（とんしゅさいはい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□首再拝",
+        "missingIndex": 0,
+        "meaning": "頭を地につけて礼をし、さらに重ねて拝むこと。手紙の末尾に記す敬語。"
+      }
+    },
+    {
+      "kanji": "明眸皓歯",
+      "choices": [
+        "皓",
+        "高",
+        "好",
+        "降"
+      ],
+      "answer": "皓",
+      "explain": "意味: 澄んだ瞳と白い歯。美人の形容。\n正解: 明眸皓歯（めいぼうこうし）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "明眸□歯",
+        "missingIndex": 2,
+        "meaning": "澄んだ瞳と白い歯。美人の形容。"
+      }
+    },
+    {
+      "kanji": "欣求浄土",
+      "choices": [
+        "浄",
+        "常",
+        "情",
+        "城"
+      ],
+      "answer": "浄",
+      "explain": "意味: 死後、極楽浄土に生まれ変わることを心から願い求めること。\n正解: 欣求浄土（ごんぐじょうど）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "欣求□土",
+        "missingIndex": 2,
+        "meaning": "死後、極楽浄土に生まれ変わることを心から願い求めること。"
+      }
+    },
+    {
+      "kanji": "面従腹背",
+      "choices": [
+        "腹",
+        "複",
+        "覆",
+        "幅"
+      ],
+      "answer": "腹",
+      "explain": "意味: 表面では従うふりをして、内心では反抗すること。\n正解: 面従腹背（めんじゅうふくはい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "面従□背",
+        "missingIndex": 2,
+        "meaning": "表面では従うふりをして、内心では反抗すること。"
+      }
+    },
+    {
+      "kanji": "疾風迅雷",
+      "choices": [
+        "迅",
+        "陣",
+        "尽",
+        "神"
+      ],
+      "answer": "迅",
+      "explain": "意味: 行動がすばやく激しいこと。\n正解: 疾風迅雷（しっぷうじんらい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "疾風□雷",
+        "missingIndex": 2,
+        "meaning": "行動がすばやく激しいこと。"
+      }
+    },
+    {
+      "kanji": "栄耀栄華",
+      "choices": [
+        "耀",
+        "洋",
+        "陽",
+        "揚"
+      ],
+      "answer": "耀",
+      "explain": "意味: 富や権力を得て、ぜいたくを極めること。\n正解: 栄耀栄華（えいようえいが）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "栄□栄華",
+        "missingIndex": 1,
+        "meaning": "富や権力を得て、ぜいたくを極めること。"
+      }
+    },
+    {
+      "kanji": "冷汗三斗",
+      "choices": [
+        "汗",
+        "感",
+        "寒",
+        "甘"
+      ],
+      "answer": "汗",
+      "explain": "意味: ひどく恐れたり恥じたりして、冷や汗をかくこと。\n正解: 冷汗三斗（れいかんさんと）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "冷□三斗",
+        "missingIndex": 1,
+        "meaning": "ひどく恐れたり恥じたりして、冷や汗をかくこと。"
+      }
+    },
+    {
+      "kanji": "気宇壮大",
+      "choices": [
+        "宇",
+        "雨",
+        "羽",
+        "有"
+      ],
+      "answer": "宇",
+      "explain": "意味: 心構えや発想が、並外れて大きいこと。\n正解: 気宇壮大（きうそうだい）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "気□壮大",
+        "missingIndex": 1,
+        "meaning": "心構えや発想が、並外れて大きいこと。"
+      }
+    },
+    {
+      "kanji": "雌伏雄飛",
+      "choices": [
+        "伏",
+        "服",
+        "復",
+        "福"
+      ],
+      "answer": "伏",
+      "explain": "意味: 時機を待って力を養い、やがて大いに活躍すること。\n正解: 雌伏雄飛（しふくゆうひ）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "雌□雄飛",
+        "missingIndex": 1,
+        "meaning": "時機を待って力を養い、やがて大いに活躍すること。"
+      }
+    },
+    {
+      "kanji": "兎角亀毛",
+      "choices": [
+        "兎",
+        "図",
+        "斗",
+        "徒"
+      ],
+      "answer": "兎",
+      "explain": "意味: 現実にはありえないもののたとえ。\n正解: 兎角亀毛（とかくきもう）",
+      "kind": "yojijukugo",
+      "tags": [
+        "四字熟語"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "yojijukugo",
+        "yoji": "□角亀毛",
+        "missingIndex": 0,
+        "meaning": "現実にはありえないもののたとえ。"
+      }
+    }
+  ]
+}

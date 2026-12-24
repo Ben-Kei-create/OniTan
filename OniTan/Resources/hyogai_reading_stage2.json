@@ -1,0 +1,401 @@
+{
+  "stage": 802,
+  "questions": [
+    {
+      "kanji": "寧ろ",
+      "choices": [
+        "むしろ",
+        "やすろ",
+        "ねいろ",
+        "いっそろ"
+      ],
+      "answer": "むしろ",
+      "explain": "例文: 行くより寧ろ待つほうがよい。\n正解の読み: むしろ\n意味: どちらかといえば。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "寧ろ",
+        "sentenceContext": "行くより寧ろ待つほうがよい。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "況や",
+      "choices": [
+        "いわんや",
+        "まして",
+        "きょうや",
+        "おもや"
+      ],
+      "answer": "いわんや",
+      "explain": "例文: 大人でも難しい。況や子どもにおいてをや。\n正解の読み: いわんや\n意味: まして。なおさら。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "況や",
+        "sentenceContext": "大人でも難しい。況や子どもにおいてをや。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "総て",
+      "choices": [
+        "すべて",
+        "そうて",
+        "ふさて",
+        "みなて"
+      ],
+      "answer": "すべて",
+      "explain": "例文: 総ての責任は私にある。\n正解の読み: すべて\n意味: 全部。残らず。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "総て",
+        "sentenceContext": "総ての責任は私にある。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "予て",
+      "choices": [
+        "かねて",
+        "あらて",
+        "よて",
+        "まえて"
+      ],
+      "answer": "かねて",
+      "explain": "例文: 予て用意の品を差し出す。\n正解の読み: かねて\n意味: 前から。以前から。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "予て",
+        "sentenceContext": "予て用意の品を差し出す。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "疎か",
+      "choices": [
+        "おろそか",
+        "うとか",
+        "そか",
+        "まばらか"
+      ],
+      "answer": "おろそか",
+      "explain": "例文: 学業を疎かにしてはならない。\n正解の読み: おろそか\n意味: いい加減にするさま。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "疎か",
+        "sentenceContext": "学業を疎かにしてはならない。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "抑",
+      "choices": [
+        "そもそも",
+        "よくも",
+        "おさえも",
+        "もとも"
+      ],
+      "answer": "そもそも",
+      "explain": "例文: 抑、この計画には無理があった。\n正解の読み: そもそも\n意味: 最初から。いったい。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "抑",
+        "sentenceContext": "抑、この計画には無理があった。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "宜しく",
+      "choices": [
+        "よろしく",
+        "ぎしく",
+        "むべしく",
+        "なりしく"
+      ],
+      "answer": "よろしく",
+      "explain": "例文: 何卒宜しくお願い申し上げます。\n正解の読み: よろしく\n意味: ほどよく。うまく取り計らうよう頼む語。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "宜しく",
+        "sentenceContext": "何卒宜しくお願い申し上げます。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "偏に",
+      "choices": [
+        "ひとえに",
+        "かたよに",
+        "へんに",
+        "もっぱに"
+      ],
+      "answer": "ひとえに",
+      "explain": "例文: 成功は偏に皆様のおかげです。\n正解の読み: ひとえに\n意味: ただそれだけ。まったく。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "偏に",
+        "sentenceContext": "成功は偏に皆様のおかげです。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "熟す",
+      "choices": [
+        "こなす",
+        "うれす",
+        "なれす",
+        "つくす"
+      ],
+      "answer": "こなす",
+      "explain": "例文: 彼は難しい仕事も難なく熟す。\n正解の読み: こなす\n意味: 物事をうまく処理する。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "熟す",
+        "sentenceContext": "彼は難しい仕事も難なく熟す。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "頓に",
+      "choices": [
+        "とみに",
+        "とんに",
+        "すでに",
+        "ひたに"
+      ],
+      "answer": "とみに",
+      "explain": "例文: 最近、頓に視力が衰えた。\n正解の読み: とみに\n意味: 急に。にわかに。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "頓に",
+        "sentenceContext": "最近、頓に視力が衰えた。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "蓋し",
+      "choices": [
+        "けだし",
+        "ふたし",
+        "がいし",
+        "おそらし"
+      ],
+      "answer": "けだし",
+      "explain": "例文: 蓋し名言である。\n正解の読み: けだし\n意味: 思うに。確かに。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "蓋し",
+        "sentenceContext": "蓋し名言である。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "粧す",
+      "choices": [
+        "めかす",
+        "よそおす",
+        "しょうす",
+        "けわす"
+      ],
+      "answer": "めかす",
+      "explain": "例文: 休日には精一杯粧すのが楽しみだ。\n正解の読み: めかす\n意味: おしゃれをする。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "粧す",
+        "sentenceContext": "休日には精一杯粧すのが楽しみだ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "屯する",
+      "choices": [
+        "たむろする",
+        "とんする",
+        "むらする",
+        "あつまる"
+      ],
+      "answer": "たむろする",
+      "explain": "例文: 夜になると若者が駅前に屯する。\n正解の読み: たむろする\n意味: 人が群れ集まる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "屯する",
+        "sentenceContext": "夜になると若者が駅前に屯する。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "逸る",
+      "choices": [
+        "はやる",
+        "いつる",
+        "いさる",
+        "そらる"
+      ],
+      "answer": "はやる",
+      "explain": "例文: 血気に逸る若者を諌める。\n正解の読み: はやる\n意味: あせって先に進もうとする。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "逸る",
+        "sentenceContext": "血気に逸る若者を諌める。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "肯く",
+      "choices": [
+        "うなずく",
+        "がえんずく",
+        "こうく",
+        "ききく"
+      ],
+      "answer": "うなずく",
+      "explain": "例文: 彼は黙って肯くだけだった。\n正解の読み: うなずく\n意味: 承知の意を示して首を縦に振る。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "肯く",
+        "sentenceContext": "彼は黙って肯くだけだった。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "肯んじる",
+      "choices": [
+        "がえんじる",
+        "うなずんじる",
+        "こうんじる",
+        "うけんじる"
+      ],
+      "answer": "がえんじる",
+      "explain": "例文: 相手の要求を容易に肯んじるわけにはいかない。\n正解の読み: がえんじる\n意味: 承知する。うけがう。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "肯んじる",
+        "sentenceContext": "相手の要求を容易に肯んじるわけにはいかない。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "象る",
+      "choices": [
+        "かたどる",
+        "ぞうる",
+        "しょうる",
+        "かたちる"
+      ],
+      "answer": "かたどる",
+      "explain": "例文: 鶴の形を象る和菓子をいただく。\n正解の読み: かたどる\n意味: 物の形を写し取る。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "象る",
+        "sentenceContext": "鶴の形を象る和菓子をいただく。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "準える",
+      "choices": [
+        "なぞらえる",
+        "じゅんえる",
+        "ならえる",
+        "ひとしえる"
+      ],
+      "answer": "なぞらえる",
+      "explain": "例文: 人生を旅に準える。\n正解の読み: なぞらえる\n意味: ある物を似た他の物に見立てる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "準える",
+        "sentenceContext": "人生を旅に準える。",
+        "readingType": "hyogai"
+      }
+    }
+  ]
+}

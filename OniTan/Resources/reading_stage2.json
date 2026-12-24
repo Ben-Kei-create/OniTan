@@ -2,423 +2,423 @@
   "stage": 2,
   "questions": [
     {
-      "kanji": "絢飾",
+      "kanji": "瞥見",
       "choices": [
-        "けんしょく",
-        "じゅんしょく",
-        "けんしき",
-        "こうしょく"
+        "べっけん",
+        "へっけん",
+        "べつみ",
+        "ひょうけん"
       ],
-      "answer": "けんしょく",
-      "explain": "例文: 絢飾豪華な宮殿を訪れる。\n正解の読み: けんしょく\n意味: 美しく飾ること。",
+      "answer": "べっけん",
+      "explain": "例文: 会議の前に資料を瞥見した。\n正解の読み: べっけん\n意味: ちらっと見ること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "絢飾",
-        "sentenceContext": "絢飾豪華な宮殿を訪れる。"
+        "targetKanji": "瞥見",
+        "sentenceContext": "会議の前に資料を瞥見した。"
       }
     },
     {
-      "kanji": "蔚蔚",
+      "kanji": "矩形",
       "choices": [
-        "うつうつ",
-        "いきいき",
-        "ういうい",
-        "うつぼつ"
+        "くけい",
+        "きょけい",
+        "ちけい",
+        "くぎょう"
       ],
-      "answer": "うつうつ",
-      "explain": "例文: 蔚蔚たる森を散策する。\n正解の読み: うつうつ\n意味: 草木の生い茂るさま。",
+      "answer": "くけい",
+      "explain": "例文: 矩形の窓から光が差し込む。\n正解の読み: くけい\n意味: 四つの角がすべて直角の四角形。長方形。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "蔚蔚",
-        "sentenceContext": "蔚蔚たる森を散策する。"
+        "targetKanji": "矩形",
+        "sentenceContext": "矩形の窓から光が差し込む。"
       }
     },
     {
-      "kanji": "云為",
+      "kanji": "碩学",
       "choices": [
-        "うんい",
-        "うんじ",
-        "いんい",
-        "うんし"
+        "せきがく",
+        "こうがく",
+        "しゃくがく",
+        "ぜきがく"
       ],
-      "answer": "うんい",
-      "explain": "例文: 他者の云為をあげつらう。\n正解の読み: うんい\n意味: 言葉と行為。",
+      "answer": "せきがく",
+      "explain": "例文: 斯界の碩学が一堂に会した。\n正解の読み: せきがく\n意味: 学問が広く深い人。大学者。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "云為",
-        "sentenceContext": "他者の云為をあげつらう。"
+        "targetKanji": "碩学",
+        "sentenceContext": "斯界の碩学が一堂に会した。"
       }
     },
     {
-      "kanji": "甥姪",
+      "kanji": "碧空",
       "choices": [
-        "せいてつ",
-        "しょうてつ",
-        "おいめい",
-        "せいちつ"
+        "へきくう",
+        "はくくう",
+        "へきこう",
+        "ひゃくくう"
       ],
-      "answer": "せいてつ",
-      "explain": "例文: 親族の集いで甥姪に会う。\n正解の読み: せいてつ\n意味: 兄弟姉妹の息子と娘。",
+      "answer": "へきくう",
+      "explain": "例文: 碧空に一筋の飛行機雲が伸びる。\n正解の読み: へきくう\n意味: 青く晴れ渡った空。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "甥姪",
-        "sentenceContext": "親族の集いで甥姪に会う。"
+        "targetKanji": "碧空",
+        "sentenceContext": "碧空に一筋の飛行機雲が伸びる。"
       }
     },
     {
-      "kanji": "荻花",
+      "kanji": "磐石",
       "choices": [
-        "てきか",
-        "おぎばな",
-        "てっか",
-        "せきか"
+        "ばんじゃく",
+        "ばんせき",
+        "はんじゃく",
+        "ばんしゃく"
       ],
-      "answer": "てきか",
-      "explain": "例文: 楓葉荻花、秋瑟瑟たり。\n正解の読み: てきか\n意味: オギ。イネ科の多年草。",
+      "answer": "ばんじゃく",
+      "explain": "例文: 経営の基盤は磐石だ。\n正解の読み: ばんじゃく\n意味: 大きな岩。転じて、きわめて堅固で揺るがないこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "荻花",
-        "sentenceContext": "楓葉荻花、秋瑟瑟たり。"
+        "targetKanji": "磐石",
+        "sentenceContext": "経営の基盤は磐石だ。"
       }
     },
     {
-      "kanji": "禾穂",
+      "kanji": "稀有",
       "choices": [
-        "かすい",
-        "わほ",
-        "かほ",
-        "のぎほ"
+        "けう",
+        "きゆう",
+        "きう",
+        "けゆう"
       ],
-      "answer": "かすい",
-      "explain": "例文: 黄金色の禾穂が頭を垂れる。\n正解の読み: かすい\n意味: 稲の穂。",
+      "answer": "けう",
+      "explain": "例文: 彼は稀有な才能の持ち主だ。\n正解の読み: けう\n意味: めったにないこと。非常に珍しいこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "禾穂",
-        "sentenceContext": "黄金色の禾穂が頭を垂れる。"
+        "targetKanji": "稀有",
+        "sentenceContext": "彼は稀有な才能の持ち主だ。"
       }
     },
     {
-      "kanji": "赫灼",
+      "kanji": "稟議",
       "choices": [
-        "かくしゃく",
-        "かくやく",
-        "かっしゃく",
-        "こうしゃく"
+        "りんぎ",
+        "ひんぎ",
+        "りょうぎ",
+        "りんき"
       ],
-      "answer": "かくしゃく",
-      "explain": "例文: 太陽が赫灼と照りつける。\n正解の読み: かくしゃく\n意味: 光り輝いているさま。",
+      "answer": "りんぎ",
+      "explain": "例文: 新規事業の稟議書を回す。\n正解の読み: りんぎ\n意味: 決裁を求めるため、関係者に案を回して承認を得ること。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "稟議",
+        "sentenceContext": "新規事業の稟議書を回す。"
+      }
+    },
+    {
+      "kanji": "竣工",
+      "choices": [
+        "しゅんこう",
+        "せんこう",
+        "しゅんく",
+        "ほうこう"
+      ],
+      "answer": "しゅんこう",
+      "explain": "例文: 新しい市庁舎が竣工した。\n正解の読み: しゅんこう\n意味: 工事が完了すること。落成。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "竣工",
+        "sentenceContext": "新しい市庁舎が竣工した。"
+      }
+    },
+    {
+      "kanji": "絢爛",
+      "choices": [
+        "けんらん",
+        "じゅんらん",
+        "こうらん",
+        "けんかん"
+      ],
+      "answer": "けんらん",
+      "explain": "例文: 豪華絢爛な衣装に目を奪われた。\n正解の読み: けんらん\n意味: きらびやかで美しいさま。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "絢爛",
+        "sentenceContext": "豪華絢爛な衣装に目を奪われた。"
+      }
+    },
+    {
+      "kanji": "纏綿",
+      "choices": [
+        "てんめん",
+        "ていめん",
+        "でんめん",
+        "せんめん"
+      ],
+      "answer": "てんめん",
+      "explain": "例文: 情緒纏綿たる名文だ。\n正解の読み: てんめん\n意味: 心にまつわりついて離れないさま。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "纏綿",
+        "sentenceContext": "情緒纏綿たる名文だ。"
+      }
+    },
+    {
+      "kanji": "耽読",
+      "choices": [
+        "たんどく",
+        "ちんどく",
+        "しんどく",
+        "たんとく"
+      ],
+      "answer": "たんどく",
+      "explain": "例文: 夏休みは推理小説を耽読した。\n正解の読み: たんどく\n意味: 夢中になって読みふけること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "赫灼",
-        "sentenceContext": "太陽が赫灼と照りつける。"
+        "targetKanji": "耽読",
+        "sentenceContext": "夏休みは推理小説を耽読した。"
+      }
+    },
+    {
+      "kanji": "肇国",
+      "choices": [
+        "ちょうこく",
+        "けいこく",
+        "しょうこく",
+        "ちょうごく"
+      ],
+      "answer": "ちょうこく",
+      "explain": "例文: 肇国の精神を受け継ぐ。\n正解の読み: ちょうこく\n意味: 新しく国を建てること。建国。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "肇国",
+        "sentenceContext": "肇国の精神を受け継ぐ。"
+      }
+    },
+    {
+      "kanji": "後胤",
+      "choices": [
+        "こういん",
+        "ごいん",
+        "こうえい",
+        "ごえい"
+      ],
+      "answer": "こういん",
+      "explain": "例文: 名家の後胤と称する人物が現れた。\n正解の読み: こういん\n意味: 子孫。末裔。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "後胤",
+        "sentenceContext": "名家の後胤と称する人物が現れた。"
+      }
+    },
+    {
+      "kanji": "膏薬",
+      "choices": [
+        "こうやく",
+        "こうくすり",
+        "ごうやく",
+        "そうやく"
+      ],
+      "answer": "こうやく",
+      "explain": "例文: 肩に膏薬を貼って寝た。\n正解の読み: こうやく\n意味: あぶらで練った外用の薬。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "膏薬",
+        "sentenceContext": "肩に膏薬を貼って寝た。"
+      }
+    },
+    {
+      "kanji": "臥床",
+      "choices": [
+        "がしょう",
+        "ふしょう",
+        "がそう",
+        "かしょう"
+      ],
+      "answer": "がしょう",
+      "explain": "例文: 祖父は風邪で三日ほど臥床している。\n正解の読み: がしょう\n意味: 床について寝ていること。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "臥床",
+        "sentenceContext": "祖父は風邪で三日ほど臥床している。"
+      }
+    },
+    {
+      "kanji": "舵手",
+      "choices": [
+        "だしゅ",
+        "かじしゅ",
+        "たしゅ",
+        "だじゅ"
+      ],
+      "answer": "だしゅ",
+      "explain": "例文: ボートの舵手が号令をかける。\n正解の読み: だしゅ\n意味: 船のかじを取る人。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "舵手",
+        "sentenceContext": "ボートの舵手が号令をかける。"
       }
     },
     {
       "kanji": "茅屋",
       "choices": [
         "ぼうおく",
-        "かやや",
-        "ぼうや",
-        "かやおく"
+        "かやおく",
+        "ちゃおく",
+        "ぼうや"
       ],
       "answer": "ぼうおく",
-      "explain": "例文: 兄が茅屋にやってきた。\n正解の読み: ぼうおく\n意味: 自宅の謙称。かやぶきの家。",
+      "explain": "例文: 茅屋にお越しいただき恐縮です。\n正解の読み: ぼうおく\n意味: かやぶきの家。自分の家をへりくだっていう語。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
         "targetKanji": "茅屋",
-        "sentenceContext": "兄が茅屋にやってきた。"
+        "sentenceContext": "茅屋にお越しいただき恐縮です。"
       }
     },
     {
-      "kanji": "澱",
+      "kanji": "莫逆",
       "choices": [
-        "おり",
-        "よど",
-        "でん",
-        "にごり"
+        "ばくぎゃく",
+        "まくぎゃく",
+        "ばくさか",
+        "ばっきゃく"
       ],
-      "answer": "おり",
-      "explain": "例文: 心の中の澱を吐き出す。\n正解の読み: おり\n意味: 液体の底に溜まったかす。",
+      "answer": "ばくぎゃく",
+      "explain": "例文: 二人は幼い頃からの莫逆の友だ。\n正解の読み: ばくぎゃく\n意味: 互いに心が通じ合い、きわめて親密なこと。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 5,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "澱",
-        "sentenceContext": "心の中の澱を吐き出す。"
+        "targetKanji": "莫逆",
+        "sentenceContext": "二人は幼い頃からの莫逆の友だ。"
       }
     },
     {
-      "kanji": "谿",
+      "kanji": "萌芽",
       "choices": [
-        "はざま",
-        "たに",
-        "けい",
-        "かい"
+        "ほうが",
+        "もうが",
+        "めが",
+        "ぼうが"
       ],
-      "answer": "はざま",
-      "explain": "例文: 山の谿に人家がある。\n正解の読み: はざま\n意味: 谷あい。谷間。",
+      "answer": "ほうが",
+      "explain": "例文: 新しい文化の萌芽がうかがえる。\n正解の読み: ほうが\n意味: 芽生え。物事の始まり。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "谿",
-        "sentenceContext": "山の谿に人家がある。"
+        "targetKanji": "萌芽",
+        "sentenceContext": "新しい文化の萌芽がうかがえる。"
       }
     },
     {
-      "kanji": "鴫",
+      "kanji": "菩提",
       "choices": [
-        "しぎ",
-        "かも",
-        "さぎ",
-        "ちどり"
+        "ぼだい",
+        "ほだい",
+        "ぼてい",
+        "ぼたい"
       ],
-      "answer": "しぎ",
-      "explain": "例文: 鴫の一群が飛び立つ。\n正解の読み: しぎ\n意味: チドリ目シギ科の鳥。",
+      "answer": "ぼだい",
+      "explain": "例文: 亡き母の菩提を弔う。\n正解の読み: ぼだい\n意味: 死後の冥福。悟りの境地。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "鴫",
-        "sentenceContext": "鴫の一群が飛び立つ。"
-      }
-    },
-    {
-      "kanji": "鑓",
-      "choices": [
-        "やり",
-        "かね",
-        "きり",
-        "つるぎ"
-      ],
-      "answer": "やり",
-      "explain": "例文: 見事な鑓の遣い手だ。\n正解の読み: やり\n意味: 長い柄に剣を付けた武器。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "鑓",
-        "sentenceContext": "見事な鑓の遣い手だ。"
-      }
-    },
-    {
-      "kanji": "苛む",
-      "choices": [
-        "さいな",
-        "いじ",
-        "せめ",
-        "なや"
-      ],
-      "answer": "さいな",
-      "explain": "例文: 我と我が身を苛む。\n正解の読み: さいな\n意味: 苛む。苦しめる。いじめる。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "苛",
-        "sentenceContext": "我と我が身を苛む。"
-      }
-    },
-    {
-      "kanji": "柵",
-      "choices": [
-        "しがらみ",
-        "さく",
-        "ませ",
-        "くい"
-      ],
-      "answer": "しがらみ",
-      "explain": "例文: 浮き世の柵がつきまとう。\n正解の読み: しがらみ\n意味: まとわりつく邪魔なもの。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "柵",
-        "sentenceContext": "浮き世の柵がつきまとう。"
-      }
-    },
-    {
-      "kanji": "饗した",
-      "choices": [
-        "もてな",
-        "きょう",
-        "あえ",
-        "すすめ"
-      ],
-      "answer": "もてな",
-      "explain": "例文: 賓客を手厚く饗した。\n正解の読み: もてな\n意味: 饗す。客を接待する。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "饗",
-        "sentenceContext": "賓客を手厚く饗した。"
-      }
-    },
-    {
-      "kanji": "艮",
-      "choices": [
-        "うしとら",
-        "こん",
-        "ごん",
-        "うしお"
-      ],
-      "answer": "うしとら",
-      "explain": "例文: 艮の方角は鬼門と避ける。\n正解の読み: うしとら\n意味: 北東の方角。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "艮",
-        "sentenceContext": "艮の方角は鬼門と避ける。"
-      }
-    },
-    {
-      "kanji": "蔀",
-      "choices": [
-        "しとみ",
-        "しとり",
-        "ひさし",
-        "とばり"
-      ],
-      "answer": "しとみ",
-      "explain": "例文: 蔀を上げて月を眺める。\n正解の読み: しとみ\n意味: 格子付きの板戸。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "蔀",
-        "sentenceContext": "蔀を上げて月を眺める。"
-      }
-    },
-    {
-      "kanji": "鐙",
-      "choices": [
-        "あぶみ",
-        "とう",
-        "たづな",
-        "くら"
-      ],
-      "answer": "あぶみ",
-      "explain": "例文: 馬上で鐙に足を掛ける。\n正解の読み: あぶみ\n意味: 馬の乗り手が足を置く馬具。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "鐙",
-        "sentenceContext": "馬上で鐙に足を掛ける。"
-      }
-    },
-    {
-      "kanji": "誹る",
-      "choices": [
-        "そし",
-        "ひぼう",
-        "しか",
-        "ののし"
-      ],
-      "answer": "そし",
-      "explain": "例文: 陰でこっそり他人を誹る。\n正解の読み: そし\n意味: 誹る。けなす。非難する。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "誹",
-        "sentenceContext": "陰でこっそり他人を誹る。"
-      }
-    },
-    {
-      "kanji": "籾",
-      "choices": [
-        "もみ",
-        "ぬか",
-        "こめ",
-        "いね"
-      ],
-      "answer": "もみ",
-      "explain": "例文: 収穫した籾を貯える。\n正解の読み: もみ\n意味: 外皮がついたままの米。",
-      "kind": "sentenceReading",
-      "tags": [
-        "例文読み"
-      ],
-      "difficulty": 4,
-      "payload": {
-        "type": "sentenceReading",
-        "targetKanji": "籾",
-        "sentenceContext": "収穫した籾を貯える。"
+        "targetKanji": "菩提",
+        "sentenceContext": "亡き母の菩提を弔う。"
       }
     }
   ]

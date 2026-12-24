@@ -1,0 +1,401 @@
+{
+  "stage": 803,
+  "questions": [
+    {
+      "kanji": "縁",
+      "choices": [
+        "ゆかり",
+        "ゆえん",
+        "えんし",
+        "ゆかし"
+      ],
+      "answer": "ゆかり",
+      "explain": "例文: 作家縁の地を訪ね歩く。\n正解の読み: ゆかり\n意味: つながりのあること。関係。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "縁",
+        "sentenceContext": "作家縁の地を訪ね歩く。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "煩い",
+      "choices": [
+        "うるさい",
+        "うれさい",
+        "はんい",
+        "ぼんい"
+      ],
+      "answer": "うるさい",
+      "explain": "例文: 外の工事の音が煩い。\n正解の読み: うるさい\n意味: やかましい。わずらわしい。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "煩い",
+        "sentenceContext": "外の工事の音が煩い。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "灯す",
+      "choices": [
+        "ともす",
+        "ひす",
+        "とうす",
+        "あかす"
+      ],
+      "answer": "ともす",
+      "explain": "例文: 仏壇に明かりを灯す。\n正解の読み: ともす\n意味: 火をつける。明かりをつける。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "灯す",
+        "sentenceContext": "仏壇に明かりを灯す。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "点てる",
+      "choices": [
+        "たてる",
+        "てんてる",
+        "いれてる",
+        "ともてる"
+      ],
+      "answer": "たてる",
+      "explain": "例文: 客のために茶を点てる。\n正解の読み: たてる\n意味: 抹茶をかき回して泡立てる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "点てる",
+        "sentenceContext": "客のために茶を点てる。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "雪ぐ",
+      "choices": [
+        "すすぐ",
+        "ゆきぐ",
+        "せつぐ",
+        "ぬぐぐ"
+      ],
+      "answer": "すすぐ",
+      "explain": "例文: 汚名を雪ぐ。\n正解の読み: すすぐ\n意味: 恥などを取り除く。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "雪ぐ",
+        "sentenceContext": "汚名を雪ぐ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "苛む",
+      "choices": [
+        "さいなむ",
+        "いじむ",
+        "からむ",
+        "かむ"
+      ],
+      "answer": "さいなむ",
+      "explain": "例文: 罪の意識が彼を苛む。\n正解の読み: さいなむ\n意味: 苦しめる。責めさいなむ。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "苛む",
+        "sentenceContext": "罪の意識が彼を苛む。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "諾う",
+      "choices": [
+        "うべなう",
+        "だくなう",
+        "うけなう",
+        "ことなう"
+      ],
+      "answer": "うべなう",
+      "explain": "例文: 提案を諾う。\n正解の読み: うべなう\n意味: 承知する。同意する。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "諾う",
+        "sentenceContext": "提案を諾う。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "肖る",
+      "choices": [
+        "あやかる",
+        "しょうる",
+        "にかる",
+        "ならかる"
+      ],
+      "answer": "あやかる",
+      "explain": "例文: 名人の強運に肖る。\n正解の読み: あやかる\n意味: 影響を受けて、それと同じようになる。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "肖る",
+        "sentenceContext": "名人の強運に肖る。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "寛ぐ",
+      "choices": [
+        "くつろぐ",
+        "かんぐ",
+        "ゆるぐ",
+        "ひろぐ"
+      ],
+      "answer": "くつろぐ",
+      "explain": "例文: 休日は自宅で寛ぐ。\n正解の読み: くつろぐ\n意味: ゆったりと心身を休める。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "寛ぐ",
+        "sentenceContext": "休日は自宅で寛ぐ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "仰る",
+      "choices": [
+        "おっしゃる",
+        "あおぐる",
+        "おおせる",
+        "ぎょうる"
+      ],
+      "answer": "おっしゃる",
+      "explain": "例文: 先生が仰ることはもっともだ。\n正解の読み: おっしゃる\n意味: 「言う」の尊敬語。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "仰る",
+        "sentenceContext": "先生が仰ることはもっともだ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "序で",
+      "choices": [
+        "ついで",
+        "じょで",
+        "ちょで",
+        "はじめで"
+      ],
+      "answer": "ついで",
+      "explain": "例文: 買い物の序でに郵便局へ寄る。\n正解の読み: ついで\n意味: あることをする機会に別のこともすること。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "序で",
+        "sentenceContext": "買い物の序でに郵便局へ寄る。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "剰え",
+      "choices": [
+        "あまつさえ",
+        "あまりさえ",
+        "じょうえ",
+        "まさえ"
+      ],
+      "answer": "あまつさえ",
+      "explain": "例文: 道に迷い、剰え雨まで降ってきた。\n正解の読み: あまつさえ\n意味: そればかりか。その上。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "剰え",
+        "sentenceContext": "道に迷い、剰え雨まで降ってきた。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "却って",
+      "choices": [
+        "かえって",
+        "きゃくって",
+        "しりぞって",
+        "もどって"
+      ],
+      "answer": "かえって",
+      "explain": "例文: 急いだのが却って裏目に出た。\n正解の読み: かえって\n意味: 反対に。逆に。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "却って",
+        "sentenceContext": "急いだのが却って裏目に出た。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "敢えて",
+      "choices": [
+        "あえて",
+        "かんえて",
+        "おしえて",
+        "しいて"
+      ],
+      "answer": "あえて",
+      "explain": "例文: 反対を承知で敢えて提案する。\n正解の読み: あえて\n意味: 困難や抵抗を押し切ってするさま。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "敢えて",
+        "sentenceContext": "反対を承知で敢えて提案する。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "粗",
+      "choices": [
+        "ほぼ",
+        "そば",
+        "そ",
+        "あらかた"
+      ],
+      "answer": "ほぼ",
+      "explain": "例文: 工事は粗完成した。\n正解の読み: ほぼ\n意味: 大体。おおよそ。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "粗",
+        "sentenceContext": "工事は粗完成した。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "就中",
+      "choices": [
+        "なかんずく",
+        "ことにじゅう",
+        "しゅうちゅう",
+        "つくなか"
+      ],
+      "answer": "なかんずく",
+      "explain": "例文: 日本の小説、就中、明治の作品を好む。\n正解の読み: なかんずく\n意味: とりわけ。中でも。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "就中",
+        "sentenceContext": "日本の小説、就中、明治の作品を好む。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "直向き",
+      "choices": [
+        "ひたむき",
+        "すなおむき",
+        "ちょくむき",
+        "まむき"
+      ],
+      "answer": "ひたむき",
+      "explain": "例文: 直向きな努力が実を結ぶ。\n正解の読み: ひたむき\n意味: 一つのことに熱中するさま。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "直向き",
+        "sentenceContext": "直向きな努力が実を結ぶ。",
+        "readingType": "hyogai"
+      }
+    },
+    {
+      "kanji": "一入",
+      "choices": [
+        "ひとしお",
+        "いちにゅう",
+        "ひといり",
+        "ひとしき"
+      ],
+      "answer": "ひとしお",
+      "explain": "例文: 久しぶりの再会に喜びも一入だ。\n正解の読み: ひとしお\n意味: いっそう。ひときわ。",
+      "kind": "hyogaiReading",
+      "tags": [
+        "表外の読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "hyogaiReading",
+        "targetKanji": "一入",
+        "sentenceContext": "久しぶりの再会に喜びも一入だ。",
+        "readingType": "hyogai"
+      }
+    }
+  ]
+}

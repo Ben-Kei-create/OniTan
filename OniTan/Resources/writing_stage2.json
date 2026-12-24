@@ -1,0 +1,365 @@
+{
+  "stage": 402,
+  "questions": [
+    {
+      "kanji": "牽制",
+      "prompt": "けんせい",
+      "choices": [
+        "牽制",
+        "牽製",
+        "堅制",
+        "牽勢"
+      ],
+      "answer": "牽制",
+      "explain": "意味: 相手の注意を引きつけて、自由に行動させないこと。\n正解: 牽制（けんせい）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "けんせい",
+        "kanaPrompt": "けんせい",
+        "targetKanji": "牽制",
+        "meaning": "相手の注意を引きつけて、自由に行動させないこと。"
+      }
+    },
+    {
+      "kanji": "蘇生",
+      "prompt": "そせい",
+      "choices": [
+        "蘇生",
+        "蘇性",
+        "蔬生",
+        "酥生"
+      ],
+      "answer": "蘇生",
+      "explain": "意味: 生き返ること。息を吹き返すこと。\n正解: 蘇生（そせい）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "そせい",
+        "kanaPrompt": "そせい",
+        "targetKanji": "蘇生",
+        "meaning": "生き返ること。息を吹き返すこと。"
+      }
+    },
+    {
+      "kanji": "茅屋",
+      "prompt": "ぼうおく",
+      "choices": [
+        "茅屋",
+        "芽屋",
+        "茅奥",
+        "矛屋"
+      ],
+      "answer": "茅屋",
+      "explain": "意味: かやぶきの家。自分の家をへりくだっていう語。\n正解: 茅屋（ぼうおく）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "ぼうおく",
+        "kanaPrompt": "ぼうおく",
+        "targetKanji": "茅屋",
+        "meaning": "かやぶきの家。自分の家をへりくだっていう語。"
+      }
+    },
+    {
+      "kanji": "耽溺",
+      "prompt": "たんでき",
+      "choices": [
+        "耽溺",
+        "眈溺",
+        "耽弱",
+        "肱溺"
+      ],
+      "answer": "耽溺",
+      "explain": "意味: よくないことに夢中になって、ほかを顧みないこと。\n正解: 耽溺（たんでき）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "たんでき",
+        "kanaPrompt": "たんでき",
+        "targetKanji": "耽溺",
+        "meaning": "よくないことに夢中になって、ほかを顧みないこと。"
+      }
+    },
+    {
+      "kanji": "知悉",
+      "prompt": "ちしつ",
+      "choices": [
+        "知悉",
+        "知漆",
+        "知膝",
+        "地悉"
+      ],
+      "answer": "知悉",
+      "explain": "意味: 細かい点まで知り尽くしていること。\n正解: 知悉（ちしつ）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 5,
+      "payload": {
+        "type": "writing",
+        "kana": "ちしつ",
+        "kanaPrompt": "ちしつ",
+        "targetKanji": "知悉",
+        "meaning": "細かい点まで知り尽くしていること。"
+      }
+    },
+    {
+      "kanji": "惹起",
+      "prompt": "じゃっき",
+      "choices": [
+        "惹起",
+        "若起",
+        "惹喜",
+        "諾起"
+      ],
+      "answer": "惹起",
+      "explain": "意味: 事件や問題などを引き起こすこと。\n正解: 惹起（じゃっき）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "じゃっき",
+        "kanaPrompt": "じゃっき",
+        "targetKanji": "惹起",
+        "meaning": "事件や問題などを引き起こすこと。"
+      }
+    },
+    {
+      "kanji": "啓蒙",
+      "prompt": "けいもう",
+      "choices": [
+        "啓蒙",
+        "啓朦",
+        "啓濛",
+        "啓夢"
+      ],
+      "answer": "啓蒙",
+      "explain": "意味: 知識の乏しい人を教え導くこと。\n正解: 啓蒙（けいもう）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "けいもう",
+        "kanaPrompt": "けいもう",
+        "targetKanji": "啓蒙",
+        "meaning": "知識の乏しい人を教え導くこと。"
+      }
+    },
+    {
+      "kanji": "蒙昧",
+      "prompt": "もうまい",
+      "choices": [
+        "蒙昧",
+        "朦昧",
+        "蒙味",
+        "蒙妹"
+      ],
+      "answer": "蒙昧",
+      "explain": "意味: 知識が乏しく、道理に暗いこと。\n正解: 蒙昧（もうまい）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "もうまい",
+        "kanaPrompt": "もうまい",
+        "targetKanji": "蒙昧",
+        "meaning": "知識が乏しく、道理に暗いこと。"
+      }
+    },
+    {
+      "kanji": "精緻",
+      "prompt": "せいち",
+      "choices": [
+        "精緻",
+        "精致",
+        "生緻",
+        "精繊"
+      ],
+      "answer": "精緻",
+      "explain": "意味: きわめて細かく、精巧なこと。\n正解: 精緻（せいち）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "せいち",
+        "kanaPrompt": "せいち",
+        "targetKanji": "精緻",
+        "meaning": "きわめて細かく、精巧なこと。"
+      }
+    },
+    {
+      "kanji": "稟議",
+      "prompt": "りんぎ",
+      "choices": [
+        "稟議",
+        "凜議",
+        "稟儀",
+        "稟義"
+      ],
+      "answer": "稟議",
+      "explain": "意味: 案を関係者に回して承認を得ること。\n正解: 稟議（りんぎ）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "りんぎ",
+        "kanaPrompt": "りんぎ",
+        "targetKanji": "稟議",
+        "meaning": "案を関係者に回して承認を得ること。"
+      }
+    },
+    {
+      "kanji": "杜撰",
+      "prompt": "ずさん",
+      "choices": [
+        "杜撰",
+        "杜選",
+        "社撰",
+        "杜纂"
+      ],
+      "answer": "杜撰",
+      "explain": "意味: 物事のやり方がいい加減で、手落ちが多いこと。\n正解: 杜撰（ずさん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ずさん",
+        "kanaPrompt": "ずさん",
+        "targetKanji": "杜撰",
+        "meaning": "物事のやり方がいい加減で、手落ちが多いこと。"
+      }
+    },
+    {
+      "kanji": "豹変",
+      "prompt": "ひょうへん",
+      "choices": [
+        "豹変",
+        "豺変",
+        "豹返",
+        "約変"
+      ],
+      "answer": "豹変",
+      "explain": "意味: 態度や考えががらりと変わること。\n正解: 豹変（ひょうへん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "ひょうへん",
+        "kanaPrompt": "ひょうへん",
+        "targetKanji": "豹変",
+        "meaning": "態度や考えががらりと変わること。"
+      }
+    },
+    {
+      "kanji": "哨戒",
+      "prompt": "しょうかい",
+      "choices": [
+        "哨戒",
+        "哨械",
+        "硝戒",
+        "消戒"
+      ],
+      "answer": "哨戒",
+      "explain": "意味: 敵の襲撃に備えて見張りをすること。\n正解: 哨戒（しょうかい）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "しょうかい",
+        "kanaPrompt": "しょうかい",
+        "targetKanji": "哨戒",
+        "meaning": "敵の襲撃に備えて見張りをすること。"
+      }
+    },
+    {
+      "kanji": "饗宴",
+      "prompt": "きょうえん",
+      "choices": [
+        "饗宴",
+        "響宴",
+        "饗演",
+        "郷宴"
+      ],
+      "answer": "饗宴",
+      "explain": "意味: 客をもてなすための盛大な宴会。\n正解: 饗宴（きょうえん）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "writing",
+        "kana": "きょうえん",
+        "kanaPrompt": "きょうえん",
+        "targetKanji": "饗宴",
+        "meaning": "客をもてなすための盛大な宴会。"
+      }
+    },
+    {
+      "kanji": "顚末",
+      "prompt": "てんまつ",
+      "choices": [
+        "顚末",
+        "転末",
+        "顚未",
+        "典末"
+      ],
+      "answer": "顚末",
+      "explain": "意味: 事の初めから終わりまでの事情。\n正解: 顚末（てんまつ）",
+      "kind": "writing",
+      "tags": [
+        "書き取り"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "writing",
+        "kana": "てんまつ",
+        "kanaPrompt": "てんまつ",
+        "targetKanji": "顚末",
+        "meaning": "事の初めから終わりまでの事情。"
+      }
+    }
+  ]
+}

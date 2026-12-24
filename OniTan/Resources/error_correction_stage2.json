@@ -1,0 +1,350 @@
+{
+  "stage": 502,
+  "questions": [
+    {
+      "kanji": "新しい理論は、学界の常識を覆す格期的なものだった。",
+      "choices": [
+        "格→画",
+        "格→確",
+        "格→隔",
+        "格→較"
+      ],
+      "answer": "格→画",
+      "explain": "「格」は誤り。正しくは「画」。\n画期的（かっきてき）：新しい時代を開くほど目覚ましいさま。\n正しい文: 新しい理論は、学界の常識を覆す画期的なものだった。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "新しい理論は、学界の常識を覆す格期的なものだった。",
+        "correctedSentence": "新しい理論は、学界の常識を覆す画期的なものだった。",
+        "wrongKanji": "格",
+        "correctKanji": "画"
+      }
+    },
+    {
+      "kanji": "市長は財政再建のため、事業の取捨選卓を進めた。",
+      "choices": [
+        "卓→択",
+        "卓→沢",
+        "卓→宅",
+        "卓→託"
+      ],
+      "answer": "卓→択",
+      "explain": "「卓」は誤り。正しくは「択」。\n取捨選択（しゅしゃせんたく）：よいものを選び取り、悪いものを捨てること。\n正しい文: 市長は財政再建のため、事業の取捨選択を進めた。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "市長は財政再建のため、事業の取捨選卓を進めた。",
+        "correctedSentence": "市長は財政再建のため、事業の取捨選択を進めた。",
+        "wrongKanji": "卓",
+        "correctKanji": "択"
+      }
+    },
+    {
+      "kanji": "長引く不況で、多くの中小企業が経営不審に陥った。",
+      "choices": [
+        "審→振",
+        "審→信",
+        "審→深",
+        "審→浸"
+      ],
+      "answer": "審→振",
+      "explain": "「審」は誤り。正しくは「振」。\n不振（ふしん）：勢いや成績が振るわないこと。\n正しい文: 長引く不況で、多くの中小企業が経営不振に陥った。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "長引く不況で、多くの中小企業が経営不審に陥った。",
+        "correctedSentence": "長引く不況で、多くの中小企業が経営不振に陥った。",
+        "wrongKanji": "審",
+        "correctKanji": "振"
+      }
+    },
+    {
+      "kanji": "地域の伝統行事を守るため、有志による保存会が発促した。",
+      "choices": [
+        "促→足",
+        "促→速",
+        "促→即",
+        "促→側"
+      ],
+      "answer": "促→足",
+      "explain": "「促」は誤り。正しくは「足」。\n発足（ほっそく）：組織などが新しく活動を始めること。\n正しい文: 地域の伝統行事を守るため、有志による保存会が発足した。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "地域の伝統行事を守るため、有志による保存会が発促した。",
+        "correctedSentence": "地域の伝統行事を守るため、有志による保存会が発足した。",
+        "wrongKanji": "促",
+        "correctKanji": "足"
+      }
+    },
+    {
+      "kanji": "長年の功積が認められ、勲章を授与された。",
+      "choices": [
+        "積→績",
+        "積→跡",
+        "積→責",
+        "積→籍"
+      ],
+      "answer": "積→績",
+      "explain": "「積」は誤り。正しくは「績」。\n功績（こうせき）：すぐれた働きや手柄。\n正しい文: 長年の功績が認められ、勲章を授与された。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "長年の功積が認められ、勲章を授与された。",
+        "correctedSentence": "長年の功績が認められ、勲章を授与された。",
+        "wrongKanji": "積",
+        "correctKanji": "績"
+      }
+    },
+    {
+      "kanji": "経営陣は抜本的な改革に着手し、不採算部門の整里を断行した。",
+      "choices": [
+        "里→理",
+        "里→離",
+        "里→裏",
+        "里→利"
+      ],
+      "answer": "里→理",
+      "explain": "「里」は誤り。正しくは「理」。\n整理（せいり）：乱れたものを片付けて整えること。\n正しい文: 経営陣は抜本的な改革に着手し、不採算部門の整理を断行した。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "経営陣は抜本的な改革に着手し、不採算部門の整里を断行した。",
+        "correctedSentence": "経営陣は抜本的な改革に着手し、不採算部門の整理を断行した。",
+        "wrongKanji": "里",
+        "correctKanji": "理"
+      }
+    },
+    {
+      "kanji": "古都の街並みは、往時の面陰を今に伝えている。",
+      "choices": [
+        "陰→影",
+        "陰→映",
+        "陰→英",
+        "陰→栄"
+      ],
+      "answer": "陰→影",
+      "explain": "「陰」は誤り。正しくは「影」。\n面影（おもかげ）：記憶に残る姿や様子。昔をしのばせる様子。\n正しい文: 古都の街並みは、往時の面影を今に伝えている。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "古都の街並みは、往時の面陰を今に伝えている。",
+        "correctedSentence": "古都の街並みは、往時の面影を今に伝えている。",
+        "wrongKanji": "陰",
+        "correctKanji": "影"
+      }
+    },
+    {
+      "kanji": "この地方では、古来より独自の風族が受け継がれてきた。",
+      "choices": [
+        "族→俗",
+        "族→続",
+        "族→属",
+        "族→賊"
+      ],
+      "answer": "族→俗",
+      "explain": "「族」は誤り。正しくは「俗」。\n風俗（ふうぞく）：その時代や地域に特有の生活上のならわし。\n正しい文: この地方では、古来より独自の風俗が受け継がれてきた。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "この地方では、古来より独自の風族が受け継がれてきた。",
+        "correctedSentence": "この地方では、古来より独自の風俗が受け継がれてきた。",
+        "wrongKanji": "族",
+        "correctKanji": "俗"
+      }
+    },
+    {
+      "kanji": "彼の提案は斬新だが、実現の可能性は極めて稀博だ。",
+      "choices": [
+        "博→薄",
+        "博→泊",
+        "博→迫",
+        "博→舶"
+      ],
+      "answer": "博→薄",
+      "explain": "「博」は誤り。正しくは「薄」。\n稀薄（きはく）：密度や程度が薄いこと。希薄。\n正しい文: 彼の提案は斬新だが、実現の可能性は極めて稀薄だ。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "彼の提案は斬新だが、実現の可能性は極めて稀博だ。",
+        "correctedSentence": "彼の提案は斬新だが、実現の可能性は極めて稀薄だ。",
+        "wrongKanji": "博",
+        "correctKanji": "薄"
+      }
+    },
+    {
+      "kanji": "優勝候補同士の対戦は、手に汗握る接線となった。",
+      "choices": [
+        "線→戦",
+        "線→選",
+        "線→浅",
+        "線→践"
+      ],
+      "answer": "線→戦",
+      "explain": "「線」は誤り。正しくは「戦」。\n接戦（せっせん）：力が互角で勝敗のなかなかつかない戦い。\n正しい文: 優勝候補同士の対戦は、手に汗握る接戦となった。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "優勝候補同士の対戦は、手に汗握る接線となった。",
+        "correctedSentence": "優勝候補同士の対戦は、手に汗握る接戦となった。",
+        "wrongKanji": "線",
+        "correctKanji": "戦"
+      }
+    },
+    {
+      "kanji": "被災地の復旧には、莫大な費用と年月を擁する見込みだ。",
+      "choices": [
+        "擁→要",
+        "擁→容",
+        "擁→用",
+        "擁→揚"
+      ],
+      "answer": "擁→要",
+      "explain": "「擁」は誤り。正しくは「要」。\n要する（ようする）：必要とする。\n正しい文: 被災地の復旧には、莫大な費用と年月を要する見込みだ。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "被災地の復旧には、莫大な費用と年月を擁する見込みだ。",
+        "correctedSentence": "被災地の復旧には、莫大な費用と年月を要する見込みだ。",
+        "wrongKanji": "擁",
+        "correctKanji": "要"
+      }
+    },
+    {
+      "kanji": "大胆な改革案は、保守派の強い反発にあって頓座した。",
+      "choices": [
+        "座→挫",
+        "座→載",
+        "座→斎",
+        "座→佐"
+      ],
+      "answer": "座→挫",
+      "explain": "「座」は誤り。正しくは「挫」。\n頓挫（とんざ）：勢いが急に弱まり、行き詰まること。\n正しい文: 大胆な改革案は、保守派の強い反発にあって頓挫した。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "大胆な改革案は、保守派の強い反発にあって頓座した。",
+        "correctedSentence": "大胆な改革案は、保守派の強い反発にあって頓挫した。",
+        "wrongKanji": "座",
+        "correctKanji": "挫"
+      }
+    },
+    {
+      "kanji": "長年の懸案が解決し、関係者一同は安度の胸をなで下ろした。",
+      "choices": [
+        "度→堵",
+        "度→図",
+        "度→渡",
+        "度→都"
+      ],
+      "answer": "度→堵",
+      "explain": "「度」は誤り。正しくは「堵」。\n安堵（あんど）：心配事がなくなって安心すること。\n正しい文: 長年の懸案が解決し、関係者一同は安堵の胸をなで下ろした。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "長年の懸案が解決し、関係者一同は安度の胸をなで下ろした。",
+        "correctedSentence": "長年の懸案が解決し、関係者一同は安堵の胸をなで下ろした。",
+        "wrongKanji": "度",
+        "correctKanji": "堵"
+      }
+    },
+    {
+      "kanji": "首脳会談は、両国の友好をさらに深める契起となった。",
+      "choices": [
+        "起→機",
+        "起→期",
+        "起→記",
+        "起→器"
+      ],
+      "answer": "起→機",
+      "explain": "「起」は誤り。正しくは「機」。\n契機（けいき）：物事が起こったり変化したりするきっかけ。\n正しい文: 首脳会談は、両国の友好をさらに深める契機となった。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "首脳会談は、両国の友好をさらに深める契起となった。",
+        "correctedSentence": "首脳会談は、両国の友好をさらに深める契機となった。",
+        "wrongKanji": "起",
+        "correctKanji": "機"
+      }
+    },
+    {
+      "kanji": "その作家の文体は、簡潔でありながら豊かな余因を残す。",
+      "choices": [
+        "因→韻",
+        "因→員",
+        "因→院",
+        "因→陰"
+      ],
+      "answer": "因→韻",
+      "explain": "「因」は誤り。正しくは「韻」。\n余韻（よいん）：事が終わったあとも残る趣や味わい。\n正しい文: その作家の文体は、簡潔でありながら豊かな余韻を残す。",
+      "kind": "errorCorrection",
+      "tags": [
+        "誤字訂正"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "errorCorrection",
+        "originalSentence": "その作家の文体は、簡潔でありながら豊かな余因を残す。",
+        "correctedSentence": "その作家の文体は、簡潔でありながら豊かな余韻を残す。",
+        "wrongKanji": "因",
+        "correctKanji": "韻"
+      }
+    }
+  ]
+}

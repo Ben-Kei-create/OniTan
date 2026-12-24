@@ -2,318 +2,423 @@
   "stage": 10,
   "questions": [
     {
-      "kanji": "剣戟",
+      "kanji": "逞しい",
       "choices": [
-        "けんげき",
-        "けんき",
-        "けんぎゃく",
-        "じんげき"
+        "たくましい",
+        "ていしい",
+        "いさましい",
+        "たけましい"
       ],
-      "answer": "けんげき",
-      "explain": "例文: 勇者は剣戟を振るい戦った。\n正解の読み: けんげき\n意味: つるぎとほこ。",
+      "answer": "たくましい",
+      "explain": "例文: 逞しい腕で荷物を運ぶ。\n正解の読み: たくましい\n意味: 体が頑丈で力強い。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "剣戟",
-        "sentenceContext": "勇者は剣戟を振るい戦った。"
+        "targetKanji": "逞しい",
+        "sentenceContext": "逞しい腕で荷物を運ぶ。"
       }
     },
     {
-      "kanji": "叩扉",
+      "kanji": "轟く",
       "choices": [
-        "こうひ",
-        "こうひつ",
-        "とうひ",
-        "こうとびら"
+        "とどろく",
+        "ごうく",
+        "ひびく",
+        "うなく"
       ],
-      "answer": "こうひ",
-      "explain": "例文: 知人の家を叩扉する。\n正解の読み: こうひ\n意味: 人を訪ねること。",
+      "answer": "とどろく",
+      "explain": "例文: 雷鳴が山々に轟く。\n正解の読み: とどろく\n意味: 大きな音が鳴り響く。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "叩扉",
-        "sentenceContext": "知人の家を叩扉する。"
+        "targetKanji": "轟く",
+        "sentenceContext": "雷鳴が山々に轟く。"
       }
     },
     {
-      "kanji": "苧麻",
+      "kanji": "撫でる",
       "choices": [
-        "ちょま",
-        "ちょあさ",
-        "おま",
-        "じょま"
+        "なでる",
+        "ぶでる",
+        "かでる",
+        "ふでる"
       ],
-      "answer": "ちょま",
-      "explain": "例文: 苧麻の皮から繊維を採る。\n正解の読み: ちょま\n意味: カラムシ。麻の一種。",
+      "answer": "なでる",
+      "explain": "例文: 子猫の頭を撫でる。\n正解の読み: なでる\n意味: 手のひらで優しくさする。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "苧麻",
-        "sentenceContext": "苧麻の皮から繊維を採る。"
+        "targetKanji": "撫でる",
+        "sentenceContext": "子猫の頭を撫でる。"
       }
     },
     {
-      "kanji": "巽位",
+      "kanji": "捲る",
       "choices": [
-        "そんい",
-        "せんい",
-        "こんい",
-        "じゅんい"
+        "めくる",
+        "ひねる",
+        "けんる",
+        "はぐる"
       ],
-      "answer": "そんい",
-      "explain": "例文: 江戸城の巽位に位置する。\n正解の読み: そんい\n意味: 東南の方角。",
+      "answer": "めくる",
+      "explain": "例文: 本のページを捲る。\n正解の読み: めくる\n意味: 紙などをはがすようにして裏返す。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "巽位",
-        "sentenceContext": "江戸城の巽位に位置する。"
+        "targetKanji": "捲る",
+        "sentenceContext": "本のページを捲る。"
       }
     },
     {
-      "kanji": "禾黍",
+      "kanji": "馳せる",
       "choices": [
-        "かしょ",
-        "わしょ",
-        "かしゅ",
-        "きしょ"
+        "はせる",
+        "ちせる",
+        "かせる",
+        "のせる"
       ],
-      "answer": "かしょ",
-      "explain": "例文: 秋風禾黍を動かす。\n正解の読み: かしょ\n意味: 稲ときび。",
+      "answer": "はせる",
+      "explain": "例文: 遠い故郷に思いを馳せる。\n正解の読み: はせる\n意味: 遠くまで届かせる。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "禾黍",
-        "sentenceContext": "秋風禾黍を動かす。"
+        "targetKanji": "馳せる",
+        "sentenceContext": "遠い故郷に思いを馳せる。"
       }
     },
     {
-      "kanji": "瓢",
+      "kanji": "遁れる",
       "choices": [
-        "ふくべ",
-        "ひょうたん",
-        "ふくべい",
-        "ひさべ"
+        "のがれる",
+        "とんれる",
+        "かくれる",
+        "まぬれる"
       ],
-      "answer": "ふくべ",
-      "explain": "例文: 瓢に水を入れて携える。\n正解の読み: ふくべ\n意味: ヒョウタンで作った酒器。",
+      "answer": "のがれる",
+      "explain": "例文: 責任を遁れることはできない。\n正解の読み: のがれる\n意味: 逃げて避ける。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "瓢",
-        "sentenceContext": "瓢に水を入れて携える。"
+        "targetKanji": "遁れる",
+        "sentenceContext": "責任を遁れることはできない。"
       }
     },
     {
-      "kanji": "瑞穂",
+      "kanji": "掬う",
       "choices": [
-        "みずほ",
-        "ずいすい",
-        "みずお",
-        "みずえ"
+        "すくう",
+        "きくう",
+        "むすう",
+        "くむう"
       ],
-      "answer": "みずほ",
-      "explain": "例文: 瑞穂の国の異名を取る。\n正解の読み: みずほ\n意味: みずみずしい稲の穂。",
+      "answer": "すくう",
+      "explain": "例文: 両手で清水を掬う。\n正解の読み: すくう\n意味: 手のひらなどで液体や粉をくみとる。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "瑞穂",
-        "sentenceContext": "瑞穂の国の異名を取る。"
+        "targetKanji": "掬う",
+        "sentenceContext": "両手で清水を掬う。"
       }
     },
     {
-      "kanji": "舷",
+      "kanji": "歎く",
       "choices": [
-        "ふなべり",
-        "げんがわ",
-        "ふなぞこ",
-        "ふなべら"
+        "なげく",
+        "たんく",
+        "かなしく",
+        "いたく"
       ],
-      "answer": "ふなべり",
-      "explain": "例文: 舷から水面に身を乗り出す。\n正解の読み: ふなべり\n意味: 船のへり。船べり。",
+      "answer": "なげく",
+      "explain": "例文: 友の不幸を歎く。\n正解の読み: なげく\n意味: 悲しみ憤る。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "舷",
-        "sentenceContext": "舷から水面に身を乗り出す。"
+        "targetKanji": "歎く",
+        "sentenceContext": "友の不幸を歎く。"
       }
     },
     {
-      "kanji": "櫛る",
+      "kanji": "欣ぶ",
       "choices": [
-        "くしけずる",
-        "くしげずる",
-        "くしくる",
-        "くしずる"
+        "よろこぶ",
+        "きんぶ",
+        "たのしぶ",
+        "ことぶ"
       ],
-      "answer": "くしけずる",
-      "explain": "例文: 洗い髪を櫛る。\n正解の読み: くしけずる\n意味: 櫛で髪をとかし整えること。",
+      "answer": "よろこぶ",
+      "explain": "例文: 再会を心から欣ぶ。\n正解の読み: よろこぶ\n意味: うれしく思う。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "櫛",
-        "sentenceContext": "洗い髪を櫛る。"
+        "targetKanji": "欣ぶ",
+        "sentenceContext": "再会を心から欣ぶ。"
       }
     },
     {
-      "kanji": "煊てる",
+      "kanji": "曙",
       "choices": [
-        "おだてる",
-        "あぶてる",
-        "けんてる",
-        "おだやてる"
+        "あけぼの",
+        "あかつき",
+        "しののめ",
+        "あさぼらけ"
       ],
-      "answer": "おだてる",
-      "explain": "例文: 煊てられていい気になる。\n正解の読み: おだてる\n意味: ほめて喜ばせること。",
+      "answer": "あけぼの",
+      "explain": "例文: 曙の空が淡く染まる。\n正解の読み: あけぼの\n意味: 夜がほのぼのと明けはじめる頃。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "煊",
-        "sentenceContext": "煊てられていい気になる。"
+        "targetKanji": "曙",
+        "sentenceContext": "曙の空が淡く染まる。"
       }
     },
     {
-      "kanji": "疋",
+      "kanji": "魁",
       "choices": [
-        "ひき",
-        "しょ",
-        "ひつ",
-        "せい"
+        "さきがけ",
+        "いしずえ",
+        "はじめ",
+        "いさお"
       ],
-      "answer": "ひき",
-      "explain": "例文: 朝廷より白絹三疋を賜る。\n正解の読み: ひき\n意味: 布地の長さを表す単位。",
+      "answer": "さきがけ",
+      "explain": "例文: 彼は改革運動の魁となった。\n正解の読み: さきがけ\n意味: 他に先んじて物事を行うこと。また、その人。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "疋",
-        "sentenceContext": "朝廷より白絹三疋を賜る。"
+        "targetKanji": "魁",
+        "sentenceContext": "彼は改革運動の魁となった。"
       }
     },
     {
-      "kanji": "笥子",
+      "kanji": "誼",
       "choices": [
-        "けこ",
-        "しこ",
-        "きこ",
-        "げこ"
+        "よしみ",
+        "ぎり",
+        "ちなみ",
+        "えにし"
       ],
-      "answer": "けこ",
-      "explain": "例文: 手ずから笥子に飯を盛る。\n正解の読み: けこ\n意味: 飯などを盛る器。",
+      "answer": "よしみ",
+      "explain": "例文: 同郷の誼で力を貸す。\n正解の読み: よしみ\n意味: 親しい間柄。縁故。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "笥子",
-        "sentenceContext": "手ずから笥子に飯を盛る。"
+        "targetKanji": "誼",
+        "sentenceContext": "同郷の誼で力を貸す。"
       }
     },
     {
-      "kanji": "骸",
+      "kanji": "蹄",
       "choices": [
-        "むくろ",
-        "がいこつ",
-        "からだ",
-        "むぐろ"
+        "ひづめ",
+        "つめ",
+        "てい",
+        "あしうら"
       ],
-      "answer": "むくろ",
-      "explain": "例文: ここに骸が安置されている。\n正解の読み: むくろ\n意味: 死体。",
+      "answer": "ひづめ",
+      "explain": "例文: 馬の蹄の音が近づく。\n正解の読み: ひづめ\n意味: 馬や牛などの足先にある硬い角質。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "骸",
-        "sentenceContext": "ここに骸が安置されている。"
+        "targetKanji": "蹄",
+        "sentenceContext": "馬の蹄の音が近づく。"
       }
     },
     {
-      "kanji": "苧環",
+      "kanji": "簾",
       "choices": [
-        "おだまき",
-        "おがらまき",
-        "ちょかん",
-        "おだわ"
+        "すだれ",
+        "のれん",
+        "ひさし",
+        "とばり"
       ],
-      "answer": "おだまき",
-      "explain": "例文: 古の倭文の苧環繰り返し。\n正解の読み: おだまき\n意味: 麻糸を中空の玉状に巻いたもの。",
+      "answer": "すだれ",
+      "explain": "例文: 窓に簾を掛けて日差しを遮る。\n正解の読み: すだれ\n意味: 細く割った竹などを編んだ日よけ。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "苧環",
-        "sentenceContext": "古の倭文の苧環繰り返し。"
+        "targetKanji": "簾",
+        "sentenceContext": "窓に簾を掛けて日差しを遮る。"
       }
     },
     {
-      "kanji": "矩",
+      "kanji": "叢",
       "choices": [
-        "のり",
-        "く",
-        "かね",
-        "ものさし"
+        "くさむら",
+        "そう",
+        "やぶ",
+        "しげみ"
       ],
-      "answer": "のり",
-      "explain": "例文: 仏の教えを己の矩とする。\n正解の読み: のり\n意味: おきて。道徳。戒律。",
+      "answer": "くさむら",
+      "explain": "例文: 叢で虫が鳴いている。\n正解の読み: くさむら\n意味: 草が群がって生えている所。",
       "kind": "sentenceReading",
       "tags": [
-        "例文読み"
+        "読み"
       ],
       "difficulty": 4,
       "payload": {
         "type": "sentenceReading",
-        "targetKanji": "矩",
-        "sentenceContext": "仏の教えを己の矩とする。"
+        "targetKanji": "叢",
+        "sentenceContext": "叢で虫が鳴いている。"
+      }
+    },
+    {
+      "kanji": "眸",
+      "choices": [
+        "ひとみ",
+        "めもと",
+        "ぼう",
+        "まなざし"
+      ],
+      "answer": "ひとみ",
+      "explain": "例文: 澄んだ眸で見つめる。\n正解の読み: ひとみ\n意味: 目の中心の黒い部分。瞳。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 4,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "眸",
+        "sentenceContext": "澄んだ眸で見つめる。"
+      }
+    },
+    {
+      "kanji": "楯",
+      "choices": [
+        "たて",
+        "じゅん",
+        "ほこ",
+        "よろい"
+      ],
+      "answer": "たて",
+      "explain": "例文: 楯を構えて敵の矢を防ぐ。\n正解の読み: たて\n意味: 敵の攻撃を防ぐ武具。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "楯",
+        "sentenceContext": "楯を構えて敵の矢を防ぐ。"
+      }
+    },
+    {
+      "kanji": "鞘",
+      "choices": [
+        "さや",
+        "つか",
+        "しょう",
+        "はばき"
+      ],
+      "answer": "さや",
+      "explain": "例文: 刀を鞘に収める。\n正解の読み: さや\n意味: 刀身を納める筒。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "鞘",
+        "sentenceContext": "刀を鞘に収める。"
+      }
+    },
+    {
+      "kanji": "茜",
+      "choices": [
+        "あかね",
+        "べに",
+        "くれない",
+        "すおう"
+      ],
+      "answer": "あかね",
+      "explain": "例文: 茜色の夕空を眺める。\n正解の読み: あかね\n意味: 赤い染料をとる草。また、その色。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "茜",
+        "sentenceContext": "茜色の夕空を眺める。"
+      }
+    },
+    {
+      "kanji": "蕾",
+      "choices": [
+        "つぼみ",
+        "めぶき",
+        "らい",
+        "はなご"
+      ],
+      "answer": "つぼみ",
+      "explain": "例文: 桜の蕾がふくらんできた。\n正解の読み: つぼみ\n意味: 花が咲く前のふくらんだもの。",
+      "kind": "sentenceReading",
+      "tags": [
+        "読み"
+      ],
+      "difficulty": 3,
+      "payload": {
+        "type": "sentenceReading",
+        "targetKanji": "蕾",
+        "sentenceContext": "桜の蕾がふくらんできた。"
       }
     }
   ]

@@ -4,7 +4,19 @@
       "id": 401,
       "file": "writing_stage1.json",
       "title": "書き取り 1",
+      "difficulty": 3
+    },
+    {
+      "id": 402,
+      "file": "writing_stage2.json",
+      "title": "書き取り 2",
       "difficulty": 4
+    },
+    {
+      "id": 403,
+      "file": "writing_stage3.json",
+      "title": "書き取り 3",
+      "difficulty": 3
     }
   ]
 }

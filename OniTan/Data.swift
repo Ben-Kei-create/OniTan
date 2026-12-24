@@ -79,22 +79,15 @@ let (quizData, dataLoadError): (QuizData, DataLoadError?) = {
 let questions: [Question] = quizData.stages.flatMap { $0.questions }
 let reviewQuestions: [Question] = quizData.review_questions ?? []
 
-/// Questions from standalone kind-specific JSON files (yojijukugo, writing, etc.).
+/// Questions from standalone kind-specific JSON files.
+/// v2.0 で見本データ（*_questions.json）は廃止し、すべてステージファイルに統合した。
+/// 追加の単発ファイルを置く場合はここに列挙する（無ければ空のまま）。
 let supplementalQuestions: [Question] = {
-    let files = [
-        "yojijukugo_questions.json",
-        "synonym_questions.json",
-        "antonym_questions.json",
-        "writing_questions.json",
-        "hyogai_reading_questions.json",
-        "compound_reading_kun_questions.json",
-        "common_kanji_questions.json",
-        "error_correction_questions.json",
-        "proverb_questions.json",
-        "passage_questions.json",
-    ]
+    let files: [String] = []
     let loaded = files.flatMap { (loadOptional($0) as [Question]?) ?? [] }
-    logger.info("Supplemental questions loaded: \(loaded.count, privacy: .public)")
+    if !loaded.isEmpty {
+        logger.info("Supplemental questions loaded: \(loaded.count, privacy: .public)")
+    }
     return loaded
 }()
 
